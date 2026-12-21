@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "02fd49da9e5c2bdba41d2fbd42bd314a83c66cb7674249c0ddf5fd247793a231",
-  "size": 3013632,
-  "notes": "test26: en iyi rulet ayarlari varsayilan + en olasi sonuc uyarisi + derin okuma",
-  "sig": "aCmYet6vr/t27qFyDNOp2tRGh2HnoSHuDJuMzcFIKjzyikyV/1ncLR3RZVfprseDO92V2h3sQ8TP7IRXDGh+XQaQ8N2I84q2RFO41A5AFaQ0QyG9xyn8cfj7QKFZ3U6AuSgQ2D8ksXSRD9J9g1sn6GzEfgEYNdSFiyqdGSOMWy/jGmxza5IaLGDr2x1ZCTwjUyo9OHFiOgNfbAma4oTs3cBbCrBafo6Rg+Uv/VlOok4PWoQ3/GaAy3MKQQ13fNJ7yL6sfbPUj95/EybnDHqWXhMAXLvZDOZ+0BPHS5YM4sHXWrtctx2wk3gujERkPmfKogOnZfkb8fEHn6GHoB8SWkIgv2ZCRee+ua1VooSU+0PfV4+N27JN7pYdhUL/ijnMK0IgtHU/U8s7R6tazjI6mZA0uZ00SLdK9xa5LHucqqVwErCeuHP0ySbd9OkFje9yGtO8vBa6pDfgJhE3evkWSY9joc0QQx6m4iW4uRe/9qX+ZsgbjQ+6WAUCl82lLWFWvN4//Ob9kDGiZf0IBi8k3YVZ05Lu3r4szGkOr2hILPutEKKoHe7q5Lc05UMkr6cOMLB/kd1ScxStVqA9D4KqwE5EQ4ybhyNYyTRNCEXW+AvR5ti0yxICwHGEO2ajraBixlrNAg/atz+eIQSZ28TWMoILVyHlAWktOJLfW3lZBMU="
+  "sha256": "39e418bfe13a55fc92f7ce1a91799511a7501deb526541e2ddd6ac27d8515c3c",
+  "size": 3027968,
+  "notes": "1.0.2: Ekselans hazir ayar tek tik + en olasi sonuc karti + guncelleme sonrasi 20 sn HILE GUNCELLENDI karti",
+  "sig": "Ue4grGb0bAqjpe4Ga0hEeBjr7CRrrAcJ8dPzcKjudgxHVpK49hK2flwH9276T2k0uDy7gu1ZzXeZM0IVu/VhOq+el3GmStdcGGFb4V1LX1v4UTG7G3MypubLpd62QyRUWeJwcVUXASnHuXLn1Ss2sY03BlbsVaketBtFlGNC/l9K5+f/d4bGj9lPJ4uxuh0M47ecp1VEGLzUbdAD6Ct4UZGjDiyhuJjzktUJzmgXmQZxDq6UXiEtxlpKaHFactXiwUPdhBCuljYsc/YyVdNsoGbz2mXoK694iTjD6dH3fzgwNxpehM0ATUATL9TP/gHwekS9rcQS1ZoSk+keiFeX/+3DHmBwkQw4Lepm4SliuMir6g4HdlMshqc+K6SVMWIdwtbuVfc6aLtCqrJh3snyiw/ztRlT6m+QMDGXu6qgc5tLKbh+cUTudEuU05bUXFhYtxcII4upV32bsZim7CwAUCDWTibe8brbUKKkO5K3STKizZS31Vh6F2PPZ8ZPnyOGgfpdYTr/5lU+56kKQK4BS497hc8ouRkBJi1e07ctNEQF3baQUxb7UnQm2EBrfqdld3j+C0Z5R/M3JMIrZsq/8XEE1Jjmw97sLxZ/APfDsZHBqLTRQZdGxGVeCKWArgoghJmW/91cLDmvT8DFrLbKqYxW5zqlRIvpV5bBS0o+GJc="
 }
