@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.30",
+  "version": "1.1.31",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "24819dbafded05d2f1fd1196c06b9186d355304a7bb7d986aeaa527bab0e3e4d",
+  "sha256": "276794347b05cdbcedf9981b124ee09451207b0c4a868413752653cd135e4680",
   "size": 3907072,
-  "notes": "1.1.30 - Config paylasimi: Paylas butonu 1 saatlik kod uretir, kodu yapistirip Ice Aktar deyince ayarlar otomatik yuklenir.",
-  "sig": "hefwP7GFMzsDpUercUIZgARtOaYe/BYJaYwiKmzoLsB3vmXKN78aCrbpkUZWnXQUM4ZRnzJwxaoG98jAXDmVZxS7ztPtqdG94rdTM+ZcEp3sIDIw2ZVzUnXeBQ9Fq1a9DfNr/GIFgfCZ5xdR2p8hek4UX/Twp0C0IQOgz2MoEqwNbG/sqWVlcTmo9kaKZx3ghIXY24cjZR7pEnHfPQHixjaagUuETbBtjTlt6OwqkRwCnvunOTexEQeaqRJzFED1YztiaYtqQNjer3xo1sxivG9CyNZKETPmzorEJVY3gAct2Jof5a25YXmLQzaGqk8E7juHppmGP794iknL+CZB4TxqkKBDdXsyJm7CTOacl4QhtXAGzuYBnWiTHDR6x9mm/huXhJDjuWMOimR55NVVvPaS3oEOZlTxgrUA8/noufYb9Qj9AACRMLulVrOvRrO3eVBs2duKevDmQmsqnpymll9BsqjSM8Y8xdoPROOTmqtgyTNG/bpk3WgLermx+vydcxuZqw02vTDVj5y/3jNVBUZtRCW59EFWZcqrMmJYbql3PdYVXeb1r8KGI0F7y3mfO1BG27OzOs3ES80ZPG8bGcYz6MkiLkKdMN8bxc/1RtY9rqDRrTTlJCkbMLCkNr3+qbTQ6nr78tUi+cj61x3j39oRlMtEgRcDf8ShSqiiCgA="
+  "notes": "1.1.31 - Tum ayarlar sifirlandi: hile varsayilan olarak tamamen kapali gelir. Mevcut kayitli profiller de ilk acilista sifirlanir; musteri istedigi ozelligi kendisi acar.",
+  "sig": "TWR1n+WjuqDprQSFklSUZruUwaal/avkeflvA2gJO2p+XW/DXA8+/DqJ0V63VrVs3unfkow4jBEfVmvKGI6e7HE2RGRVqcwJ9KxEUn5AUUnnxesjz0yU1hzyXb444NpVfxU0UGTn4w6oKpq8hUeJn/Atd+V4E0euVqAq28dMBhNrZ/nSosXxtUl0ualllGft45GFlMejC4uGh/xjEQg+OMX7UhbqLHMLci798OfP3t7Qzlr8MGZqYevt7dZze5B+eI2PrUn89f9GMXMlBCoews91GpJS5h2nVe1m7Hv/patcFIzLpbK/w8HI3Md2O6DbL62scqQ32IoO/QhhH3vH2GZ4/awxYSwmC6MNnVnZl8E7dNYqlWR9qs1JT0Ss6pgkPXA4a1Y2bl7g8aIqVdEjtdOSxspTY4IzuIJEuKzrZdyBdJTTOV0DRLHrT/MYgTInIEbdawHHPEmNTZ6UXrwrFajPxqSKE7eZL5dgqahjwc4vyEtRv1+SpLDkrLuwWas8uH95lQbdiIVqe/YNGXy8nqKyqWXqOwn0ilYmdbzKkIkf9PmdE/XdUmVQU2UAxF+A2m8WIbxVNAHhbA9hhvfesS92RjBkeLxl0fujuFoYDJkj8C+Aas7sVhDQ9i0fOLX6pF0qNVT6SmOgCypyo0RJ32eGLsyoUeq3hwB6y0zUZ/g="
 }
