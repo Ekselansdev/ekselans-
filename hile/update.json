@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "0fb748323900d1a9dc843e0fcff38cd913f65839518ccc39983a3fb27fed1ce7",
-  "size": 3029504,
-  "notes": "1.0.4: bot artik tahmin ettigi alana basiyor - duzine/kolon bet description adlari (Dozen_1_12) + alan adi taramasi, HUD'da BAHIS satiri",
-  "sig": "EKDSnVT8QILZGc9QTsniM83i+/XelQJWMXX/7sPcKRtozVyw8U7bTks+jYenMHqNbEWpK1UxSndhaycXvsI8NbKGqeSiYl+/nVOSQaW2KFKZ5lkykuMY+9wyJDnUfaEA74tsIwsOTkaPWnvdozpMoBk5JWw3UpQbiSe2EsbbKXye92Yr76Y1snjevUj8G+QdbYNocDJ4Ewpz3rtjsVEUUI1xogNIYbKA6YYkulf4Nznw8J+vX8oWmYfZ5TlOxNxHrwOIEr4TB3xOtRCycqbw2p4BqciTxUD/R3ELrWXmDNcERaqmv2gan4MPcn9ynGaBXphL+d/m5TaXdsFdc7tUzjUMZbd6dAGn9A0vuFZ5Xvyd80fKlG6yJyae1XlL/+4ggKa3CdeRCozvt8qSzQDUAeohCsT1xySTLZx9DZgW6R6Z3HBmzP0oyBZEOynYmIqxZ5LpTrSfASl0usizUhkSnAijHOpGVQ9/1WtA8MBIcP/db3uaqHuBkWJfVcyYLpeFA96gJn7hCdX1pwwO6qu3cPJgp7ybzjg4VYQ58ueCfDQu9Pzfq3MfZril5w9s8ICrgp4AI+1hEselpbC6nkKsrVdvBQtJp0dgqZnwabbzXGz3zVC9P7GYK66R5zMVE1gt8O3N470D97Xcd8rxtNQTFkGfoJb6hTTrIg4FOA2oxqE="
+  "sha256": "042ff7f56ed330a8d5cdd691a295488cab68b8f79e1669107100073deeded227",
+  "size": 3042816,
+  "notes": "1.0.5: merkez uyari (rulet masasi yok / cip yok - bahis gecmedi) + kazaninca tatli ciplerin uctugu animasyonlu bildirim kutusu",
+  "sig": "drqH6J0/NwYA8VcLD08PuVg+0eJqdr3yYalCDxRT2rXaWCO93KDW0bXNvGyEUgTwpdGeMyCSQUMU50fvXjRmnMEr+4yHoqIV0eLore30IE127S+iQRlN3eiaxDTgJnaeYOrHBCrnoIwOO0fkDQLQb1xAEfC4YL5IaYo9osVDUZJOerkGl6mXeWkh2/VHhRX0d3uBnUaAf9pgHeYFJpHMrjjZ6jqyXhVFy4r5I1v2rWW/TsYIK3FP8HOaGVk8gCyrFze1w3rimEUXSbM0TrGDffI8n2g+UJXesc0LPEP7fsKpJZeTvrrvQNYztSaBH4E0vqkQ7Dgcmc6Vg5ldsf4Q4FD0eZ4FOb0Os1UjIjZrh7H4N7llQmP3UE67wrcL/dfnI7scP7zJTKdXI9349DWFPGZB5PlsF4d3L0P6zX18YPhU4pEI/bY8cc+nViCG8Z4FQRoR58x3dna0PaeEJuij4KFaXxmb+qJ6Qo6HMGHVFIrqzJxP7yXqTymsi3dbk5U+1as2z6oSyexMY2tgI8Dy++lHGegkpeImJByKLpwwDD5en+Q9V+3aKIuZAHM0WVfqFnOwZ8eGffNDt0mHwPA4M9mFcF1bYTrp9l3n5NC/g+RJgxXNPNT0fIfmw32E5eGRPc3SkqCKYQfDfKCGRRKZrPscsKQCoMHoaDms3S+baik="
 }
