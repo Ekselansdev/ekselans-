@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "c610cf46f8743e234e9b49060666bae0d16ef53985d8fe8dd81667b5c89754a8",
-  "size": 3028992,
-  "notes": "1.0.3: rulet botu bahis kapisi duzeltmesi - piyasa bazli guven esigi, dogru alan guveni, Ekselans preset otomatik guncelleme",
-  "sig": "jE9qF6uW+v8CUMBXEXLwB1XNUH3Z/ykqK5B/jFvpnezD9mO2xtF6BrWdzh4spJEqui8GcYl92PoqvPwUBUPXR8YH7b4O0T4tVc561xbwSuA5qgbEpie8uoCMbjqrlHcOcAw++AcfYYLbBQdN5fVC7dZYtaK4eHeIONdI/+L821FPrHnhEx7PTah09+RHk7sdNyCxfWZi6G7dslRulZ1czdcs4CHM8jxY2NrM7hT2b/XvFTFivHomsN4LJEUT9kATPbDUo8eJUQuBIvJ4vTjFFSUqrMDcQO2J+ZoDnhxEGX44hOkjuqifcUtK8KBjDHLr5ihPXTvxNm2Wz26bS5pgypg7o78vo3DQkbU7JKltKmY5YC+LorNH4P7QpaVAge6czUJcXGyYEHflxc990q5RWr9yyQeJyaejpMCJtwwQux/1vp5SkpaRhLKJe4QY8FdZgFD+3dv0Sg0wDSCC/7+37M+aoFGgKmjPJLZXBWbqWBxUUst5x5U4Rka18Eo3g5TvYShcHb79lZUIB+XVGCvVvnCVJUUgkNkSCq2BMPvZv5V0wnQ/6YbEri7ZEQW5C9WtJ/6jB0fLbu361+sSPQNnTh8pFQfYytGCcClNFJfI4tisvkYzPpCKrTYjcBx4BdNHq/DhlNzNTf2uNUnLvv1Nkej21U/pBAzTFk19Vv6TAbM="
+  "sha256": "0fb748323900d1a9dc843e0fcff38cd913f65839518ccc39983a3fb27fed1ce7",
+  "size": 3029504,
+  "notes": "1.0.4: bot artik tahmin ettigi alana basiyor - duzine/kolon bet description adlari (Dozen_1_12) + alan adi taramasi, HUD'da BAHIS satiri",
+  "sig": "EKDSnVT8QILZGc9QTsniM83i+/XelQJWMXX/7sPcKRtozVyw8U7bTks+jYenMHqNbEWpK1UxSndhaycXvsI8NbKGqeSiYl+/nVOSQaW2KFKZ5lkykuMY+9wyJDnUfaEA74tsIwsOTkaPWnvdozpMoBk5JWw3UpQbiSe2EsbbKXye92Yr76Y1snjevUj8G+QdbYNocDJ4Ewpz3rtjsVEUUI1xogNIYbKA6YYkulf4Nznw8J+vX8oWmYfZ5TlOxNxHrwOIEr4TB3xOtRCycqbw2p4BqciTxUD/R3ELrWXmDNcERaqmv2gan4MPcn9ynGaBXphL+d/m5TaXdsFdc7tUzjUMZbd6dAGn9A0vuFZ5Xvyd80fKlG6yJyae1XlL/+4ggKa3CdeRCozvt8qSzQDUAeohCsT1xySTLZx9DZgW6R6Z3HBmzP0oyBZEOynYmIqxZ5LpTrSfASl0usizUhkSnAijHOpGVQ9/1WtA8MBIcP/db3uaqHuBkWJfVcyYLpeFA96gJn7hCdX1pwwO6qu3cPJgp7ybzjg4VYQ58ueCfDQu9Pzfq3MfZril5w9s8ICrgp4AI+1hEselpbC6nkKsrVdvBQtJp0dgqZnwabbzXGz3zVC9P7GYK66R5zMVE1gt8O3N470D97Xcd8rxtNQTFkGfoJb6hTTrIg4FOA2oxqE="
 }
