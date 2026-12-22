@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "d3e0a12e704b72a2662d5ecdc3cc79785bc2dd2e4466fabb3850ce2e7a87bd76",
+  "sha256": "6f0eba9ebd06c3652c213944f5fe7e0aebb077eb2e02130c29331bbb6dd53092",
   "size": 3165184,
-  "notes": "1.1.6: anti-tamper (anti-debug + .text self-integrity) + HMAC lisans oturum kilidi; menu deneme uyarisi + guncellendi karti; END menu/Home kaldirma; Rarity renkleri; ESP sahte silah fix",
-  "sig": "V+gB2r2pOl8STscYyU3V/cgDrHhq+yDXDRTv9CQdDN76oCeWXsdPZryDDErixji/S/tdCy5u0seeUNpy0r16xG3ltEx3AWhvhb5KPifLfMXKkG0jp/yb/GkzBf+kYM4YY1MnP7fYP7d4w9W2Q5szHHz49PdjlcNBkwxWfjwBzjGHVLtsUUozJXYdJr463Y4bLNv86oUxK1ljXeAd1/tEp+8WqltJo0em3BxgWD394yn4oRzSQV8yuspePb4bNp6XLtFtCuT8qNGezyB+PwdYW+1yPCvMtxZhwT+IHL0zNiKVlbrAYOrqyBk1T9/B0W5VQtC5MSWuxm6rH6Sfe3ZskYN4gBdvS3JICG3i696gSZtuDFIt9ovsy/sRw/AiZzcBT2qsPN7M1BR8o1R5i5b15P8IkHZSX/rDU4aDc91i9bxDFrFf1318oglgui8+umN+fp6TigfLMsSJsTVr1u/qcpiY2Y/IH/RET+f4D7a+/Zir4ThlW3BDk9Ctgi+rp4fFxzCQxuALP+axfJyMOGHI8Hag2JD8aVZSKHlofzqI0WLMvlXcO6XmtmI/sbwZz+XBdrcyHwUSN0jtyis6w/L7mMH/Fs0xokPY7lSrA3F8avxUwxvVkD0UDrC23ZPK/6gCVqDSnj4uVy3e3hXMLZSVE5EFdshHpMKJlz1wDiho328="
+  "notes": "1.1.7: menu guncellendi karti surum senkronu (1.1.7); 1.1.6 korumalari: anti-tamper + HMAC lisans oturum kilidi; deneme uyarisi + guncellendi karti; END menu/Home kaldirma; Rarity renkleri; ESP sahte silah fix",
+  "sig": "n3VEwiAnqDV3a4Y3FDKMt+BN07JhBv4L8FuE8JF/SBKVp0PyPjOr4OXBmBBh0K1y2Us139JNurQW7lIvoZEkZRPaYzaST6n/19kIDEfsaUb9/LLb3RFmbhylyNCcbO4QQLxnuzp5tqMowFxbl0+dnk2/V6Yc2VEVrnpFcsN2V90QHJWB3fUXzpYk1hDv/gVwmtdKdK9yHZwrtvL0y9PfDXrEo4EKsqssS2ccTrGb/Lnwd+Q7zHLAltWHAPEhO4YXsYG98vnCB5VV7iaj4ujUwSNSCOC4t6Vrh1Tm8lGN5+jCIif9D9Ox1mXloTatjTvNiObNxzoIGSprnD/5vIuBFVHPAxMWNQMm4m7TUpxd2OI9jwWxXevbVBVhi7nokPiAhPw+itr4+1wwuHFwwf3NhTxVx0IMXsBBeEiua+Cn1wDhXLYbh0u5TfrCGPuVjmI8ZcTOMmWnL5Bm+fxg5205MXMFB2Lg9/PKm9Ix2gM+OaFh+Z8yDwCRs4j2BsKpjdODnORVo+82Zi7jYDOuJLsoypPBgroB0utzKj64kwEO6VvFoLQFagJyU9WARkYYK48oeT3aoG59vlDAbTaX7Apyde8HYUAT+BGQfRDTkVTG1qdL75F0D+Yx7plFNG2L2iVSHN+w/mmbnID75Et/1YW/JgmMnuCPMSXG7LldvW9VllE="
 }
