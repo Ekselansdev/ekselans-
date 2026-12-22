@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.20",
+  "version": "1.1.21",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "6bd008cd0cc699cff8310118cc7c179f60c7dbd0980236155c9148151877616a",
-  "size": 3325440,
-  "notes": "1.1.20 - Yakin Oyuncular paneli (50m) + sunucu oyuncu/hirsiz/sivil/polis sayaci",
-  "sig": "csxU0Xv9aY0HrO8Ce/oUHDWbo4MfGKr0QHFtA4VDI/vhUasCXC6H6GMMiCZwcqxkOa/bXg7ICJwO7/QUojGUYbKpeGk/FjhfJ9NISNp0FiJO/QOLN8du72pU3f/r2tprpvMOz6clOuHenR2b8t71RnSZA2GkqQKS3ziOzDTaNOdxL7z+QxzSH1KqcOPazQL6TLhtLQZfZsXRof7gAgSDPQ7AX3ZOD1z3h1/Mdld7EWhykUa18JW6T/3SClowS+hxtvB1o3FLTaQR52wK2BXB9UdUjdWGuw7kRXZkAnZF00lhcUtS5UP0qUB2tJ0fg14O+YF+f1xPYXvH2FaEmPTbQKcOeCIh2iJL00mnFkOiSgV/FsobGdFUwlk6yQgtrlgJ50TGOVqAfiNzA73g/jVifEEuYTaQgL75YEl9h1JI7WzaOfvi162OuHUXI6WTJLTTqXGv8UzMtkNmIkBB/9TYyUt7HCEbi9lMLAB5PYvGHhhUaP30d3Dl3cmpkINvsDQnyohKpKOpFvyzeYWRIuF6h50vYXR3Ftccsom+PfA4X+kzma1WS4iusDfvT//iRCwCUAqw7VGOcFKqbGdaoP03be4UPSYO0Mu/75mlJJaK3kSfBXzOq68FITwUCVyll1WET03xihlG9hg2xfieg75npWU4ghJczzvLaUTPqQ59/DE="
+  "sha256": "73be717e837c50d9e44bca2b08851aee9ebac55dfbc7eaeb18203a512d64db23",
+  "size": 3352576,
+  "notes": "1.1.21 - Otomatik disk taramasi: oyun D/E/F disklerinde ve Steam kutuphanelerinde otomatik bulunur",
+  "sig": "afhm2dNz0XZ8dm1dQ5VeNVSpg9HD7iDPXysk8/Lj+rt8NPmKJxmNIuWi+zPHqKBKT0iWCdkllwn3UMeNqyuooEkc0krNSXM1vFSvKhSMraPHci5wqTnwO5KtZfFQBstCGR8tJpFo7U44W7GvWyDeZYXPfFwq2SoDVNRcmwGiWhdFhzkbpjuzWaCZSxotHEIjSTpsMAJ4TvzZMwgUyZWYKbgKIFcvV15JTTYdSaxv6bIz6CHoGVXi7uDSKJWjVbHoLikpknPTryYLu/qbFtyLM4VdpS3yrxMPwzJtwKel1uXoaAffw4fzOvdnn1uq59g1fSsEPMYmW6jj7pxz5IJXx7DR8MoLyZlC73Te6zoSgD28noQwyKSobnPt+k8nxxE69s0q61TGdfpnIE+cA4wtzn4LQ7wzd1R8nbEdFaBjH7N5EQO02MDjwTmmz/ju/lu2841PJU8BFg7BitvqhX9M1eamPghOaRKGYDdpVY6i9PwnBaHlubpgo9BkOn3jFsHg0RRSkELSEmTCsfLynVJyQUc9BVTPGRONGoQgeGlsUkV+BMKNqk529JYNyEUv0il87pFLtEHXgGYPtS6GgLSb66WZypkXUgErZuc5f29avh2GO4tPzT2HJym97XckYusRS9bnYFW6aMYXBCVfLyvDrTVhHGHWUsWrOXKk4tIAoo4="
 }
