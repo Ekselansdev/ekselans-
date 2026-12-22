@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.23",
+  "version": "1.1.24",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "45234cdefbaf5d304ca6439e0f61667621d92f0e4ee5961823b62c2813de393c",
-  "size": 3838464,
-  "notes": "1.1.23 - Arac icinde giden oyuncular icin nisan kilidi duzeltildi: hedef canli arac konumu ve hizina gore kilitlenir, onculuk hesaplanir, arac govdesi gorusu kesmez. Ayrica bazi sistemlerde gorulen enjeksiyon hatasi (GIO zaten yuklu) giderildi.",
-  "sig": "TmIqCzRqHt1ccCBUmp1dkCts5r9o4LCSjWVkxIVTy0Xqrvojst0RM6BP555ro98mzz3tGtwVpgT/8JjXr2EurXfHrcobxuHCLJzPVRS05se/axuPJde2qaikrMxkHxq8K5hM3Fwg8lT2E2Jbd17W5Sjr+VGXTK82S82TG19GtEiQlkqrrTdDRSX+HmEMHP50xA+WMvMY9K0+5vDM+JUaQv1oPJtPIsrrxHJ9v1/ZGWMeO6k8NrSiHACmuvlJGxCI90RenfpOXptqgowuF09mBGZYhit8oWIeHofGj38RNM3VDBQF36bKplgOv7kcMuJXti8VGpESU79plP6U8XiBqUw0Ixlvhx2CW/Mlhtg/kPolgBtqLu6E0JBYukhM4IlB5Cm5SVDrORSWkNsxcr4FkMI/5ZqK7mdGKkCnRgEIz9/vMdY9TQtbbZ0sY0iOdcr5d/vuGxHrVCdzygeLaD1CfOzzDN/jokORyQ51Dgu+2EWdI3gT+EXdci+KbDYzgqpTLeLzzPUS45lTpAoYJRekLAseWESgEcihWcTfe1CQxrgkxvdUO8Sk7C5Q84nkbWrG95GwMy/a7nawuM+pRVN8XOUs9yaflECE0fYMcfr1vs8xZ9AvWoAQdsX5rDotPV8rIqkE9qcKNQn6RgJKY2Fh8q7FjJFO10Wim/xf4X3Obo4="
+  "sha256": "d04f7044d68fec20473795527f7ab1b38c817a213510c540656a017c9f5074dc",
+  "size": 3851264,
+  "notes": "1.1.24 - Arac nisani: mermi dususu telafisi ve tam onculuk ayarlari eklendi (Mermi Dususu, Mermi Yer Cekimi, Onleme %). Arac icindeki hedefler icin Surucu/Yolcu onceligi secilebilir (Arac Onceligi). Enjeksiyon hatalarinda artik Turkce sebep ve cozum onerisi gosterilir (antivirus istisnasi, Core Isolation vb.).",
+  "sig": "qOU0Dh3Kp+MJm/G022A5DOe+JFNcxl1mCxma2RboEH3gTJhgliU9HpdvgtjXWLU6xlKP4FfVx60nwoQV4cKVBJHg5+5qka63I/TO6fvQluhwOjes2MjOL3nc7WF45eEbiLMS3xlHVah6ILRpnAe4LFEplVfklGhqpb8wwZmJUaD7MiQaJJx2gEf4ZtQ7nyQcLHPgCyRdf678kyg+sZhY+4Q1UjnrpWTyzj6EHIwWENpgMArK6PhaUuCwmQJXplubPxmB/YooI7K29VZR3FK36/1e6WzRc2q4NWm1xx/j+CnIO0/7aA0icdYE01NOp6ZlfAa+/MTsbWJfmFjlk093BhlGoJW/B+aY7JWX0dW1jgPhReAEa8JSZfjBY/wOBVLA19CRBpSMl7Vbe0jDE1Fs39e7ahRi7iH5Lttcnz/TIZC9QzzeZQzTxqg3mq0NQ5A0j18JOzJrFoB/ybq25UvgbFI5cxj98Y/SoJt4E0IMpuDB2gC4NlJHtY+/dPEN1lyLLBWs0L7/BlW0i5JHqagmc/yAByzO4OebxdcPVhGx7LLBZUIWvqioP3T/7ZcUVdSA47y+uNDEKozeJwVi/h6xMpCAkT+DlQjLv4zdSZpccCZq/Spr5SIdW2GHiCdU0yLiqg5LcVU73cncCPc/tsFK70hxluOIVUgK/i7wbtWq82w="
 }
