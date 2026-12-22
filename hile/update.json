@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.25",
+  "version": "1.1.26",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "7a9b17cac521f6e064a9f5ac361cce49141b25584e68ad8637f1e76b3691b684",
-  "size": 3886592,
-  "notes": "1.1.25 - Arac ESP: Motor ve Hiz kaldirildi (sadece Sahip, Yolcular, Kargo). ESP onizlemedeki figur artik oyunun kendi karakteri (kar maskeli hoodieli karakter).",
-  "sig": "q7529S++AUnQpI35yqeRPh4TEek5K7bmAWli/OJrlCoAhx8Q/xGCfxTQSAQfcnRDH6QEQQMZjDF45cRn+/kfKZe2AnGmKk1//xG7PvCHYAZxbLlbPPsDFASAtk66EWBcqhrM8kUOvRNpvVjKxJLGuLYqFEL2j3e5dDrlFRbmhZMLz906O+Pd6qz4LZ0X43QjXxfMONpMudkVZs0vdHS8CdRZMFqS3XghFdiTuxw+T4+HhW2hAf+mSrR6AQQm29y9WpZml3NIqzumewNaKc1CO29o7o6KedRikvaOJTXDzhdqulgwBU+lAibbh0XvfJ5kPp3JbTWJG2YzuwenAaSuk8b4tzAcYbIVEnJEvpzSp5YiVXLk2KpyuQjvXRyP2RoO3/D9YhlHwpxwDHAsZlGbntdIDYKLsfgqH9smS/Nik76cqogSqq2QdWB7bK+hQmxl3rpm4zrqqqpR4wUxWfrGF9EtW8YOytlN2EApf7EtQtlciB+7Ozyy/W+Fv/Lzl+/V1WyqGhN1JDrBqBoOJ3eyq4gJdH8NlmvB7WGdqJBF3slFIRdgjTtpKnp60MyIc5qgO4RB6nql0V24VLK34zw8V2DMbLj6JXe9R6LGQZzR99BMsSWGXBSKvajtxpK5yH3O7b1LwhEcgWIwhVqZuayW0EUGiXA33dFU9LL4Ddw2SUo="
+  "sha256": "0d404a5947aee03e78d6c67fe6d7b7147f5b6d5b4f2d18a2ed07670f03d96de6",
+  "size": 3887616,
+  "notes": "1.1.26 - NPC ayarlari kaldirildi (Target NPCs, NPC sekmesi, radar Players Only). Kamera goruntu alani duzeltildi: artik kameranin gercek tetik kutulari (ZoneObbs) ciziliyor, ic mekan kameralari disariyi gosteriyormus gibi gorunmuyor.",
+  "sig": "KKN4abViHtqLvp38zfQmVchbVgZMdckqJrbPaQSHu5TMdBs9nfeWu0zLvL/0GLOMPkjgu+1qFeBK3dnf0tF63CcTdqsmnvVI9X4vdJavM0+VJmubPY2djBk6wFydkeyP+bsNxhAdOc2EMwTeYnfvF/1cC/2qd4c9/Z2On40mzk1d1r7E9bkZWu+earZuQIJBRSOZn0sv+sya4wQCZTLejgYElrU24BiNxW4NVs/uHu/3md05Ij1Wb/z5eRFYO5CGs5EZk8dRB3WhLWIb2Z6ANFE4IgO3yazFDDgScBs91Ht3mpHbtNUTayp6nt1EcO4gomHLTNHOOcoeKqv7Egz6MOS2xkNLNLFJNmKV20P4xLhyoQGxGoBrp/glfL6bTPusHG6kzmpXslnJdcVBTu6Cctjr9tfn1i3whkCK+ZlPdflNCUemhbND5ANt9ohXnsCOYIkpX86t+rNyZRrSa/e4jwbZtFwr42ZaofeHpAyIcgOBAYEEiIgvmQ5POMn74qH/jJwLod8YlkiZd/IKl3Yj6L9ImwHuef/sFFyPAikSH+cMQFNuxnve2WGR9KzfZ1iAtepIG3krPjNAL86P1FXmr78NcX9yCvppDHk9HRi8RyVYNmZ9gtuwO2mna++z4Rbthb4DuUQcdRqlP2xcM0F/3NfwQYn2AHcKykQS5t0W+TE="
 }
