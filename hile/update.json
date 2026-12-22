@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.21",
+  "version": "1.1.22",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "73be717e837c50d9e44bca2b08851aee9ebac55dfbc7eaeb18203a512d64db23",
-  "size": 3352576,
-  "notes": "1.1.21 - Otomatik disk taramasi: oyun D/E/F disklerinde ve Steam kutuphanelerinde otomatik bulunur",
-  "sig": "afhm2dNz0XZ8dm1dQ5VeNVSpg9HD7iDPXysk8/Lj+rt8NPmKJxmNIuWi+zPHqKBKT0iWCdkllwn3UMeNqyuooEkc0krNSXM1vFSvKhSMraPHci5wqTnwO5KtZfFQBstCGR8tJpFo7U44W7GvWyDeZYXPfFwq2SoDVNRcmwGiWhdFhzkbpjuzWaCZSxotHEIjSTpsMAJ4TvzZMwgUyZWYKbgKIFcvV15JTTYdSaxv6bIz6CHoGVXi7uDSKJWjVbHoLikpknPTryYLu/qbFtyLM4VdpS3yrxMPwzJtwKel1uXoaAffw4fzOvdnn1uq59g1fSsEPMYmW6jj7pxz5IJXx7DR8MoLyZlC73Te6zoSgD28noQwyKSobnPt+k8nxxE69s0q61TGdfpnIE+cA4wtzn4LQ7wzd1R8nbEdFaBjH7N5EQO02MDjwTmmz/ju/lu2841PJU8BFg7BitvqhX9M1eamPghOaRKGYDdpVY6i9PwnBaHlubpgo9BkOn3jFsHg0RRSkELSEmTCsfLynVJyQUc9BVTPGRONGoQgeGlsUkV+BMKNqk529JYNyEUv0il87pFLtEHXgGYPtS6GgLSb66WZypkXUgErZuc5f29avh2GO4tPzT2HJym97XckYusRS9bnYFW6aMYXBCVfLyvDrTVhHGHWUsWrOXKk4tIAoo4="
+  "sha256": "db5ecc0d9c7b1fca29b48d8f4c27b3ca07217a8ea391f86b73152cde4675f578",
+  "size": 3828224,
+  "notes": "1.1.22 - Arac ESP onizlemesi artik oyunun kendi arac gorselleriyle canli galeri olarak gosteriliyor: 6 araclik secim, canli ESP kutusu ve bilgi degerleri ayarlarinizi aninda yansitir.",
+  "sig": "PwkqWeDZD+wXY4DV/0W2k9lwW0Obqn09uBN5kdT5R33fMWkiNy1yD1ErxIfAVtT9kpKFZeQ1PXcCnRynfryEubbuFtJnDQ/i7vuxb7rQhvFKVb6ACWgM2BV5J7mhBoYFCknqRrJNH5zVjK/rZfQnqju05UDuIxtNmv7qKn31tsZL6Hc727oHi21tKzLy2OXqlwrYdysFyxEBKnJsjVGR7RjyLLNSwVKdMDSED/qEPA5ZNWvEY9IhN4Z367tbm+mw4HtqP++sM7QP0PI3UgN5P8FzLNlVumLk9jZp9xz7fYwW3d11JJwdNYnr0cRfjQndtXJjF3JpwdYUYiBayg2c6atFlVgpnKkbxaI2/IoUkXJvg6U077i1bSCk0BgOTzciKAdVEvck0Ss3lA/WkOxqloGJil0J3z5Bv9StNlUNl8CuGQUUjJq3goA8/tycABC0tbaIt7jjSckyP7UCmtK4Gua7CZMUa2MugQONWOupbKThBr4HkF6ATXQPPTdlhH6KRUbLhgZAEq5hLFYyUf5ZZcZL4C9XzJ7uEhaNnHsD0A1j36HsCeW/e9zo+iSAPqLNRnx9e6eSO0IIl3H1Yh01W9KbMgORYTSqtz48yanbEvKhZl95GCpZBnA+mWk3l0NyfvoXSZPB4RgJDqqWUSsUtrQxb8G8FVgzcjX85hPDtgQ="
 }
