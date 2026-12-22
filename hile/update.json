@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.26",
+  "version": "1.1.27",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "0d404a5947aee03e78d6c67fe6d7b7147f5b6d5b4f2d18a2ed07670f03d96de6",
-  "size": 3887616,
-  "notes": "1.1.26 - NPC ayarlari kaldirildi (Target NPCs, NPC sekmesi, radar Players Only). Kamera goruntu alani duzeltildi: artik kameranin gercek tetik kutulari (ZoneObbs) ciziliyor, ic mekan kameralari disariyi gosteriyormus gibi gorunmuyor.",
-  "sig": "KKN4abViHtqLvp38zfQmVchbVgZMdckqJrbPaQSHu5TMdBs9nfeWu0zLvL/0GLOMPkjgu+1qFeBK3dnf0tF63CcTdqsmnvVI9X4vdJavM0+VJmubPY2djBk6wFydkeyP+bsNxhAdOc2EMwTeYnfvF/1cC/2qd4c9/Z2On40mzk1d1r7E9bkZWu+earZuQIJBRSOZn0sv+sya4wQCZTLejgYElrU24BiNxW4NVs/uHu/3md05Ij1Wb/z5eRFYO5CGs5EZk8dRB3WhLWIb2Z6ANFE4IgO3yazFDDgScBs91Ht3mpHbtNUTayp6nt1EcO4gomHLTNHOOcoeKqv7Egz6MOS2xkNLNLFJNmKV20P4xLhyoQGxGoBrp/glfL6bTPusHG6kzmpXslnJdcVBTu6Cctjr9tfn1i3whkCK+ZlPdflNCUemhbND5ANt9ohXnsCOYIkpX86t+rNyZRrSa/e4jwbZtFwr42ZaofeHpAyIcgOBAYEEiIgvmQ5POMn74qH/jJwLod8YlkiZd/IKl3Yj6L9ImwHuef/sFFyPAikSH+cMQFNuxnve2WGR9KzfZ1iAtepIG3krPjNAL86P1FXmr78NcX9yCvppDHk9HRi8RyVYNmZ9gtuwO2mna++z4Rbthb4DuUQcdRqlP2xcM0F/3NfwQYn2AHcKykQS5t0W+TE="
+  "sha256": "0032dfb91d3cea38f4c8749ec786e350a17607e13f3b81bd0b0c0c1297481249",
+  "size": 3904000,
+  "notes": "DNS degistir butonu eklendi (1.1.1.1 / 1.0.0.1) - Ayarlar > Onarim",
+  "sig": "mt+5ORCyg4NZ7eTx/9H1vGLltptuXk4Ux8cFmbTMEAOI4GKc9WRAU4Y5XNloPsT5ThBXhHtM/scHof5bVs5n2gi9BCfU3Q1SHANawqawrcq/p59qzBeBSj1DlC8HciJkKF1z9BKb8iVXNbrw56yB4h/uDpm70zDN7X12/Fm794q8rCY9eKp6fVGe/HPHPoI48AL6b+UD9xtYsOg31IgzE46UInD2BF6Scd3PH3SfvxV9LJKLoQlixogC1rjl6B3X7JJrApmeC3keB8azFQYLJUYMsJlJvbYdvv7BnWjZREqBV33+lp970n6bH5lsGzD+NVmi9EILA1OfzbwZ7clKV55RYYhL6F1vhXbOrimnagogR7pVC/e+NR0TKP9F7uWG3INs0hitBJu4juVkallibhQBz0fD3Fxuj0ls84/gwCqx7yRpPdXrHR77J4Wvakw8lVUJEq9IzEe0UQ9UDmyCfS8poiXKtbDtXOu03BJpWdP+7KLWXZx2D5qBWNa0/772pxuGzGwQAFgF3JJtiIsjjRv+wOzXdxg2UTcbmRAWuKYoCA1pyvheNJaSKN0+E3rRVvf+gYdKezkAwHjjrP6SXSPBVIjqhP9SMlMwJ/hOZ78G8I9dqTwig22zFe0JWiFl3O42G85ZsDXcb5Br8eVtsWORDCsEGYdyYIPW7+6sF/0="
 }
