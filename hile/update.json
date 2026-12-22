@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.8",
+  "version": "1.1.9",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "fa94e3d60fd4dcc06d64aff4c8e814be1ab2b5a7f7e8a9a3f79eb5e8dd925fa2",
-  "size": 3189248,
-  "notes": "1.1.8: azami koruma - sifreli stage blob (diskte duz DLL yok), VirtualQuery tabanli .text+.rdata self-integrity (1 sn), 20 sn oturum dogrulama, ThreadHideFromDebugger, launcher Dr0-Dr3+DebugFlags, XOR-maskeli oturum anahtari",
-  "sig": "ksGrlQt+l1iHxJ/L8DFMLVaKfIbiGWAlVGQQf/w8GPMsjWMq+U/zrLrDLjL66N1AFipiVy5o98HQR0/Qx2sT3m4iluySD/uyLjrHWNUEp8tWYla0Mt6t5nO2OA7+MVUoqF6+JFXMrTXFfSzdDrmJsqo7D6WitPHGxlP1x64OtHWOPmipsLaj93NguN0t15lB2M4dXoosEVimYSCFec2u7AvTkwYXXkT15ix0L5eeoI0FDzkvyWCjgMXA+ZYXVJj0lvAE9cUH3qHfMzmJXspOmhvYYJ0KKrfy27PlSQ0gszorgZv0EKUJ+soJt5uDcIzehD3ywsQ4gRnRE04Z85fe5h5Qds5b0jwHKYbVy55BLe+eLIlMz/CG2mvAkC1YoClvkhRUv1aF1qMBB/aMJwnP443U3sPOMww2RAp8k69GuKbGqZfKpQskenVPppFQGmdQCTLxN9ywNI8G2GYHkxoQSJt3rraBgUNWO3G00iA27ODjLBlQ2pa3xvDQwHKgP1Bbp+KB2s7k45OEzvUBrrG0Lcu/GlNK1bQp2vIfldDoP7DUdwEr7cwDGnP1zG69CGZgEcSbS67mikSj/dTefEawsXtCpMbpXv5j68OjKc54eaZbveLs7yhnkEEjO2NdMCNK14yfmquJ4owTWrzNdJGSpDI/x6pZsAFunWQhami92xg="
+  "sha256": "7b417c6870799ea3c96ffb8f3ec435f9c142fd33af8ef8d9ed8779a431eee624",
+  "size": 3233792,
+  "notes": "1.1.9 - Discord hesap kapisi: lisans kapisindan sonra Discord OAuth2+PKCE girisi, sunucu uyeligi + rol kontrolu, discord-lisans eslesmesi, ayri RSA anahtarla imzali oturum ve 10 dk heartbeat. Lisans/makine/anti-tamper akisi 1.1.8 ile ayni.",
+  "sig": "aINfahYaxyAfxtBiXXcwH/ahWaaVg4Usb2MHSMBoV7qblcNYEY4YwqVxDDAuWuqJBR2l/VLRqhgmzpl2Tw2Xu7c7vQEb/sCUb1CWK30aAsrdvE9zOvY8HK7QX/2c6r4WPJQWApW0XoBbGu0mD5aunKefZ8LJiXVZR2nFKnnpwtzsLw6WUkzHE216fHQqh2xXf1eG66dUTiXWiTl1xopL9866Nla6QVDAI+QPwBY+LFhpNGvToYbGtO/k7EVoQdl1C+MQPdFR5y8i3ZLcjMr64fYCQ1hQxxEM0fAc+6ytw3MS+MeHdQpvNZUSanMNdNaCh1/1ve4NfjPauzvcwbhMIsGAuHmCYOq8ZU9HbGUqabZnOuT8k3br3j0U2/wC6ANBgVK+EKZlEN9KkjBysbVH9nfRrLR923HnQ4+NcdHe7D0R9pn+IUBJDsMulkACawAh867U+kyZLtCgp5J8HfUtujwVS7wYxZw642Ke2oluAK4bSv41Rsq7vuzrsGzYy9phvQUCiZqJw/I0S/1iXO+WJMQw4wUgSisuJGaHsba39xnmjW3vsijIeu6my5Oq1QOCF319eG733jWlE0l9+vLsCxTcHJsG80E+kz1PfgLLBXbqzdkBMV1YHYCxs7umW00S+1KZcUGLEnHPi8e2/LfFi4yfwpw0oDO+RUvnj19BxIA="
 }
