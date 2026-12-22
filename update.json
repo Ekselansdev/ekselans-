@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "2.6.4",
+  "version": "2.6.5",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/EkselansSpoofer.exe",
-  "sha256": "7ddcbcf444fab64f55c26d09d4d18f3ce41da369017f003fbe361a8bada5cc8b",
-  "size": 2692616,
-  "notes": "2.6.4 - Discord hata bandi: buyuk nabiz atan uyari",
-  "sig": "OxyaiA1K96Tluy09LHVkrk2mtLPj8rglQZvLigo3olXyqOKUzezj/YnAMVoeYBqCZO1QjoAUjaC+B4wb5sM4ZZ3M7VQ8Z1mxpSOCiYyY2dgUGoUsBjJc377Ff8XEWBaB6iSXKh/ldr6+Y96VELeqRIkhZ18Qo4qvIeMcHSIGGS0Bdd3nkEg2e0jV4kB+jGsObR+4vwASG/abNJLz09js+C+XPxkpyxDVVsMpNfcZxKMhgndsFQc5DlP4XdQue+GGSqI77Sdxc82qeQ4IxzXGD9faXIE9sjZtVWNsMCuoh2NWaoSJq0RIiwBwceBYbqM3XkQcNKIX1xkWUL351ReNwl0IybEO+D3yAtQtuckdEy1CT7X/k09IcSV0rVGyfAdJygpcL7DFgfwmTccrYMavUse+TPe3HLjVJ6Kxvc52l1JAHppMLVVdxmduJ/uBiJyPRDpGcYszhAH/XftizaSjxIGAMjw21TQRrf/4bu21mqUkuq6yHzPxQM348+O7JD2TaYlJA9piQ1TFamyyF6cqNrc8zXORFK8oyQeqJkJG2sUx1yjHICXdcvbDnLLd1f0H1r66T2qV/Y2Xt3KDmOrC68E+tpWqiil4X4ao0SgoLaAgKQuePdJsnSatNQ7pl6wM+lIKbVxYf9fnT93Ip6x70xUvLL+Kht+HTMV3Uei34Pw="
+  "sha256": "ac6840ef55137df718d3e2078ff587d9e4c16384c00dd84acd322a0ba0ae0b93",
+  "size": 2694152,
+  "notes": "2.6.5 - Her acilista Discord rol dogrulamasi (sunucudan canli) + 45 sn heartbeat",
+  "sig": "DQqkoqlEmHWBmKu4cygeZp+k6i5glLD2oVUggNeTOusL8zmspTYE9yeLEsXFhv2iQq++5yMN7pfhEyHk5AUCGGL3PtjQAAdMMynkwvnQcqu4CG3RiCRCKOW289YxBEZL79r0mxzl8XHPo2hOmUb81K3AXLnAJQOj8PZooYPbKHVR8EhcAU26pXlH+bHdABa8gSGm5OxXXVcG5QXCCYpuBO0ptpOeElW3p1qCwTplAxsEosd2RnemB2o7oo5yFbhum8x8KGBC4f1WJxyTbh963H1VEpFumMbuAVpaAqNA9kj8Zx3w9BnLAoMHjucyHNIib+x+7VOJzDb3EXhj1kbyh2F7IeMYLbs0cRS0U5FtBLEiIhT20cVFQ+pDUuMwRM05dSrzdN1cNB5TzYqQaybu7ZWljGVc2p7Fqv2gjdPuuEhnbUG6x0R6lQI+zmxFSwIKzhUgF+OqIF2Z7HNS05Kt+00KjI2RYep6t7WlrDKNU8yoxhykvnrmDrwtOxy7dBvLXZ6rvpa3RoHnXpV0uu6aC6rT9VOpc9PbPHQBMly2hPmIEjqP84vlMKArybUn5IMHoc1RpUlEjm+v2t//Hbn7K7/N7j9N0LoNQrOloYq4nnK+9Xh5q51+ahelnp5KmudU1hmoujI8AB4qWNj/xQVw2uPieWZx8E+e/myQb+rsg+c="
 }
