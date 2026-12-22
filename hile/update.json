@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "7b417c6870799ea3c96ffb8f3ec435f9c142fd33af8ef8d9ed8779a431eee624",
-  "size": 3233792,
-  "notes": "1.1.9 - Discord hesap kapisi: lisans kapisindan sonra Discord OAuth2+PKCE girisi, sunucu uyeligi + rol kontrolu, discord-lisans eslesmesi, ayri RSA anahtarla imzali oturum ve 10 dk heartbeat. Lisans/makine/anti-tamper akisi 1.1.8 ile ayni.",
-  "sig": "aINfahYaxyAfxtBiXXcwH/ahWaaVg4Usb2MHSMBoV7qblcNYEY4YwqVxDDAuWuqJBR2l/VLRqhgmzpl2Tw2Xu7c7vQEb/sCUb1CWK30aAsrdvE9zOvY8HK7QX/2c6r4WPJQWApW0XoBbGu0mD5aunKefZ8LJiXVZR2nFKnnpwtzsLw6WUkzHE216fHQqh2xXf1eG66dUTiXWiTl1xopL9866Nla6QVDAI+QPwBY+LFhpNGvToYbGtO/k7EVoQdl1C+MQPdFR5y8i3ZLcjMr64fYCQ1hQxxEM0fAc+6ytw3MS+MeHdQpvNZUSanMNdNaCh1/1ve4NfjPauzvcwbhMIsGAuHmCYOq8ZU9HbGUqabZnOuT8k3br3j0U2/wC6ANBgVK+EKZlEN9KkjBysbVH9nfRrLR923HnQ4+NcdHe7D0R9pn+IUBJDsMulkACawAh867U+kyZLtCgp5J8HfUtujwVS7wYxZw642Ke2oluAK4bSv41Rsq7vuzrsGzYy9phvQUCiZqJw/I0S/1iXO+WJMQw4wUgSisuJGaHsba39xnmjW3vsijIeu6my5Oq1QOCF319eG733jWlE0l9+vLsCxTcHJsG80E+kz1PfgLLBXbqzdkBMV1YHYCxs7umW00S+1KZcUGLEnHPi8e2/LfFi4yfwpw0oDO+RUvnj19BxIA="
+  "sha256": "94939f0744cfa20a2e5e3a30684ff62214f196e4f700b88d90da9cdae625d0db",
+  "size": 3236352,
+  "notes": "1.1.10 - Discord hata bandi: buyuk nabiz atan uyari",
+  "sig": "SgCQIx450zV4FoWQaUhsOm/aUjyU4JVsuYNvxIPP+pZCtbn4fimuQuza5AenViv7vmZRSWiooqATThmnklCKelb+lwM6pgKCpoiBvbSVh1IL/KT5k5MpEU15Q7SxcoriZZHHyZJqq0JbfDPdZbKwfEfnaHWVEzJEPRzaNnWNHLIagvbzL2rdiFMNRuWUsr36ub03H0fjSHGcwNX0YuNobs8WgLNh/P5X5rJGjAyiz2TDWBvLaQmOY3pMHCW2syZmGz/+eqZXm5BSXdGET67QOCsVXMQ7XhTfG63EN/9JTF6yA+bHmfXxUquLGzA50ssqXz0UoFzY7lcmbgxkViqFqCvJ4E2lr0zPdM0Xkv4pN3GH1z9gepfh3lo+sRGsNanPWrFZKwy+98vOhhIcyQHgw/MS38x+Ec/mLhhmCbEQ4D626gwuD7XB8rzDqXwcwFfg4fzBTewlPVifzeNjm6INhMiXbfeM7yk3QPvu7mmNgP9lGvHPb50w95HIXqXVlWxB/wrapIsZFDCdKQTK0bUhgKeapPv90qTHxyMVdJeIFsGD3v2h4lTTl2FAIRoHmXc7sokt5tJthmE/i0AHtqwHRrv5e7rFSgsIxj3AnGt6+FA6Q17zSjwZujY4mKAGjsj3fwXb2sB44p3FPuA/vrjUDo230adtyANWb404RG4Bldc="
 }
