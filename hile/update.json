@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "6f0eba9ebd06c3652c213944f5fe7e0aebb077eb2e02130c29331bbb6dd53092",
-  "size": 3165184,
-  "notes": "1.1.7: menu guncellendi karti surum senkronu (1.1.7); 1.1.6 korumalari: anti-tamper + HMAC lisans oturum kilidi; deneme uyarisi + guncellendi karti; END menu/Home kaldirma; Rarity renkleri; ESP sahte silah fix",
-  "sig": "n3VEwiAnqDV3a4Y3FDKMt+BN07JhBv4L8FuE8JF/SBKVp0PyPjOr4OXBmBBh0K1y2Us139JNurQW7lIvoZEkZRPaYzaST6n/19kIDEfsaUb9/LLb3RFmbhylyNCcbO4QQLxnuzp5tqMowFxbl0+dnk2/V6Yc2VEVrnpFcsN2V90QHJWB3fUXzpYk1hDv/gVwmtdKdK9yHZwrtvL0y9PfDXrEo4EKsqssS2ccTrGb/Lnwd+Q7zHLAltWHAPEhO4YXsYG98vnCB5VV7iaj4ujUwSNSCOC4t6Vrh1Tm8lGN5+jCIif9D9Ox1mXloTatjTvNiObNxzoIGSprnD/5vIuBFVHPAxMWNQMm4m7TUpxd2OI9jwWxXevbVBVhi7nokPiAhPw+itr4+1wwuHFwwf3NhTxVx0IMXsBBeEiua+Cn1wDhXLYbh0u5TfrCGPuVjmI8ZcTOMmWnL5Bm+fxg5205MXMFB2Lg9/PKm9Ix2gM+OaFh+Z8yDwCRs4j2BsKpjdODnORVo+82Zi7jYDOuJLsoypPBgroB0utzKj64kwEO6VvFoLQFagJyU9WARkYYK48oeT3aoG59vlDAbTaX7Apyde8HYUAT+BGQfRDTkVTG1qdL75F0D+Yx7plFNG2L2iVSHN+w/mmbnID75Et/1YW/JgmMnuCPMSXG7LldvW9VllE="
+  "sha256": "fa94e3d60fd4dcc06d64aff4c8e814be1ab2b5a7f7e8a9a3f79eb5e8dd925fa2",
+  "size": 3189248,
+  "notes": "1.1.8: azami koruma - sifreli stage blob (diskte duz DLL yok), VirtualQuery tabanli .text+.rdata self-integrity (1 sn), 20 sn oturum dogrulama, ThreadHideFromDebugger, launcher Dr0-Dr3+DebugFlags, XOR-maskeli oturum anahtari",
+  "sig": "ksGrlQt+l1iHxJ/L8DFMLVaKfIbiGWAlVGQQf/w8GPMsjWMq+U/zrLrDLjL66N1AFipiVy5o98HQR0/Qx2sT3m4iluySD/uyLjrHWNUEp8tWYla0Mt6t5nO2OA7+MVUoqF6+JFXMrTXFfSzdDrmJsqo7D6WitPHGxlP1x64OtHWOPmipsLaj93NguN0t15lB2M4dXoosEVimYSCFec2u7AvTkwYXXkT15ix0L5eeoI0FDzkvyWCjgMXA+ZYXVJj0lvAE9cUH3qHfMzmJXspOmhvYYJ0KKrfy27PlSQ0gszorgZv0EKUJ+soJt5uDcIzehD3ywsQ4gRnRE04Z85fe5h5Qds5b0jwHKYbVy55BLe+eLIlMz/CG2mvAkC1YoClvkhRUv1aF1qMBB/aMJwnP443U3sPOMww2RAp8k69GuKbGqZfKpQskenVPppFQGmdQCTLxN9ywNI8G2GYHkxoQSJt3rraBgUNWO3G00iA27ODjLBlQ2pa3xvDQwHKgP1Bbp+KB2s7k45OEzvUBrrG0Lcu/GlNK1bQp2vIfldDoP7DUdwEr7cwDGnP1zG69CGZgEcSbS67mikSj/dTefEawsXtCpMbpXv5j68OjKc54eaZbveLs7yhnkEEjO2NdMCNK14yfmquJ4owTWrzNdJGSpDI/x6pZsAFunWQhami92xg="
 }
