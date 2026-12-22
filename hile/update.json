@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.26",
+  "version": "1.1.27",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "0d404a5947aee03e78d6c67fe6d7b7147f5b6d5b4f2d18a2ed07670f03d96de6",
-  "size": 3887616,
-  "notes": "1.1.26 - NPC ayarlari kaldirildi (Target NPCs, NPC sekmesi, radar Players Only). Kamera goruntu alani duzeltildi: artik kameranin gercek tetik kutulari (ZoneObbs) ciziliyor, ic mekan kameralari disariyi gosteriyormus gibi gorunmuyor.",
-  "sig": "KKN4abViHtqLvp38zfQmVchbVgZMdckqJrbPaQSHu5TMdBs9nfeWu0zLvL/0GLOMPkjgu+1qFeBK3dnf0tF63CcTdqsmnvVI9X4vdJavM0+VJmubPY2djBk6wFydkeyP+bsNxhAdOc2EMwTeYnfvF/1cC/2qd4c9/Z2On40mzk1d1r7E9bkZWu+earZuQIJBRSOZn0sv+sya4wQCZTLejgYElrU24BiNxW4NVs/uHu/3md05Ij1Wb/z5eRFYO5CGs5EZk8dRB3WhLWIb2Z6ANFE4IgO3yazFDDgScBs91Ht3mpHbtNUTayp6nt1EcO4gomHLTNHOOcoeKqv7Egz6MOS2xkNLNLFJNmKV20P4xLhyoQGxGoBrp/glfL6bTPusHG6kzmpXslnJdcVBTu6Cctjr9tfn1i3whkCK+ZlPdflNCUemhbND5ANt9ohXnsCOYIkpX86t+rNyZRrSa/e4jwbZtFwr42ZaofeHpAyIcgOBAYEEiIgvmQ5POMn74qH/jJwLod8YlkiZd/IKl3Yj6L9ImwHuef/sFFyPAikSH+cMQFNuxnve2WGR9KzfZ1iAtepIG3krPjNAL86P1FXmr78NcX9yCvppDHk9HRi8RyVYNmZ9gtuwO2mna++z4Rbthb4DuUQcdRqlP2xcM0F/3NfwQYn2AHcKykQS5t0W+TE="
+  "sha256": "33a9b03dd36872bf5039337c4a918db0e2cc5201c48a719f7e4743a3a1733791",
+  "size": 3894272,
+  "notes": "1.1.27 - Dusman can ve kalkan barlari artik ates ettikce azalir (hasar takibi). Yerel can/kalkan degeri dogru okunuyor, kalkan bari oransal ciziliyor.",
+  "sig": "vRPI3jpT6aNU/5RWa/tZnlXuAJw53hL2BLHb8nHj9uR+z9b3DgL7h4sVw2zIZ0Gj216RPg8Ff7fXaK+vo6jrq6+rlszd6hQOHdJpuIGeEDreCu8kSKBBJ9oBEbMJvKehpmhqtNeSQvMkV2yhvz6wXvlx/L1Oltw8/2HLnWJhJQ2bEnI+oSQ5Nvi3blTsRYt7s8DsSps+xu9P7q4ue9HbUSpr0YY9CuBtFQ1M73WkOGFGNzoTJcn2Ssi9dU6LeUXgYG/zHXpf1jN7R7CbRVIMIrj5Ekm+SfBKX6YAGNHkWje2m0hkamZXJT54fxzTJehDlSjao8hyNtHuayQC4S0ehZ05omPLYzBhF7hDPvP9U951AhZ5WdtsBka/epVGmmumpYa2RqEfySD41HjWil7rB2deX6cvVkODRmKeDrAOiLC/q7C5HwRU5XTGzPB8hRjRWxu302AHirfqYxTqY9GDFS12vRDxkdh+XuTivr5wYAcdHdf2JmtzY1KCN/cQaNf1rcr7qUYI7W62mhXotNiHYjPaxjFhFHpfSa991NuKDK27g0i5H9tM7kEvrvsXb2vWVVimfLugiWy07nY5FejkulXyAbuFApRlwjc8ax37OyLuWqL3NGJAFmXCjMfSgnlUV0fahzq0o+NHI6DmvUvonByS+dCXS49AVonFFuL/toE="
 }
