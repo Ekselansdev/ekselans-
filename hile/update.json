@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.5",
+  "version": "1.1.6",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "10686f8e38b24193b37f367c186967c85eb89394faa3ab7fd8f04ffed6f56a67",
-  "size": 3144192,
-  "notes": "1.1.5: acilista 5 sn animasyonlu deneme uyarisi + guncellendi karti; END menu, Home kaldirma; Rarity renkleri; ESP sahte silah fix; Show Teammates",
-  "sig": "BoPnpBKVXjg8XSsfgG/3gOHAH8sH3ka5Zk1lWT238jYTPZTWH5XKTFyRs1cC+HlMRnHPwoxR7eQU5sU1KwE63vfX7lO6oby4BVxwzUI7KVUBwB1LRSNi17G9UQ66pDPL2l+gSV+25sVzykRt/bo/hagvNsMf6u+3ecRgyGVyq7j8WWPwYELslUQ5GOkf7fXZ005Scxchk4grm3ZzqzFDiFSWgpdWWCskFtl/rqdwec8RKH2QF0BEkZ1xlH7sEUYHEburO1J5TB3rloajOWnw9ZjNA+dZvGJ6LauewNFi1LX1zzkWn8RQ/hqdBZAF8wBDO0W5ZYaMCLnZ5yyN9eyq6iGVE2BUORSQL4Cl9U0GQzP78EytuTByQakKWvFa/on/SSxvdR2gdvfDzfjGubefddLXVfWtNgkbIzNECs+YU+b3CPALwESY5US1WrOMzx6cqwd7nXa0pxq933qLgPe2EPkk+1mT8N/1XGrSZSE1X3YXKQJdqUDXFFFtAh19g1fswmnFemkvbTzFCaVThaJRIFcYkwIpAgSBzul679KxFVDGxGJFFt1aA4aOeXWVfb6JWwEsV8CoLdqgwU+Ww/2erNRKXtuJ59cZK/xMdpYPj3bM7lyBtFg5rdrFeJTOqXCl4nhR7GYjJu6Wpi0LhSGcHQRXfNtocfFjW6ZVsGWwDSY="
+  "sha256": "d3e0a12e704b72a2662d5ecdc3cc79785bc2dd2e4466fabb3850ce2e7a87bd76",
+  "size": 3165184,
+  "notes": "1.1.6: anti-tamper (anti-debug + .text self-integrity) + HMAC lisans oturum kilidi; menu deneme uyarisi + guncellendi karti; END menu/Home kaldirma; Rarity renkleri; ESP sahte silah fix",
+  "sig": "V+gB2r2pOl8STscYyU3V/cgDrHhq+yDXDRTv9CQdDN76oCeWXsdPZryDDErixji/S/tdCy5u0seeUNpy0r16xG3ltEx3AWhvhb5KPifLfMXKkG0jp/yb/GkzBf+kYM4YY1MnP7fYP7d4w9W2Q5szHHz49PdjlcNBkwxWfjwBzjGHVLtsUUozJXYdJr463Y4bLNv86oUxK1ljXeAd1/tEp+8WqltJo0em3BxgWD394yn4oRzSQV8yuspePb4bNp6XLtFtCuT8qNGezyB+PwdYW+1yPCvMtxZhwT+IHL0zNiKVlbrAYOrqyBk1T9/B0W5VQtC5MSWuxm6rH6Sfe3ZskYN4gBdvS3JICG3i696gSZtuDFIt9ovsy/sRw/AiZzcBT2qsPN7M1BR8o1R5i5b15P8IkHZSX/rDU4aDc91i9bxDFrFf1318oglgui8+umN+fp6TigfLMsSJsTVr1u/qcpiY2Y/IH/RET+f4D7a+/Zir4ThlW3BDk9Ctgi+rp4fFxzCQxuALP+axfJyMOGHI8Hag2JD8aVZSKHlofzqI0WLMvlXcO6XmtmI/sbwZz+XBdrcyHwUSN0jtyis6w/L7mMH/Fs0xokPY7lSrA3F8avxUwxvVkD0UDrC23ZPK/6gCVqDSnj4uVy3e3hXMLZSVE5EFdshHpMKJlz1wDiho328="
 }
