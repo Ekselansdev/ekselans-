@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.11",
+  "version": "1.1.19",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "ec71af17db1423a67dc55ad9ff2fb65e6fcd34dc6a0bf82b03d9f28ff1dc3275",
-  "size": 3237888,
-  "notes": "1.1.11 - Her acilista Discord rol dogrulamasi (sunucudan canli) + 45 sn heartbeat",
-  "sig": "ZCes/1iPrXSvUe0xkBgx/470TZhZ59O0F/T7V5u/+u2Bii+HuyP404e7bg0LeCtDGyV9bNkQE/1mNKso+x+C/Cw11B4cVAAG27zFDwgg4tDQ14yk9d5FSS7Xh4G8yAbQ+vawFvp5O2ZtY4D2S7j/0YvHbAi1UgYeYejfWxLZ8DTu54NQQHOvKkj5P+s25bJAnFs+frb+OY4ooploUDh3LO7VmUz+1NKV5UvLHi0FyU6Fy/W8438ndQo+7g+Lbu2ifnrZFid9JWgOnfuKxdUHsM+vWUOXAj0VUkX/Zu+GOglBuN6/nE5A4VX+4ZlmPGlq1i9dfOv2GvjoeEbGwhKDn4iFhNJeU5IyZ9/032z1L4iYfOaElZrwcH4r53nCbiJ6pawHiDMEQZzwVgO6g1XEkwpxnfYL7T6624by+mppb/xet6UGMOw5FDUwLhMb9JeiyEEVNeL2Lucjt5xxuG6xyIIkJJzvHkMVmUk2iU6SpAdX78iqI0s8p4U3yePxFVIu8h+0lldT9504fsv7BgdfjPR8YCIAe90IDQKTSfSh2HDGRC1ofw6a1WIMewGBk2yS6b019d2VzCoCXOBJENNBWKA720npmZ7Rss3OocOhep6AIzNyrQgwTpTItz2qxNQ+D4Jxnc07LiahbBw1T8gr3g8l6XGND8c2A/K5iOy1j9g="
+  "sha256": "ec6debed4165282e757ae5a4e8a9b98be74409f3c4c68ca175734fa19b54a868",
+  "size": 3318784,
+  "notes": "1.1.19 - Arac onizleme paneli + Chams gorunen/kapali renk ayrimi ve hata duzeltmeleri",
+  "sig": "ETpi6SN9eX86V5qzAWX9eFHNpvTkDeUg7kd3jv11JmdUuYBR9iW66LBTfMTVLq7QGxx5PkwKkgSGGSvGRmy5drD80udn03cEj2IfSRUwWulfybdT/c6tiUswTdSg9pjpuU/OXhq9taGyQtfCzf5puKlxnMQEOEapmrOZ8GIdhCL91KK0a+r0pfwXwESMkIGzITH7QEfACYnodrRxoyoe9qvCc4hDN97/lbrHBEkPff9iwb9og28j1F5X/Z5ZZLbSSOTQwOKt3sNq/RcGPSViS03LXw3gF6nFK7cby8OyJCfhDR44/eWfejW+lf+liNyR+JJ6shpGbwa5/4BwudqMXMGRFLkXyELYBssvz5hsLJtCwxzntAbP2SWFgRh/4rMHLrGvnBu8hdPBb/3XdMDwJ8DVe1/SMwcq+3DQWPt7ddEvnC9w2iapDMsMVeFjR+pMK3WtzM3cqByiT2CJZjeRXgQ2l7tB6Vv3quIlXniGvY24oR9pPjoDtOoUXm3w1oXjaeGZXuswhRCITiqOxDr6eHY5+mv6pliISdmGQYeuXbWA+PRRH0XWheWpCXbJDIeZw9lgDdKm5wZP0DRekVp0S5vR5o2ZpDAdzNjK2+oNTRrP09sWr4cxgVRQ+IF5lVIP+FjK+9pQJh4eaJ5IqC7gQWj9GoZMaEIKlqE8NALA3hQ="
 }
