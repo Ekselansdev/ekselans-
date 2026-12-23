@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.42",
+  "version": "1.1.43",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "382abe782eb5081129700c75eceb143f3ea4ed7956edf79827ff75c063874bd7",
-  "size": 3918848,
-  "notes": "1.1.42 - Roles tab cleaned: role rows show just the role name and switch (no ##role_hdr text leak, no duplicate colour swatch), clear on/off hint, per-role default colours, TR strings added. 1.1.41 auto-fill and 1.1.40 ESP fixes included.",
-  "sig": "QrrSLNAluTIk3tHQuIs/SJ3MFIzfk1Q33Es/zZsoN28zNDkCaoKn0VwjDcbqEVbdUE18fIu2xmtGOWM9ZCooGmBpLcnayyMNuvm+JItWZnfeirIFZdh05M21PVVHdyLMRZ9buRRFRY0l9x5fvjuFCQYk4D7TgXpJgZh9yU6XpS/PYYWN2v1nYah8nsL6CVa+BTfY7GKoO9/zaGRg7U5WVln57kT6CyLzuPDgZEKvsPPWXJjTX8ITOdftN8VuGZqhwAR8nXlBYRGe3eZkN/9rzLnemkt1HM3OEgmNLVxG0n1PZbosqkd0UZ0H+ClU0mpgxurbyCTwzYfV2vQsu90tUW2OxfsVsrjVORIdd6E/zGyBBCNLhEkcjXAAHpbkpGQZUGKl50yHMFxuQA2ydMy9uLumknRY28g0skQ/KNJmefvLN3Y3NmjwrE3Rv0afiCAoK0nnAxZNVGa5loPFTkGMt0EQvdbBZEWTbSQyhEtdc3pU0ubIh1DYLezSXezorP2g4D6DECotRghTsMox/BDa9i2tVpmAwBRqmaOQbEvPab6ktTud6WubKfjW7VahiCkcYDR/v67Gg0IXL6Gu3B4Mawv9Jz59dovqYQ/3QrVjpPb2kIaJ6C2Fmerunx9HR9hz8WJu2ALTehUIkdXeT6oisIPRCGBGeqguZkKCRVu5+kY="
+  "sha256": "3b3bdd65fb2de1dc023e856b1855ed5304d77405f11ad19cb00217717a1352a4",
+  "size": 3920384,
+  "notes": "1.1.43: chams fix - RendersVisibleView._renderers is Renderer[] (was read as List so every player had zero renderers); fallback GetRenderers()/typed GetComponentsInChildren; chams decoupled from ESP role filters",
+  "sig": "QcvV4PX9N9AF+NsUEu6ujZZZC3OV8yqaRrpkVt1SFQei7Sjz7dj540YdDE35/sHACJE1mKQtrL0QfhpjymBs7dR9v3wKE0tbpGBm55lGUr2qZixoTVhaPT5sgEE3mhGhDAiHSEUXkeNQ3JcbntJp4hE5TmNA9SeYbo6mx+30+Aid2FZ1o2oVhDbBhfWUv2MolsxsunmktTi4QQ3xPDc724EBi752sEM0LU6IQEfjurERo2ut2RcIpC4fE2QuVjJOkkrZL3v5ylYi9jpfUlSwmGAFGXIS7vUsbjDTv04dGV6mmASRJ/HgWKoxTZ5f+sbPPzIe20I4TRbem8Hj+QT22nlne3RIugV+OL0DEYkAWHjn0QrogfjrvBvvOVrjBdmfAXZ2QJj90vwgt6UNzxl9WDwXB9dSYK2WvV9StSkCBndYS1sVqTbY97vNcszHVdzh/gtmvp2GSNYDnSiys05cesmk1dZImXj8tCk5htpfu2sL+kjabvGsdYffld1cIdETWnpRoUrerBaHqD9mw1EtXms9Hx9q4dRaNRMIscmgFrIdTajlNdZB20Ee73c7rhwMBFTcfYv3+o8VO/BIxp531LU0iVYGlIR3LHYT2xhtpnGwgk12pimhsz3HCzYG+hLHg/H/0+r7Qukbr/37zZHLKEmQfu3JyerXZkQ3MRnlf+A="
 }
