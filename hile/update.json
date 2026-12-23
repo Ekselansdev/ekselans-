@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.41",
+  "version": "1.1.42",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "5ba2cf1fb7eb397756b87f89926e58b6951896a42089d81b10992ad61843bbd4",
+  "sha256": "382abe782eb5081129700c75eceb143f3ea4ed7956edf79827ff75c063874bd7",
   "size": 3918848,
-  "notes": "1.1.41 - Every master switch auto-fills its empty buckets: aim target categories, ESP categories/2D Box, radar role filters, chams category, Vehicle Box, loot rarity. Existing slots migrated at load; 1.1.40 ESP and 1.1.39 VEH crash fixes included.",
-  "sig": "m3Zcv8kHHZIeYbcUnSixB+3b1HU72xyuMPixR1w0613E8Qc7SZR7NX+zwjm81yrU7xERHa91Iy3rTwTamW1suP/7GcHbrHK4zywglHz6ddyG2Aaq4mLyzJCBvCWb1aUvSgQtKmHsdk5a2eDkEWcJuP9px61g/cNbh2PofpJVipvanTurCSGG5Iwzd4Y9vDBCBPzxjPekhs0LHCvCWVS3uRX07QcTYi4E7evdFIpv0FNXgN1cLjKPfvcHym90eJLa9M7oS+s6aqTJimzDidBVywqp1qdUNXHYPxLkgUOkfftP0HADsAoFH91kH0WwhohM913vVSm28lS2X0zyFvoBVO0m91epuRxCP7sev6zx5xywGbYWCbwByVglMHB6Nq9VqcayoWcgWgUq5/0dREY2QrZTs9y8D21ESTc4yFGkOCLMrkeWC4RCkTwSrOiN5IAFgfN4PpbVIfL5KsmIZDhezBw0yQbQn7MG/jRS6chPJQJQZLvI18j00TaiJyCaI3JTxPsAN1XNNN+U8cvqOTf7tPkCUzSc5w+LjJR0D/+LlzXE78qDLYDobbJl8dm3nvXY219KT/0/3LOclNg7S0IMXzwWHXNRgyYdURwtyOnV4w5qqbMy/eBL7u1TMD9gMJaUvuohqiWKfpi6I9YawG7yBDWTEy6rc2WnrL1DMIHATIE="
+  "notes": "1.1.42 - Roles tab cleaned: role rows show just the role name and switch (no ##role_hdr text leak, no duplicate colour swatch), clear on/off hint, per-role default colours, TR strings added. 1.1.41 auto-fill and 1.1.40 ESP fixes included.",
+  "sig": "QrrSLNAluTIk3tHQuIs/SJ3MFIzfk1Q33Es/zZsoN28zNDkCaoKn0VwjDcbqEVbdUE18fIu2xmtGOWM9ZCooGmBpLcnayyMNuvm+JItWZnfeirIFZdh05M21PVVHdyLMRZ9buRRFRY0l9x5fvjuFCQYk4D7TgXpJgZh9yU6XpS/PYYWN2v1nYah8nsL6CVa+BTfY7GKoO9/zaGRg7U5WVln57kT6CyLzuPDgZEKvsPPWXJjTX8ITOdftN8VuGZqhwAR8nXlBYRGe3eZkN/9rzLnemkt1HM3OEgmNLVxG0n1PZbosqkd0UZ0H+ClU0mpgxurbyCTwzYfV2vQsu90tUW2OxfsVsrjVORIdd6E/zGyBBCNLhEkcjXAAHpbkpGQZUGKl50yHMFxuQA2ydMy9uLumknRY28g0skQ/KNJmefvLN3Y3NmjwrE3Rv0afiCAoK0nnAxZNVGa5loPFTkGMt0EQvdbBZEWTbSQyhEtdc3pU0ubIh1DYLezSXezorP2g4D6DECotRghTsMox/BDa9i2tVpmAwBRqmaOQbEvPab6ktTud6WubKfjW7VahiCkcYDR/v67Gg0IXL6Gu3B4Mawv9Jz59dovqYQ/3QrVjpPb2kIaJ6C2Fmerunx9HR9hz8WJu2ALTehUIkdXeT6oisIPRCGBGeqguZkKCRVu5+kY="
 }
