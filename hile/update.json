@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.34",
+  "version": "1.1.35",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "d07599722e20bcf45a9ede46f232f092cd8360b1b403c9769f63323cdb27e46d",
-  "size": 3907584,
-  "notes": "1.1.34 - fix aim lock in hub (Lenny) and plots (settler/hubber roles -> player) + aim range 500",
-  "sig": "CKBDZ40KauRlhcFGc0Uc4gVtk88hb/qMn+Pgyd9qs6unv1HVntjbcp44Jt+b/cD2Dyj/+hD5HLicTw+PKCU9jOC3Zv4lJhenNIZPDkryOH3IXZVwdvTwPJxZ9BuKj2WS6g2tvjqtTuvTnDv/MWozQ9RvTAl9hPPMPtuVaJGJRkb+zW77vUtqObITSLoaYuOkcc3fT0VIMetVOuqKxjgeCto/cL+CWh80hsJCsQeqygUWKNzIJ2MnTb3Z0yHeiHy06ME7cJV4C/COmkDX+PVspBF6aeVW45hm2EscFMUm2LxLi+JmAaL/g7MFfAADRQ2w+ABpf/7XW9CPG4eA7he3FFrXa4oVcsiA+sARUaIWlKXqxtK2DcD1qPOhQg+mAkGvBR5MVh6KFuSWZIx4BEph7yzu/zOFzaXM4Fxu0Z3jCIIv+bLqmTPOv3L+PQE4jkPEltjHJm6NIlW0s0Sz3FZfzqRt74wp4EnbZRMYmc0W7wUE8uYnmK3Gfm2oe46ssDcNLGzWLK2EmtsxAPh05stQeoxVjJ5lqsdL/N5EBARlpXXk0eSYCuQmegDwEF3/NtLC+sxbH0CIZr4j5+0sOWb9VHtlDypLkaVExbuVOpVJZaAXhU++qZaX67aYGCWdOsVADaTtkYwhmHe0XHzb9HZ9070GeMIZVvwSxV4mW2/13cg="
+  "sha256": "695942a3ca0b1cff3b6cce34fe5fa94ebd3038183220a5d7bd7c3998eeb9e358",
+  "size": 3913216,
+  "notes": "ESP Players preview: animated showroom, role pill, ESP chip, weapon sprite",
+  "sig": "IAas7yGbaLyIhfGxy8axHYPsiB+eRYXvmF0wY8xHA+FVtenqo4Tcpd3P6UDp5qF/O3OsWM6yySw4VER9ZaLNVyrqS6C40v5zbbuN6RVVk2I08G0vfns0MZcCWLabA/cl/uUKgyJNhiMGCaqgjp6qqkB7K6hhcRVpGYDUwwZQkbhzfdElRpBWP224Ky1uSExicWWAcBBYB3OFDwQ2nIu/2hBDoUiNdWClHG8tgeYrvk9xaIOqqQUr7hwLyZJSR1ef8a2TiYzGWaAf0azl52GXr8XTxQTKuMUuNLnNs0qjm6perW0HMDn3sMNdmDpHEuMXkozjqviZFUqPIletwqSo2BQTYjIrPcaLHtGP8Sboj8RzO4JKDIBofWC3KoaUVz2hY0iztGqdCpHz0ZMHUGMLyp+riBE99WnndvGSIRJtPLXJYhPcTyTWjouD3CGiWuJk/jUH+vtaEIjO47XXmR58Svu9/CtWleAikYzUpufINM1Qrjy/C6z6/OZGZI2NFWGv3GW+Y+H/tWWlFMsK+pHve1iKh5kMVYhu35/fv2sJaOGThLDlM8BYYTgdlGD2Npx+MD7J3UQXwqb9Rj+cgqcow/SL2Vyd/LmT7YLClQlxp/1yGmFvZ59deBPsABH1yrLEyJSaibDcwRZ4JZRpNdqczwlTvVTOJPct1L08+IN0anU="
 }
