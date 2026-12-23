@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.44",
+  "version": "1.1.45",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "96e7e5cfdef7e8b398f28d2074523e181833b9d906eee03f7500d4ea46b16c4b",
-  "size": 3923456,
-  "notes": "1.1.44: hitscan latency lead for fast and vehicle targets, silent-aim radian fix, vehicle rider upper-body aim blend",
-  "sig": "J1ZKREjEUOlVPd2/ZgnBCTF9jmBkdcUgvosEP1ipvXnUkJuaE7i89Tox/wykSkXSqDDoH1J1SZKYX+7IuP70zSDZlkgJL4+OxHWDyyPEuyXiD7R1zyd3j8iM+D+KNF8QFGaqFudR20aWPrHaH6TkCu1xy8SGr7341kYD2jGEnQWY76DwMXB9HiV1/asj0N2foFqUGk5EOLxZqPLiTsN9RJukmB7EVwqqaDDCN1hGOzV6ZNWmvMmavByoI0D4ZQ2ni1C+z15AMR8WS3f65NgQmZ0ruAgOsiln5dSAZDrkphTTddv8adcoHmwRO+e0ERlbmzGuqSdGK1RvPNBDJUwDB+WlOlEN60ACpauz0ypTebe+BzLt613eyfAr1/s8CkHD41ktxzlQcbOpl1W99mj/TJ934TXIF+HWksgAmeECGJoaktJXyHFMYc88Jmgv+AtffPpwi43CGHJeW5a2jFyaau8KPe/psXuYPm9eywsyrjOYTTYhtrHbDgZHqNuvIQHamSlpBZSC16me9g9XixbfXs3Gyp+w4WPEkFSiy6EXsTKsXL+BIaF3ue2GMXnhRLfceHt526FxUHlzBaPQ70G5yD0oY22xamdYyMMUWMhtnmgMRvfEsXnau5FNK+jMDTavunlY3If6U9Y/0FZ3kw5xoTry5SzJ1J5jTud4FJy8UQ8="
+  "sha256": "6484d9d0719691ff03441dc081819b81a9a92d75b6c39e203406fe2c24ba9407",
+  "size": 3927040,
+  "notes": "1.1.45: chams covers clothing renderers and re-applies after outfit rebind, aim point and velocity tracker kills tremor on walking targets and car riders",
+  "sig": "vN4w6yMtKjTL2ZlND9JjXTYmuYtc/+kodd3Y6oLiXVlbob46dS/Qyf5HSMstP2va25PqpEMm/Zo4Sux2OwwXuXDNiYnTdkgtzHrPEQTxwsaS95u/6aHgwcFUVvCmzL9Y9iTAUoQa2/R1o+JdQSwNKEQZwNQ0J+1q/Gx6QWRJt/4VTYuejJ0ZtUI4dzlvl//irpaG62xB9pkDIuzsJew1lWO7Kdkn6V0Nb9cPsbNQvHSF+EYzkOQ7gNq94pWyHEz+IjEtYNJ9FAqYNiAWLTCQgZyE1WvKjueqYEnD/4a+tFcjU5blDpwtBao60nekQIznf7VCZmiclobvvbdcDT6zTrME4L2ncs5++DQTxaELMSoWUSgJjdLt+E/GtAJ02wFPBR1cAQ6cmVySvdlNRsJizV7XPnLYbbc1A4/0etRpOM1YwfpKedlYZhqXdLKR+t9KkcAKMA6je2WHvB5pw8ev8eWWb+Chf/raBmsFuBx70BKLfN+u1kB4xVDA4nPwQazdh4SQmSsUKMgstaFnufNvf/XxP3dMr4QVwZSFbEPXzo1XWxFt51TWgiUynUlEDu35G0+QQop6AdXLhAiYoMWFPZvpWdmO2YPJqUsQWMjRZNJZ6fAueyHTQKm9mCq44M8tVHbpe2HBfH8PXWHLqJO9V6aoplT/+WYJQvAb5vS169I="
 }
