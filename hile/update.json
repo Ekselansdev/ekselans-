@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.31",
+  "version": "1.1.32",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "276794347b05cdbcedf9981b124ee09451207b0c4a868413752653cd135e4680",
-  "size": 3907072,
-  "notes": "1.1.31 - Tum ayarlar sifirlandi: hile varsayilan olarak tamamen kapali gelir. Mevcut kayitli profiller de ilk acilista sifirlanir; musteri istedigi ozelligi kendisi acar.",
-  "sig": "TWR1n+WjuqDprQSFklSUZruUwaal/avkeflvA2gJO2p+XW/DXA8+/DqJ0V63VrVs3unfkow4jBEfVmvKGI6e7HE2RGRVqcwJ9KxEUn5AUUnnxesjz0yU1hzyXb444NpVfxU0UGTn4w6oKpq8hUeJn/Atd+V4E0euVqAq28dMBhNrZ/nSosXxtUl0ualllGft45GFlMejC4uGh/xjEQg+OMX7UhbqLHMLci798OfP3t7Qzlr8MGZqYevt7dZze5B+eI2PrUn89f9GMXMlBCoews91GpJS5h2nVe1m7Hv/patcFIzLpbK/w8HI3Md2O6DbL62scqQ32IoO/QhhH3vH2GZ4/awxYSwmC6MNnVnZl8E7dNYqlWR9qs1JT0Ss6pgkPXA4a1Y2bl7g8aIqVdEjtdOSxspTY4IzuIJEuKzrZdyBdJTTOV0DRLHrT/MYgTInIEbdawHHPEmNTZ6UXrwrFajPxqSKE7eZL5dgqahjwc4vyEtRv1+SpLDkrLuwWas8uH95lQbdiIVqe/YNGXy8nqKyqWXqOwn0ilYmdbzKkIkf9PmdE/XdUmVQU2UAxF+A2m8WIbxVNAHhbA9hhvfesS92RjBkeLxl0fujuFoYDJkj8C+Aas7sVhDQ9i0fOLX6pF0qNVT6SmOgCypyo0RJ32eGLsyoUeq3hwB6y0zUZ/g="
+  "sha256": "602adbf6f6a003df7a1148a3f26f75d7264cbd78cf89da4134531beab42a3690",
+  "size": 3907584,
+  "notes": "1.1.32 - aimbot max lock distance slider (0-300 m) + config persist",
+  "sig": "siNUi3e9E5WEVLK1ygE2smIM8ClLoLDM6P3oQ7LMFlkhLrtnSJAD6lAYEPksPyey0AqGXSqFejpXAF2gSc34kpeHcCBOMGtZWEHYAjZpoEgkCGlysNWNez0MqFSMa9eMj9GA+IJHc6zksSSwDRAzS4L3cA98P8QP8UwSirRdZRAD+6TdcKWwtjP8N0INkE1UZHYKDFAoKl9EjusPwv2pvQLVcwIklLIC1l8FpB+FhBSuxGuydIFBjGlCYzyxDFNyfJmk6Tq43qv6dSXhf0i0/Ol29m5gX5w4/ENY37blCb4WlpVmkcpFFgVetE/YO9OUwABUMhoQDJyrrOGtbmqnz+Kh2GoScrELpSccp8MKEBl4NrCbj70TuAFkdiUX0iNLyQmwOQlQojDA3qzbnuZTWM9TC6JiKU31OeYzthgl184qim9WchlTZTNQzVKZXwQwdnnTpRZ30mUTjOdRsk19iAMQwSiyvIB4obIjwDbwg5iVmu/Gd4osHKTF6QASyPAFfVMAcu87XJaUsK4U0l0jT01cUwz8EAH68B9URPv69FsPMm82VIaj1hD5eR8IdMaEp6JM4ythcdIJjujoWaYuHhofRptZKdstrqqzk50hF4nMxlOvY3pfMa40gA1It6dItZX0irtiIxPJVuevGUfAeS5IUrpfQYnUOnHKxOBj6QQ="
 }
