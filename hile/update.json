@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.36",
+  "version": "1.1.37",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "3daa5a840742552a5ba1d8b4d237a186eb263f10769ec88b75d70354dfea163c",
-  "size": 3914240,
-  "notes": "ESP: table cash - Masadaki Para piles + cash amount",
-  "sig": "G6PfgxyJPfH8UF/MIb0A1nWd2lXFXFj7j5YU8pDEwEsMyz0QWfO2RXcn4BdBRsTbuOjcxrdxXLQA6Nh/VbMt7dPmF8b7/rxJOCc5nj82NVg0MAfuqptVQo/yFcV8dnv5TjTGTmcW0DABFTaRyimYGH9K8E+Y5W+HaYpbmXqyOsJ1/OUIRVQLyLSRsVGiHR28PvLFPrQs4MTW1j+lWkdOUS9n9/Z1F+fFRhyuM+IhffZxaS4YqsJB4Hyx1ICeMrlyaQF/unAXe97aEVG/1+DtBxs8uPm2LuDOnSs9J3z+T5Pc7bdvLcPpSFmAGPqQ1rwaVgeFwWLxQ19ZuS+yd6fwOAUiOhfN8+IZT/IowCKESn5qmJ07b9YtUNcxGvbI2AKV5M7AjKjOYNIEAd6Zx2bH0uWe+AcCO58ZJw2z6YqC2h9BI3YXKqIhqjm2KNUrgvtcQyjcYo7c1wn/+T1uzOWfqUF2G4p+f2m7wgzXXwiUb1cq/h+BZUcp8nL8Bbxix3VhZPEVW0C/vqROunAZq/STTD1PleCZK3MZ0EQLc0OrHLnjxUmA8Saz5MBW9BTRbS8hOomjbMDLfScTRaDEutaFshtgt/wsc9iq4E7jnPqfUr5FUUjYUCZ0NAhlhhir0t8o0OSoyVNUY1xDcif/Uq9NhwDJyg2iFlNyJdEqK7eWTUQ="
+  "sha256": "35edeeba84ed9a3e4f777a556b2ce1f9a4c9e7c309c384f1fdb5b5b9e3f4a319",
+  "size": 3915776,
+  "notes": "Stream Mode: auto-hide overlay while OBS/Streamlabs/XSplit/NVIDIA Share runs",
+  "sig": "vg6NurOCoXptx/f1f3cQqxM6CiIk23WnVZOPdQYUWGyA8Fso9e3u3nMnlUlxQIspgYP7LLaT9gXFhBOKILSyIIWDPoasuGowii9RlM20gbn5fokOjxtxK+/PfMdUF4sCyKWrh8q7oZT3pqQJ3g3OUIj2tRUJshW5hsmB1lUCPeUTcNqYLtmS2udvdKp+gTIhaF8mDuGCQum6JljG2iRwXNzRPK3gTky8pbd6drGfbz+YPT9IwEUG4HmCSx0mVeI8s2933KFb6DIZYzkbBZWfnRPYbUgrJOSmabrvicQ/z+CLAizwrJXbdLVH+HPs1K8GDTIJsF0YpoQlFhYXFb6oatWVr9pZ1+QuxrfapaBgxSFilWt63t7xhkYpxookMG5857eNLrhLO6/2K4zLXKj0gWJBgTZMEdi06Wp4WcyfzFiFwU4cOkFTIo6r03bRdPwSJF4GoCw5OtrmW0b6XDLjMT4ai+rHU5QF3OLGGwXSI7vv/X8G9T1kMYIC8hLNw8eZWRKebY7DZ1S4sWCy0TlHSyelpajKxIbJYD3Nj6tZAy9jNcVLAzigv7HDWyks1vN2Dd+aKXPYDz2VeXFKehDmj9G7429cLdPU0VM0Em7AFonUvavRQ++qNz1RjuLvQUMOsU8jrRlWIe3acG2Sf4zRByEdkHjIiLY6fGjOBzz85kU="
 }
