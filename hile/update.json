@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.40",
+  "version": "1.1.41",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "206884b564f71311c1a2407bc5d9bcf0e5647ffb45420776b7ad9a64ef5b74e0",
-  "size": 3918336,
-  "notes": "1.1.40 - Players/Cops/Bandits/Civilians ESP toggles now show ESP without enabling a role profile: 2D Box Off + no other flag fell back to full box; existing slot migrated at load. 1.1.39 VEH crash fix included.",
-  "sig": "uoXXMZkojZ0b9c6ld36YFDhzx4N/FRInj9FlO/jdTci3Qn+8UtFZhiSJNoXBbyQQyU1UFYpP6ecBoYcpypl+567Ez09n+e9WBROLYbaqogv6hnAim9wsGJdtOQ2N3xwxQj4TkQQaSdRUohhq98klGsGMtVk8qlmHqLoZyGjXc9Mf5jhgmbSJFF/xVlBFprcGtu+j9hFCK74lS6TKshBDHthIMP0B/DdkdS02ZdicFwnPe69G+S29XKa+kKFPw+LwSuWb6zi2v1616U6MRZ5fOKRChB4nvv2LpECnXVo5Mivb6P8MCJoWJMB6OQaySK80M80OBMMFc18VOrqhtLH1GUK+YmeW1mtjZnheeo0hn9gj/e86mrn0yz4BtsjwdR+mTiQoBCnQZj7T7y4GYB2eFhc6ECE3Pb6KnQKitKibMXmIsBkmzXrOy4FiPwgFk6EFHbZsNHv1kG8dsZ3dHk+GezRz5mgWpg/9B13jj6yWpvJq1tIIMlfpZdw1a4Hm9ePtJcH9knixyZsLRsg9VQrqzN3fyemSbIPwmONiPjFhdMEeaBLG79WvE0m96+M7pARS1EqViVfNQOqnkh97Obb/AMLSXYMj7aRyARvn0+Kfb8g2Y143k7hRa9oPWVycKNp6w9H0RgW2F8bxsJU6hbLAAy+Lgi+LO21TFKZFbMxiOlU="
+  "sha256": "5ba2cf1fb7eb397756b87f89926e58b6951896a42089d81b10992ad61843bbd4",
+  "size": 3918848,
+  "notes": "1.1.41 - Every master switch auto-fills its empty buckets: aim target categories, ESP categories/2D Box, radar role filters, chams category, Vehicle Box, loot rarity. Existing slots migrated at load; 1.1.40 ESP and 1.1.39 VEH crash fixes included.",
+  "sig": "m3Zcv8kHHZIeYbcUnSixB+3b1HU72xyuMPixR1w0613E8Qc7SZR7NX+zwjm81yrU7xERHa91Iy3rTwTamW1suP/7GcHbrHK4zywglHz6ddyG2Aaq4mLyzJCBvCWb1aUvSgQtKmHsdk5a2eDkEWcJuP9px61g/cNbh2PofpJVipvanTurCSGG5Iwzd4Y9vDBCBPzxjPekhs0LHCvCWVS3uRX07QcTYi4E7evdFIpv0FNXgN1cLjKPfvcHym90eJLa9M7oS+s6aqTJimzDidBVywqp1qdUNXHYPxLkgUOkfftP0HADsAoFH91kH0WwhohM913vVSm28lS2X0zyFvoBVO0m91epuRxCP7sev6zx5xywGbYWCbwByVglMHB6Nq9VqcayoWcgWgUq5/0dREY2QrZTs9y8D21ESTc4yFGkOCLMrkeWC4RCkTwSrOiN5IAFgfN4PpbVIfL5KsmIZDhezBw0yQbQn7MG/jRS6chPJQJQZLvI18j00TaiJyCaI3JTxPsAN1XNNN+U8cvqOTf7tPkCUzSc5w+LjJR0D/+LlzXE78qDLYDobbJl8dm3nvXY219KT/0/3LOclNg7S0IMXzwWHXNRgyYdURwtyOnV4w5qqbMy/eBL7u1TMD9gMJaUvuohqiWKfpi6I9YawG7yBDWTEy6rc2WnrL1DMIHATIE="
 }
