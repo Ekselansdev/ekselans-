@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.37",
+  "version": "1.1.38",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "35edeeba84ed9a3e4f777a556b2ce1f9a4c9e7c309c384f1fdb5b5b9e3f4a319",
-  "size": 3915776,
-  "notes": "Stream Mode: auto-hide overlay while OBS/Streamlabs/XSplit/NVIDIA Share runs",
-  "sig": "vg6NurOCoXptx/f1f3cQqxM6CiIk23WnVZOPdQYUWGyA8Fso9e3u3nMnlUlxQIspgYP7LLaT9gXFhBOKILSyIIWDPoasuGowii9RlM20gbn5fokOjxtxK+/PfMdUF4sCyKWrh8q7oZT3pqQJ3g3OUIj2tRUJshW5hsmB1lUCPeUTcNqYLtmS2udvdKp+gTIhaF8mDuGCQum6JljG2iRwXNzRPK3gTky8pbd6drGfbz+YPT9IwEUG4HmCSx0mVeI8s2933KFb6DIZYzkbBZWfnRPYbUgrJOSmabrvicQ/z+CLAizwrJXbdLVH+HPs1K8GDTIJsF0YpoQlFhYXFb6oatWVr9pZ1+QuxrfapaBgxSFilWt63t7xhkYpxookMG5857eNLrhLO6/2K4zLXKj0gWJBgTZMEdi06Wp4WcyfzFiFwU4cOkFTIo6r03bRdPwSJF4GoCw5OtrmW0b6XDLjMT4ai+rHU5QF3OLGGwXSI7vv/X8G9T1kMYIC8hLNw8eZWRKebY7DZ1S4sWCy0TlHSyelpajKxIbJYD3Nj6tZAy9jNcVLAzigv7HDWyks1vN2Dd+aKXPYDz2VeXFKehDmj9G7429cLdPU0VM0Em7AFonUvavRQ++qNz1RjuLvQUMOsU8jrRlWIe3acG2Sf4zRByEdkHjIiLY6fGjOBzz85kU="
+  "sha256": "04cf00b5041d71f41414b528f9492069001c654d7d40392ce6d2159be9bfd1ec",
+  "size": 3917824,
+  "notes": "1.1.38 - ESP gorunmeme duzeltildi: rol profili acik degilken genel ESP ayarlari (Players/Cops/Bandits/Civilians, 2D Box, isim/mesafe, skeleton) calisiyor; Visuals > Roles altina Enable All Roles eklendi, rol acilinca genel stil otomatik kopyalanir. Ayarlar menu kapaninca kaydedilir. Enjeksiyon: takilan thread RIPi geri yuklenir, gecici RWX bolge enjeksiyon sonrasi serbest birakilir.",
+  "sig": "EeizHjIQPj48hL08bfGQ5vUxkvhIOkdA7578plCBnRgpL0blbq6yyWc+kPXQTYNf+AMgajoopwIyGeItBmSQ/+iWQpw2yPcIBKnI943CZyt911OWhq0x+pLOSU3UubWzYQroDNAAn4Vl/HW3J0L8nNblg8PHZSqsu3Nb7/97N7YD/s2XJjvz5fUAhNH4cB36t/xN0ST1ky9dSraihA1E9UVrx/So9up7BAeDUcY2/6Hsro2vWeBOmOka4vZCFzc08rZL6Cf4067ErQGtdCAg3GARj8kAbcdAxYXJDuDychCd7rtzGiJkzbP89LcnO8xb2JfiZ0BknHavmNCy1KQw/AXe3MhhvHS2O/mjNnNiL8f6xw9Kupw1JAtu4xXlyt6lBBvvMhHupJN41NoWvTxbXPlgKG9QpJjfkAbslmceFNEY6mKed35GCbFF2uprSIiVaM7+TPu5ryg65A9NKA0e/kKsZXf+jF01bW1d0l4tPb13MDIIL7GPd66PHT0DcFK+V6xS6LM+O92tzj7WgIdSv1HcsHVcTDAUbu8y5TsH8qCU1++j4psTbVV2eXRzhBK2OHqfqPLRW8/gPr56fNb0BiXkFRpSXok1OhoZoG0LlZvSdWKEhkjRh3Ag3lf2Ls/hK2UxXR3XvQhZaevkKS03SboNWFM8rFYhqVtPrBD4jfE="
 }
