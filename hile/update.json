@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.39",
+  "version": "1.1.40",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "15b6d7fec289d094809311185b2767941aad922426a91c87134d20d996b22231",
-  "size": 3917824,
-  "notes": "1.1.39 - Menu acilip kapanma/cokme duzeltildi: enjeksiyon sonrasi serbest birakilan scratch bolgesine kayitli VEH handler kaldirildi (oyun ilk C++ exceptionda cokuyordu); RtlAddFunctionTable kaydi duruyor (tablo mapped image icinde). 1.1.38 ESP gorunurluk duzeltmeleri ve takili thread RIPi + RWX bolge temizligi dahil.",
-  "sig": "fCsXs6AcCkU+17HVtssy0IKYAbCWDTDtqrDzkyi16s08PriAy75ZCDdarKswh/0CySzg60v7DWddkZz2wx/ZpeUAakvzuX5JbSa+RIlzRDTs50I7bJ/adEfjkdY/vZqLQ9+jVx09U/0mQ5P95Em023wgl1ABtfQc2VxFgyeSufRQLbBpSoW546jxAA1gtXG9nB5EOm4t8J+07IGlzMOT2NOE/vDIt61azDxLhOI+Ki8JDyjXIZ0219E4lagyEqsLmCCSXOvxcTr+kl1Y/c+hFy7c0HmP+2Els+GgxA6a4V6nOhhdpJyN4zuSZGFZdERnAj2uzw5CzokncVHSm7vU3Wk+OoEzbAXplMwZP6/qth+SODY/c7vBaVVSs4JCqQlOWWpWAhUtd55wAeknZAW7KuaBEeakA0+3zfB94/vGDIqVeZVY2djgpjN0qClb4TpG3Q2ESlO2SKvDXvUAbPG7CYemfHAQg4HSbdGT7kE/hcTs902PXeotPHtH1a4L8lSwGFoqneqiWqOuZRFaVET242VhURKfbZ3Ft6BV16j57aZjc/gGSK2JGmz6YNVI4PanQ67bGRtjKOmgPYSu6jwkI+RtQ7+bS2s9OSBc5WcBDm8wo8HsmzJqfrZgD7Nt9lMf93x7HEh8qpeFrO9psu8thukk2MVMOyFqqJMLkex23v0="
+  "sha256": "206884b564f71311c1a2407bc5d9bcf0e5647ffb45420776b7ad9a64ef5b74e0",
+  "size": 3918336,
+  "notes": "1.1.40 - Players/Cops/Bandits/Civilians ESP toggles now show ESP without enabling a role profile: 2D Box Off + no other flag fell back to full box; existing slot migrated at load. 1.1.39 VEH crash fix included.",
+  "sig": "uoXXMZkojZ0b9c6ld36YFDhzx4N/FRInj9FlO/jdTci3Qn+8UtFZhiSJNoXBbyQQyU1UFYpP6ecBoYcpypl+567Ez09n+e9WBROLYbaqogv6hnAim9wsGJdtOQ2N3xwxQj4TkQQaSdRUohhq98klGsGMtVk8qlmHqLoZyGjXc9Mf5jhgmbSJFF/xVlBFprcGtu+j9hFCK74lS6TKshBDHthIMP0B/DdkdS02ZdicFwnPe69G+S29XKa+kKFPw+LwSuWb6zi2v1616U6MRZ5fOKRChB4nvv2LpECnXVo5Mivb6P8MCJoWJMB6OQaySK80M80OBMMFc18VOrqhtLH1GUK+YmeW1mtjZnheeo0hn9gj/e86mrn0yz4BtsjwdR+mTiQoBCnQZj7T7y4GYB2eFhc6ECE3Pb6KnQKitKibMXmIsBkmzXrOy4FiPwgFk6EFHbZsNHv1kG8dsZ3dHk+GezRz5mgWpg/9B13jj6yWpvJq1tIIMlfpZdw1a4Hm9ePtJcH9knixyZsLRsg9VQrqzN3fyemSbIPwmONiPjFhdMEeaBLG79WvE0m96+M7pARS1EqViVfNQOqnkh97Obb/AMLSXYMj7aRyARvn0+Kfb8g2Y143k7hRa9oPWVycKNp6w9H0RgW2F8bxsJU6hbLAAy+Lgi+LO21TFKZFbMxiOlU="
 }
