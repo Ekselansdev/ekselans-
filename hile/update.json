@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.32",
+  "version": "1.1.33",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "602adbf6f6a003df7a1148a3f26f75d7264cbd78cf89da4134531beab42a3690",
+  "sha256": "8a394f6795484604f4af2deebda26d1831db4b36c883cc4badbd3b5c529730d8",
   "size": 3907584,
-  "notes": "1.1.32 - aimbot max lock distance slider (0-300 m) + config persist",
-  "sig": "siNUi3e9E5WEVLK1ygE2smIM8ClLoLDM6P3oQ7LMFlkhLrtnSJAD6lAYEPksPyey0AqGXSqFejpXAF2gSc34kpeHcCBOMGtZWEHYAjZpoEgkCGlysNWNez0MqFSMa9eMj9GA+IJHc6zksSSwDRAzS4L3cA98P8QP8UwSirRdZRAD+6TdcKWwtjP8N0INkE1UZHYKDFAoKl9EjusPwv2pvQLVcwIklLIC1l8FpB+FhBSuxGuydIFBjGlCYzyxDFNyfJmk6Tq43qv6dSXhf0i0/Ol29m5gX5w4/ENY37blCb4WlpVmkcpFFgVetE/YO9OUwABUMhoQDJyrrOGtbmqnz+Kh2GoScrELpSccp8MKEBl4NrCbj70TuAFkdiUX0iNLyQmwOQlQojDA3qzbnuZTWM9TC6JiKU31OeYzthgl184qim9WchlTZTNQzVKZXwQwdnnTpRZ30mUTjOdRsk19iAMQwSiyvIB4obIjwDbwg5iVmu/Gd4osHKTF6QASyPAFfVMAcu87XJaUsK4U0l0jT01cUwz8EAH68B9URPv69FsPMm82VIaj1hD5eR8IdMaEp6JM4ythcdIJjujoWaYuHhofRptZKdstrqqzk50hF4nMxlOvY3pfMa40gA1It6dItZX0irtiIxPJVuevGUfAeS5IUrpfQYnUOnHKxOBj6QQ="
+  "notes": "1.1.33 - aimbot max lock distance slider raised to 500 m",
+  "sig": "eCB5vT1fwDXQnQTqwd2J+PPzXuD9Vhmgq7OdYcHTMeHFRM1ZXfh21uj6lDM985EdPzt+jiO3HyJcmRCgUu2Qmc6p0spFTnSPZkrZL6jEcxHMG2mUt8GJz40NJ0S4enKzjOLmBuqJIkamFMlITlQ/M/G0NJnNzZviSZTibL/4VpHgZUHjqhvrvW1qfKB2Wvkq1JuuslgCYHl+Vn4dj2POe4DFQV18v24gq1kaxFKDNgwlrMb1yuUIOz6ZKEA+zE0brAJcK8NhVOzSOpVWt2xyiG5B0x2jAa8b0hmEnWrDsstt8WeWlj2EMzF4Ro2C8kkuxo/kJocfTBXbqiI5TbRsLaYRBd2CXMrUNdj6/m4uZWvgrB426adA9HjTmTOGYrsKpzO3Qhb0gM3zzyAYF5kdA4owS6FxGc8Fb6VjDz9KcR2a41L+pvzlL8qaZijNFX29681JRnoNzpj5H1GgqqILYjRbzUOli8EdgzrHPJ+PPtLJfO5gHymvmoOPgiZnUBrGhFgGwfQOSRkqFGulPHLiCsr8vMxIO83FuAdWA7o+rfMWM8U47BoKzaDa6a25r5AT6/yrGod68eypy9IDODG741ks3n1Z+6NgNCm3thFSuC0UAkST1KKaM/N/6YSc9DVCNuyoE4guhqbWbuI/OmXsFRonR0m2WVPDm+8BPEJJV/E="
 }
