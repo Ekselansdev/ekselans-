@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.46",
+  "version": "1.1.47",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "d4179ff466b439a1467333c86a16ded8b32442d9cfeb2be2556b0b131b0c9e51",
-  "size": 3932160,
-  "notes": "1.1.46: animasyonlu cicekli tatli Serenity menu - sakura bahcesi, kalp ve isilti efektleri",
-  "sig": "jDIbA8/iGt7O9EAAXod3FB0Pj9IYKr2Vko1LW9gWeNWcLtNjx5/WfSg2DK6UOchNlpKtiwN1qdG/h3Yjd3GDjM0kXE1svxLVKGwklv0l7fzMYzutKFLHj0q1pKddyzRbsQNGJnq+KNUNdbft/+KsIyFBbzp3VzCedcw9RE27iSbO44DITnDORHhz1aIo+0k10HiaAsj96wxiS58XNpJPvlBbECQgx5MN+vHthqQHoNDPU5nLj+QnmM5yN/tv3wMFZ0NN9E08LaPzklFEEUvMWFCiu4OIth2WAh9Pbv+szick/N+Z0vPeOIZ7eoZj3iIRx/b8eMnEfNNh/G3fqZCzBPbHG0yQ/p2ntRXdFzrh4zt+OAGFlh3214sXvFhuOyb33pfe9vq8prb8IcVbVLeeYeoM1SLJj+v+0j7OnV/E125K8YvL/DRayh37dgAu3w6tr1TYddkK9jkalC3og6w+9wU+2RomPiPOX3FozYv73fbwFeoDmNSQgiCKK2f50Kae8lhPCVxdG/CzlM2TAGSfILUd+NZAShaBvGc6qGzDFL86z8Tzv7oY0KBNBNYPJxmM9YLk0wlmYt2uLiXkslbLuqvlgPMaTkUZr7yC87zDvI3UTLkH89vJZZvR/q7Dt9h/jkdk68IAKcax3nnl2XZOfp4xgHbNbSmMt6l/HbNqINg="
+  "sha256": "648286d5db88b5d134654392d0fd6f8df0bf6144154b8fe7154e5c35e048ba4d",
+  "size": 3931136,
+  "notes": "1.1.47: rol filtreleri bagimsiz, Bandits/ESP duzeltmesi",
+  "sig": "uZxPSW11aVbMExLEFw2kmqeNH/osXt5lEOdCX/BqVvKC4E99WF5LJRF7N6E5fGl8bCUetGKrSMjygafO1B2MFjAUTaeN4kMIVzfJy7/jZk4r52D+RooBJjT1CE9fCVAdVKLUYBy82d0axR7gpZsoNv5QnD3/5iJI29dC++D0+S5nM5dwulZE5kjuiz7kP+yy2Qg2UE7+RGTBmWfg0i71qJqy5mHQ0UyzVwjvjaE00gNwcr0st2fH/7CBGy+J96G+nAbODDW6IKAckr+rkr3HeVHptDU4OMI9DYxOzsyXshMfohx0D6B1UTfCFlge0D5tChiqD0ADgXihewqt7FaATwcKV7sFOny4jIWFHZc3jumw4GsSDVofa07D3DZV4o4V/5mAAOc1ftc7gMn/YId37XwqsV9u6LhhnTVlxEZctnE6GBseuJiv9cX/PF4eqdVyocoEMyPBmFJvRRX0XNvsNheCo6Yp2nJoEUlaamLCzJm5+CbvPMsZuk85kXYKPAr51HjelfWaxQEZ96FUL/cwcgtU/cq96eUOqD6G9V7BEMfeUM2huLL+1xWONwZu+988Xn3FTaAshcB9knm8R8FQttjdxXl9tJ8P3KA/2RCp/6kpdPWVb3xDllYObp5hST85oBURQQS3XCmXN5O9YjzZFBz9sLL3lo7nOTLAIrFMDIk="
 }
