@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.35",
+  "version": "1.1.36",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "695942a3ca0b1cff3b6cce34fe5fa94ebd3038183220a5d7bd7c3998eeb9e358",
-  "size": 3913216,
-  "notes": "ESP Players preview: animated showroom, role pill, ESP chip, weapon sprite",
-  "sig": "IAas7yGbaLyIhfGxy8axHYPsiB+eRYXvmF0wY8xHA+FVtenqo4Tcpd3P6UDp5qF/O3OsWM6yySw4VER9ZaLNVyrqS6C40v5zbbuN6RVVk2I08G0vfns0MZcCWLabA/cl/uUKgyJNhiMGCaqgjp6qqkB7K6hhcRVpGYDUwwZQkbhzfdElRpBWP224Ky1uSExicWWAcBBYB3OFDwQ2nIu/2hBDoUiNdWClHG8tgeYrvk9xaIOqqQUr7hwLyZJSR1ef8a2TiYzGWaAf0azl52GXr8XTxQTKuMUuNLnNs0qjm6perW0HMDn3sMNdmDpHEuMXkozjqviZFUqPIletwqSo2BQTYjIrPcaLHtGP8Sboj8RzO4JKDIBofWC3KoaUVz2hY0iztGqdCpHz0ZMHUGMLyp+riBE99WnndvGSIRJtPLXJYhPcTyTWjouD3CGiWuJk/jUH+vtaEIjO47XXmR58Svu9/CtWleAikYzUpufINM1Qrjy/C6z6/OZGZI2NFWGv3GW+Y+H/tWWlFMsK+pHve1iKh5kMVYhu35/fv2sJaOGThLDlM8BYYTgdlGD2Npx+MD7J3UQXwqb9Rj+cgqcow/SL2Vyd/LmT7YLClQlxp/1yGmFvZ59deBPsABH1yrLEyJSaibDcwRZ4JZRpNdqczwlTvVTOJPct1L08+IN0anU="
+  "sha256": "3daa5a840742552a5ba1d8b4d237a186eb263f10769ec88b75d70354dfea163c",
+  "size": 3914240,
+  "notes": "ESP: table cash - Masadaki Para piles + cash amount",
+  "sig": "G6PfgxyJPfH8UF/MIb0A1nWd2lXFXFj7j5YU8pDEwEsMyz0QWfO2RXcn4BdBRsTbuOjcxrdxXLQA6Nh/VbMt7dPmF8b7/rxJOCc5nj82NVg0MAfuqptVQo/yFcV8dnv5TjTGTmcW0DABFTaRyimYGH9K8E+Y5W+HaYpbmXqyOsJ1/OUIRVQLyLSRsVGiHR28PvLFPrQs4MTW1j+lWkdOUS9n9/Z1F+fFRhyuM+IhffZxaS4YqsJB4Hyx1ICeMrlyaQF/unAXe97aEVG/1+DtBxs8uPm2LuDOnSs9J3z+T5Pc7bdvLcPpSFmAGPqQ1rwaVgeFwWLxQ19ZuS+yd6fwOAUiOhfN8+IZT/IowCKESn5qmJ07b9YtUNcxGvbI2AKV5M7AjKjOYNIEAd6Zx2bH0uWe+AcCO58ZJw2z6YqC2h9BI3YXKqIhqjm2KNUrgvtcQyjcYo7c1wn/+T1uzOWfqUF2G4p+f2m7wgzXXwiUb1cq/h+BZUcp8nL8Bbxix3VhZPEVW0C/vqROunAZq/STTD1PleCZK3MZ0EQLc0OrHLnjxUmA8Saz5MBW9BTRbS8hOomjbMDLfScTRaDEutaFshtgt/wsc9iq4E7jnPqfUr5FUUjYUCZ0NAhlhhir0t8o0OSoyVNUY1xDcif/Uq9NhwDJyg2iFlNyJdEqK7eWTUQ="
 }
