@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.52",
+  "version": "1.1.53",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "010d8cc6ab20985ba26f448c3354e53feafb5fd4ad0d0b8d766e76f259110591",
-  "size": 3972096,
-  "notes": "1.1.52: arac kaplama renderer eslesmesi + Unknown nick filtresi",
-  "sig": "SBsJZEOAMEXb3JVFymBH1wLcoHx9Ls5+XJypKPNHYMi1o0c0i9hiOAJI/bjwZa0mVMJKX8HZDRcXORuQnSITOTB3UfqHtPwFIYz9S+pJb8vH9eCKOIv19+PAKRR3fxEvwXQQuzQu8G6a5xM6IE1CAeET8spiWEVDfEnJLdzorJAa3v/8Kdq5b7ITjIl1FXmTzqFxaObcEbNYdlKRoxi7HWBmt7zhv8OBlaNyL7UFtuHc+PhrxuotBlUtt3g3jg1KJMZmrv3MTMD53nlz53a4Ui267gz873WgxFcaYm7a+eN0BmvIkPcw9CTZG4mi8wrEd9v+CRJ+4twRad00pzrvj7qpXjw3D2GNe6DyCGH/wHa3V5Pd1ptFKdOrRuGq6nkonDndwMLZ/NzhRLk4oUM/+jyWZV356P4DcgXLpfBlGpKNZ8q/5CxTeAPFvSPPBamq+IKxY//82j+JXaPiMI3EHRP/EZGl7c/qjcPsji8ri6mSM555Oh1fVxytclehxhcQsHyAFO7s7DVLAgGw6azf8DbxhuUmRpJeDfcagfLbyPVV0tfga1yKE9zPZuyKQnY0rvR0dYvhTD7V+qGTHmky7lCh4IDDc/H0RChsUxVT+SBJWiDmgtXJdD8vrCBl/bFCcjhdcpzjqOZ1MJt6km2clahfw1njlOXpdvCQ5MFqUHc="
+  "sha256": "29e8af8a0926a8154049b578671aa42b19033fe1eb119f8f4483e8d93fbf9d84",
+  "size": 3972608,
+  "notes": "1.1.53: EOSSDK yolu duzeltmesi (join_path)",
+  "sig": "cIW/OHYFthrL7+60fXRT2ZKwtqdetUUmygdAs1nhMiSyx0aodlziU1IHPExShXVVzmRYVYX9HOzwlBT+VxxUeu0GFldSYxBWtTpiyI8GGmsLHrh0+DUea4EEBEufHnQ7B0nah3V+eZ4ATKj5Fd+sS6ac4kXk4onFuBFruah+IkS515f1kGWAIgUivm9BRNhHblFTcpmKNwbQKt9pffGHUIhY3XY1A4Rl9NAybpr9vCc341VIuUQbJgJ8dzClILZa078DgfoLZ7VI7CZbQzZHBzz3UKIC86M2s9htr8CDORACI24Py3QHFyCHGkonrzrdWX5fS9xgWkIaCKG0zRNWOfge/iuJ3Qk7IgEzCqv9gKsEzIufpwathC2fJT8Q7jfwGw8emcFme61vAxevW97j2h/GPQaFl3uy73bfyvGwdqWRAZZT5l2ci63G8wIKJcOKF3Xs7m8B1z9h5kUO8RLF6mUTCaqO3Qs0ixzuuOh5zYVfUSzdSzehx+1tMxEUgejOdBjCJFPk1+cgOV6po91IOjnlSIzf+ylbwFIy+eax2x3615HHqu43vfnadwyYPJdfFJKzWVhOOhD5V+kH8BAhU947mGdx7VbMyJZ0WW6fcUDuo9NAvkk930Kz+3jVw1R24LQhqIMk+aqIKy/KXKjINNFKvCG2ErzT6QjQpVni1h4="
 }
