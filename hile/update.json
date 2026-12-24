@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.54",
+  "version": "1.1.55",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "7f7583772bfdc91ff906a16334c98c8cdab2f4b596e4859b62738a5565cefd4b",
-  "size": 3973120,
-  "notes": "1.1.54: agirlikli rastgele hitbox (3 kafa / 2 govde / 1 bacak) + atis basina yeniden secim",
-  "sig": "Z8ugiRl2uqbnDCrg7P9KDkszTwSoxaV46EkkTZI4QmwGi8OUzmaR8mHtt/2zqcv2fhRu7xIhnEhYgfUHRIcPss5DVes+wTNTGGfqP58RtX0i+cda0jBoWHxm8mC6U9inibsGIVmC56dGNPvVeXT0ON97v0D1+jvRzpjXtkBazZL9oqwo/vct2QG94NtYJLxmQZ39w+tcjsqVAH66JCi2ptB1BeFQNvlkJHtYYX73aVxCUzI0ZM9+1pvgFIg59vcvrK1LLlHdlBgW/Slgk3I/IskrwTsPVS1Ev6VBN3QPKYGAbhsQ6wUjh6M76jM+j6ZZEOlDlR6j2S3F/RYUi/5wWPw9TUF5sTaY8vdlG/t5q9ASpqOkBgJvnHlpf5ozdO/P8t5fziEsyA/VzR33OM2b5HwFX3MwcskjglDwu8zFc+ijeMCQL2gBoaQryIbbUuXDQSrdUmXbQ4FLUOnMdvZqcutcV5sOzLvdLGSDbewHrEg39uWnEE78oK6VTwieROGcIILaEZqeVWgOaDzWyGtFLz+UbnyDJNjB0O2LokM2O/ZAhMJcJOpT+7rlIHybNjk19W/A9Zl54eL84MpQnrdV8YGML7/CBUNcUC7hgStWeAVDih0Jbk/i4uqj/O9qvEN3BvI44+iEKV8ojqSoDN3nppLI63jigD/h/onirlslto8="
+  "sha256": "897814a13ba7e23f37f32b187a5c7592d7be94933b343441f0bd8499ca1beb04",
+  "size": 3975168,
+  "notes": "release 1.1.55: instant tracer beam + glow/length/opacity controls",
+  "sig": "b7qXEngaSub/rqG21XTdzXkAA7bCaeheGU6hKfws1Q8z5vWX2rnDieObl1XFUpRQp4qYIzZUqmVEtj5qmdhxGOSUtsg3tHtn0HfWaFdGLdOnr6ycbmQNH+ya9AzsTjRzOmSraGulvDv46AN1xkmS8MJeliKD1XwXLpXcrhp7oUyUAQiMfC41K+b4oEk7NKdSzFP9H60o12IPyEf5UQ15jtdZLdvQw91Lj0vEP8FHaKarPipx9fF034aIGwOTVdrvxzK3m916Thu0fnmeQ4K8L+BaLQ1CT0hod1gjYuyqL2ygQvlI4P58inepLQaTaDjS/Cs9ofNwUkpN7EPQJN0XaQnLIWI73dc91tJZ6SiXHDHuyxwN+hwqrHhEJ8pVKF3TwVZGh+eq9PEVKjAkcE7RTVUXmDUWe2ghSSmU1gQvooOluv2Fxq4DrdlCBliwhu4aG0oR1QMA1aHtI0ZxPiv9eyo/j1SSEjetklXOeeU7rx4tvE0wtgcPP49jjGmXWtjzOXs5FzO6ljYu80PomB0AIbuNZwkhnL1zyyF1eGFDahH74HxM89VYseWqDOq4Y6TJ01nLkDcgkkcZ7CinSwQcMIhfdVauM6mEjpeF/zC/fD1t1dea8El1FTZCwRpfHOKaII0kzYSHx49QNVC0c2I/BRX00c3YhjiCkut+/74sawM="
 }
