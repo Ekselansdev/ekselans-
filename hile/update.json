@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.47",
+  "version": "1.1.48",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "648286d5db88b5d134654392d0fd6f8df0bf6144154b8fe7154e5c35e048ba4d",
+  "sha256": "4a52ec2d787b9f0bfcc56c2ab702f922dd4bf0ad625f19a41a56a5951f1f9a6d",
   "size": 3931136,
-  "notes": "1.1.47: rol filtreleri bagimsiz, Bandits/ESP duzeltmesi",
-  "sig": "uZxPSW11aVbMExLEFw2kmqeNH/osXt5lEOdCX/BqVvKC4E99WF5LJRF7N6E5fGl8bCUetGKrSMjygafO1B2MFjAUTaeN4kMIVzfJy7/jZk4r52D+RooBJjT1CE9fCVAdVKLUYBy82d0axR7gpZsoNv5QnD3/5iJI29dC++D0+S5nM5dwulZE5kjuiz7kP+yy2Qg2UE7+RGTBmWfg0i71qJqy5mHQ0UyzVwjvjaE00gNwcr0st2fH/7CBGy+J96G+nAbODDW6IKAckr+rkr3HeVHptDU4OMI9DYxOzsyXshMfohx0D6B1UTfCFlge0D5tChiqD0ADgXihewqt7FaATwcKV7sFOny4jIWFHZc3jumw4GsSDVofa07D3DZV4o4V/5mAAOc1ftc7gMn/YId37XwqsV9u6LhhnTVlxEZctnE6GBseuJiv9cX/PF4eqdVyocoEMyPBmFJvRRX0XNvsNheCo6Yp2nJoEUlaamLCzJm5+CbvPMsZuk85kXYKPAr51HjelfWaxQEZ96FUL/cwcgtU/cq96eUOqD6G9V7BEMfeUM2huLL+1xWONwZu+988Xn3FTaAshcB9knm8R8FQttjdxXl9tJ8P3KA/2RCp/6kpdPWVb3xDllYObp5hST85oBURQQS3XCmXN5O9YjzZFBz9sLL3lo7nOTLAIrFMDIk="
+  "notes": "1.1.48: aimbot kilit duzeltmesi - sabit hitscan lead kaldirildi, hedef gecis kilidi aninda, arac aim secili kemikte",
+  "sig": "qijlHwPnZa+3kBL8yXsOrGpd4jZI1KjN5EXC6yeCVwuWUOoz85C2+MxPYeDRSsTPFGw8Q5kVYxmP8+4FVwAKH+9E6IaGmlHV+DS1QV+pWybl65dJFVIy3nZMWG813k8Ni1VjAjBtOra2rn+ivopIAa12yJ8HQ6PzB3av88ztVBZuYwi7ae6KyKZj51KjwlZte+eE1fNuud0NTmhR87XMAnHbqjfWlJUoxbhePSrxkQiYGUkb/cAVcyf+gWQCFprthG6Iy0KSgfYO0TFwncA6TqdG7h+3Kd2ROGgpnSVn2UC/hEhHGLExMAzUTY45+fmqxGJD3/Tbm5qUVqAkrAMFEQHo7+Gm+YdX6ZRCo8s3NS9rVvuuGjRQRUiBBHYp1oBnGcf322mj64KNXFFvU1pglUQ3TVKn4iwwVbfNr22LUVdMLOR67ZB2O4fUSTEOvZ2O7v8Y1slLa+saHC7Kfn1ZJiMP1S6Qlqj5bwfy1YUZwy/NW+vcAROv6jHR29kLzSlht8rKutLSavUc6fXI90pp1ivXCBmYkv1hCz5aC1nVrFvA5IaIQW72Gw1eJDYrr4P52U5pVIshEM4DcApGuNghN3HtRoU+vSnZ3KpD0vHiTfY65lOKjZn+W/9+xanXohLLS4RIVb88XSs4Lj+9GLmv5LvlbD/al4K0vIkguGS7f98="
 }
