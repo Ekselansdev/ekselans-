@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.48",
+  "version": "1.1.49",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "4a52ec2d787b9f0bfcc56c2ab702f922dd4bf0ad625f19a41a56a5951f1f9a6d",
-  "size": 3931136,
-  "notes": "1.1.48: aimbot kilit duzeltmesi - sabit hitscan lead kaldirildi, hedef gecis kilidi aninda, arac aim secili kemikte",
-  "sig": "qijlHwPnZa+3kBL8yXsOrGpd4jZI1KjN5EXC6yeCVwuWUOoz85C2+MxPYeDRSsTPFGw8Q5kVYxmP8+4FVwAKH+9E6IaGmlHV+DS1QV+pWybl65dJFVIy3nZMWG813k8Ni1VjAjBtOra2rn+ivopIAa12yJ8HQ6PzB3av88ztVBZuYwi7ae6KyKZj51KjwlZte+eE1fNuud0NTmhR87XMAnHbqjfWlJUoxbhePSrxkQiYGUkb/cAVcyf+gWQCFprthG6Iy0KSgfYO0TFwncA6TqdG7h+3Kd2ROGgpnSVn2UC/hEhHGLExMAzUTY45+fmqxGJD3/Tbm5qUVqAkrAMFEQHo7+Gm+YdX6ZRCo8s3NS9rVvuuGjRQRUiBBHYp1oBnGcf322mj64KNXFFvU1pglUQ3TVKn4iwwVbfNr22LUVdMLOR67ZB2O4fUSTEOvZ2O7v8Y1slLa+saHC7Kfn1ZJiMP1S6Qlqj5bwfy1YUZwy/NW+vcAROv6jHR29kLzSlht8rKutLSavUc6fXI90pp1ivXCBmYkv1hCz5aC1nVrFvA5IaIQW72Gw1eJDYrr4P52U5pVIshEM4DcApGuNghN3HtRoU+vSnZ3KpD0vHiTfY65lOKjZn+W/9+xanXohLLS4RIVb88XSs4Lj+9GLmv5LvlbD/al4K0vIkguGS7f98="
+  "sha256": "35d59ac0a24883329d6ba480f50e59a24acbc90e132db4a1fc6a50d862300b0b",
+  "size": 3932672,
+  "notes": "1.1.49: arac aim gelistirmesi - arac bagi kemik capasi (gercek koltuk ofseti + bas yuksekligi), hiz spike/teleport filtresi, uzak arac cozumleme, helikopter transform fallback",
+  "sig": "ZBM2s2Yhprlj5xR+QWW9sJ7jZbUukZ5+7UFEesJ+83D3r5CS+r72SMLna7dGu6yCT5Zsqv7h0ZGGqKcNklJz7fJkJTvRYvCr19T53UABN6chAx30nIYrd9YMca8+kjl+5Jr+gkI+p9QciNaje1kiSLsp7kPIG7VGrVYEywc+xhEhji7piKvtZzqOFxkcoq4fK8NRxDqiP7fsdYudZDglLbFt1gotZJnDIuE5mvMPNoi5NlAzaa5o0IS3ZrypPp0g+RQRho3tpNftkmYuWBqbcgcs0GyXN7D6k/mxlbmzCMjmBM1uXkirKDVnp4iV8uwMu2bR3dDvPUVySelf7Xim3qVS3D5Tg8cB7tUXhpH7GXWwoq+vn6ebytCkgbOBc4+jxBGlEb+qsqt9OmDngz6Jw+Wqatq5yCBHVAElCobmJkcPiYnhafwD5ozGWgMJNcdHuVbJXyd19k7GX53IucmPUW7a7Z9ni/mPYcb72mcRIQ2vy1qX/ERVHhgatyiLF6jdR4J0r3uJvIpYFPtCqXCM6aD9VdvHZQWYqmwfUSjS4hQQ3OuEPqQGwIwUrYbS9LER2HKU+VzH+9CKnBBTXj9XSJu4IFAMEs9fiOCR/m+jC1JYFaG+cqRnlEoXcW5gGQfrACbKizwetYoKGHb8XOoPvkUv284bwnUYRSeiN21B0ns="
 }
