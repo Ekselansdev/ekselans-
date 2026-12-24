@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.56",
+  "version": "1.1.59",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "0e7f3ac4cde463e4abcceb27455b1411972d42f5530bc12ed532b41ccd0e49ac",
-  "size": 3987456,
-  "notes": "release 1.1.56: fast loot speed-up removed, loot preview (see contents before taking) added",
-  "sig": "F9p+lJe3KX9a5SDqjp/8FHs7BMOINU+yMWNtWMl8Y3MlVV/AbPrXNId3FFNnQg7raHUrDbB4dJJuX82dOhNF6o6XeYSL8VgkZsbptTS8iRPv8nKE2VGi2vwkiWv61eq9qssd+hpW9Sh2Yui+ZZZ8elUQpu6VVc+Z25VwVZPAmU0D5j3jOul9sTEDjbV3G0NFJpHZAtOkBpl2jCtgriwN0keulo5trMR73aPDuNeLyZJl7QMC17/kHlLhssCcIQJV12jEKk6JLalo9PQc4NoPO2IrAWjGO8TNE19jHE4eye6sQLqAhPJKy5i1qDLyLXas2HGpXJYwZUkHNg+L5yxjHTYEBTExrSaeigbnPah9QXiwkR1TpdoW3lYxPY95ZYRVuhwh96sh65n186XrhMUt68L+I4lB7WtD1WHNUZkvudpeFRMN1rSLltnYbx2w9tfC2rZdJpRX4UfQEvDuX3v+aFE1f1ZCH0IzKj0uP9C65b1D8M3w67P+5HKp1ZG3vGlfFdT0Du994wkdvwca6AhIS4HJgOnssfffr/7KDFcB+FQpa1ZrnB3vctUPmbm3QHxgsyyxIk6+ScdXn54PXR1xVBkw8puphwpDEITVO2qqZKABHNUIO+f5RHLbmZfgrN48iBJhG32g1bam1zSFue/C8Gfwxv07vuoOrCrQ+58Qh4g="
+  "sha256": "0da84c42b4cf2a2fa5aee5ee1ab8e1bfb4a1f98a1c1a2d5fba9711273bf07efb",
+  "size": 4038144,
+  "notes": "release 1.1.59: BAN BILDIR auto-send - encrypted report (AES-256 + RSA-4096) goes to VDS relay and GitHub mirror automatically, local .txt + clipboard kept; includes 1.1.57 ban fix",
+  "sig": "rNV9mxEFSF9jyqpbgd26k5B/L0QrSPWnqSoyqwCIxxVgG/CBtEfWP6DCq9oZeIGszxkkTy2u+DVDgD2OdzPvaoVCMELas9DkrFKq9WwGjC0T6A+m/YIm5dttBaNcl/L8uTyHP2qLh/nu0sPuJb/X3CZsOEocBuf7i+KjIhOfxZawizBsmiZtyxz89771n2ZNhg+2AgJdQkp7oQfNgvcAlVb/Seku+gKorOQHKq1ufIQevjBbapoy4/CI05xStJHfqOkeg0EWWmM7DlUXDKEvTl6Bq28XWTIdf4jlNKA1L5uLQsX2BTIrp1lxgrwe0aUeQ3tTzkwgm8ot6y4Z0Q2dMLl+Jm6gB4O0yEHY7zs5rsDKZuKo9VmAOCDOjNNfgRhOu+vagTNlsHj6ID9oxv3khPs1ltogGmKEoTGvoNKSQ3vahGB8Ifhc5PQfDaQ63nRRmOL6HWgKeusC45j/YBOT3OqLFk0vcGkCNGTlBhKmyUw76pSE0st7KMUmsO9X6QO6alejViiTVEnynEtSSp/7BkJee9CbppZkecKVrx2rUJIQ2KBm6lB4EkPHNF9+XQRyjBg56jpM1x7j3q9i88Vldrd8rLxAOvNEvkI/uzrxiXE6pjUsnbzta7+czNxvBT0vU8GZqpwO+EjEWW8UzLzNoeJeZh66p6/Y3Tas8R8kyzc="
 }
