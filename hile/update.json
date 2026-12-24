@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.49",
+  "version": "1.1.50",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "35d59ac0a24883329d6ba480f50e59a24acbc90e132db4a1fc6a50d862300b0b",
+  "sha256": "d989f52537c4c18e0228b4df42a7283bfa5c3714959ae7178009bf01a5ce8615",
   "size": 3932672,
-  "notes": "1.1.49: arac aim gelistirmesi - arac bagi kemik capasi (gercek koltuk ofseti + bas yuksekligi), hiz spike/teleport filtresi, uzak arac cozumleme, helikopter transform fallback",
-  "sig": "ZBM2s2Yhprlj5xR+QWW9sJ7jZbUukZ5+7UFEesJ+83D3r5CS+r72SMLna7dGu6yCT5Zsqv7h0ZGGqKcNklJz7fJkJTvRYvCr19T53UABN6chAx30nIYrd9YMca8+kjl+5Jr+gkI+p9QciNaje1kiSLsp7kPIG7VGrVYEywc+xhEhji7piKvtZzqOFxkcoq4fK8NRxDqiP7fsdYudZDglLbFt1gotZJnDIuE5mvMPNoi5NlAzaa5o0IS3ZrypPp0g+RQRho3tpNftkmYuWBqbcgcs0GyXN7D6k/mxlbmzCMjmBM1uXkirKDVnp4iV8uwMu2bR3dDvPUVySelf7Xim3qVS3D5Tg8cB7tUXhpH7GXWwoq+vn6ebytCkgbOBc4+jxBGlEb+qsqt9OmDngz6Jw+Wqatq5yCBHVAElCobmJkcPiYnhafwD5ozGWgMJNcdHuVbJXyd19k7GX53IucmPUW7a7Z9ni/mPYcb72mcRIQ2vy1qX/ERVHhgatyiLF6jdR4J0r3uJvIpYFPtCqXCM6aD9VdvHZQWYqmwfUSjS4hQQ3OuEPqQGwIwUrYbS9LER2HKU+VzH+9CKnBBTXj9XSJu4IFAMEs9fiOCR/m+jC1JYFaG+cqRnlEoXcW5gGQfrACbKizwetYoKGHb8XOoPvkUv284bwnUYRSeiN21B0ns="
+  "notes": "1.1.50: HILE GUNCELLENDI karti 20 sn -> 5 sn",
+  "sig": "M8Cp3KfqsPIBsrzKIsEW0h6zz8N8u5pNlE6qVZeX5qCIXNw9INag0Qkf7ZGD6VkPydY743w0wHw6vQ7CejpcIN8uL3LqL4bBlRHVQfgl4g/gekODbVAHImmjLMQyVlmQAPKe6kP8Xz/4J9tjiRJENjb3xxM23a1uExcJPRckEVBwUf2hS3VXv1fClkAwXKD4HffmEGxmpmWVTOAQJ7/DZy/aYbBpx3+I2gHDLjYD3h8+xk1X5OQEAXvovCML57/kEppeHq4bw1u30Fi4iTGe1o4sTfb3zo4/BBtdvV+dGpXf18cJUCm54UrlXcMvOrnUO6+FQGnWhzYAO+hZNI/ZnBGGeA7ettYW7b+F6dkCFKRl2I0EwwaxQ81UzdR4RPCdLG19eviR2tuRplPBn7SawonopSsFfFjHUKywHsZkPMstpX7iva424seCPxqKSQhRDfeyV2mWXkOdni9sArrkuJIflZsVs8xWgT62dqg6jTE8ppA8RThZeVbzB5NwLDsZxLnogtV0eYg2UEZ5q6tZ4LD4VpwDHR2DKOv+t7rBB3zgpeoMmreHAH5NmMVAyGi/3/cBznD+snflanED6lbTQPNUhQRPTL4RHXyjRMQozQAs0LsLtyZnulugrw6mgUc5XaFMeCaarZAnmOUa4v32L6wpcpFeWxfPWiVTdGBd3p4="
 }
