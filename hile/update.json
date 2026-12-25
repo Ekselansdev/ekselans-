@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.61",
+  "version": "1.1.62",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "a2ecb311825608524b535a2120645ba75241cc006a5a5eb0f7067e809ca7ac6a",
-  "size": 5502464,
-  "notes": "release 1.1.61: 25.12 20:17 game update fix (build 27672270) - refreshed runtime alias tables for 36950 obfuscated classes, Loot Preview card rendering fix",
-  "sig": "KdUBGTu3lklSbwqRkd4UzkjcoH71FZfdE+KQwrwkMFMgWuSp4oJAjnaHnaOnMV4J26Q9+4VJKc5jmCxQfMRVNFRe8oJ4WguMbDuSzq1W9c7+NDTmDF/U6CPtWMa9hlcBVaK/eJwWTpeJaTGUFAdW+HJRW6VhIZtoF+BZR+iNVYsnZqtHXMeQPrAD2uNXJTTJf748wJfqufjlWHkyt4ffWDDjAdHbDEz4JweUnPA6NhQXUDb6ac1bZ2j5xb0CrI3Alm3CT4oNAJEUUDAjNSrxbQYYJrN+0LfgyCOOBa3rBW7+YGQjcjVNJglYQWeUOOGdB8pDdu4ibYP/zyDfrU1vlp2xZpA9QPyAWZKfXUwV7K+hVBaSy9+b0Tdj1CKZTC8GaofPG/TIuENrc9sJiB02mSW89oCSHbig9Avko6YjfNKJ2L5HwNY9HhSa0h3LkALI81TeEULhpa1WcLTrvGxevXgqBNQswfBEYkNkJbes30PuIzS9PtEVdcyrlkpyZuAhop0UvMv8euWHCA7CTH7+KW7DDwGUc+FwRxRycA5heX2Qc/NUN6cji5crZpnOukRRAM9LLt45uHxyMSAco5ZXLlPZykuoBFzB27mi8VOYCfFB2FV+lHNn3bS7sgFGOldJMm/VddNkntcvCX5g9IptRi9bWezGC2EC9p9dTlO1dxA="
+  "sha256": "6f8f6337ae6434605c48270a67f2eeae3e9d5cf22c5ce40b3de22b4d2031ea07",
+  "size": 5504512,
+  "notes": "release 1.1.62: 26.12 car skin fix - Fukurou Spark 6 rear bumper (Bumper_05 + Bumper_DoubleRendererSSR) is now recoloured with the skin's paint material instead of staying in the old skin colour; live car pick radius tightened to 4 m so a parked car is never grabbed while the hub loads",
+  "sig": "hnsWGjzAnRfJeGUo4PVaYF4OPzOLoyYqyJ9C2gvUfC0gsRflLJp/dtaGi71t0jVyZKKZp9bmFnXkYv/wjndly8+W1XlkAE4SZAN88D2R8l5ip41Rcr+bX3h/qpGNqcRx2frZTazEqwQ/8WpDMDVAL2zeRmH1LMa+Esjwjv7BOQ8VnXSQglC71pD7dYDD0kunmB+Jg0QkktWR+jHkq0ataPHFCVEmQaEi0zJWL/6x+9cLihFtMTXRWxtX2FH5aVObjdbfbSCrPQcKGlEf1UbXrA+HR9DI9zxNetmCaJAT9h+Crv2aWTjROx4FkznFvAkkX7MEvdgcFcT3XJTiKjdtg83atZQ/fRQvQqCsitqyn4BCxFeLivt8N8k3RlV0i9G2Tk2byZuKK405+zqZTNuiU0cCtUTu8Y908ckXrTN8FS7qISXH8Xgah6fM/KjkbsUzqt7quV7rCcgDBTJtpWcF5pazMbsfxshkdis6YHZ4Za1dsAhzsTOLs1qi0pjVUDp9VIjckNuqUKSl8AMa/bMrhia8BrAqZg/jCPUM93og/inD2aTLJu3rWJB5lNbBXNOz2j3kD3lE2GCIST8bMlmKzQuAlZ7pw4alOAhCE58xJ2GyGJZDpC4XzpbcSw0bCRgtq1NWYXIgGjCYcookpnZ3w2MTxeoAYRonkmUOVYgaxAI="
 }
