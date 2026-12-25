@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.59",
+  "version": "1.1.60",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "0da84c42b4cf2a2fa5aee5ee1ab8e1bfb4a1f98a1c1a2d5fba9711273bf07efb",
-  "size": 4038144,
-  "notes": "release 1.1.59: BAN BILDIR auto-send - encrypted report (AES-256 + RSA-4096) goes to VDS relay and GitHub mirror automatically, local .txt + clipboard kept; includes 1.1.57 ban fix",
-  "sig": "rNV9mxEFSF9jyqpbgd26k5B/L0QrSPWnqSoyqwCIxxVgG/CBtEfWP6DCq9oZeIGszxkkTy2u+DVDgD2OdzPvaoVCMELas9DkrFKq9WwGjC0T6A+m/YIm5dttBaNcl/L8uTyHP2qLh/nu0sPuJb/X3CZsOEocBuf7i+KjIhOfxZawizBsmiZtyxz89771n2ZNhg+2AgJdQkp7oQfNgvcAlVb/Seku+gKorOQHKq1ufIQevjBbapoy4/CI05xStJHfqOkeg0EWWmM7DlUXDKEvTl6Bq28XWTIdf4jlNKA1L5uLQsX2BTIrp1lxgrwe0aUeQ3tTzkwgm8ot6y4Z0Q2dMLl+Jm6gB4O0yEHY7zs5rsDKZuKo9VmAOCDOjNNfgRhOu+vagTNlsHj6ID9oxv3khPs1ltogGmKEoTGvoNKSQ3vahGB8Ifhc5PQfDaQ63nRRmOL6HWgKeusC45j/YBOT3OqLFk0vcGkCNGTlBhKmyUw76pSE0st7KMUmsO9X6QO6alejViiTVEnynEtSSp/7BkJee9CbppZkecKVrx2rUJIQ2KBm6lB4EkPHNF9+XQRyjBg56jpM1x7j3q9i88Vldrd8rLxAOvNEvkI/uzrxiXE6pjUsnbzta7+czNxvBT0vU8GZqpwO+EjEWW8UzLzNoeJeZh66p6/Y3Tas8R8kyzc="
+  "sha256": "d31c7413d92bb3daa4b771d36e30f76f910869fe8c8189b20e1b47ed13a92870",
+  "size": 5405184,
+  "notes": "release 1.1.60: 24.12 18:46 update fix - runtime alias layer + structural metadata resolution (ESP/chams/cosmetics/roulette), preload driver leftover cleanup (drv_key unload + orphan service sweep)",
+  "sig": "rl9SFgIMPXDvAK4K//m/OZ146br65ygaLHlaozqLhJldDHOlRCx6AbVP/GsLlNZ6t6DgA4lime2SBrPff00kGHn7HUzakWBdpZ473M3Fvbv+0V1CgdvtOo1KQDAHtc/wTI1bbqNrJ7MhLsVhGoj/iyVEdm4tybOwCcjCrO3P3KRbHctoAbruXWkbdiCmRYi4H8/k7TuIeM3A4iiuZH+rY/Q/QXqJFWlkg7JA7V7y5Rinci1ZlO0KpM9oF+QpgW86HrTHceN/kx4b3tSa4rhMWQkW1C+2zs3Cg3RZgdPZWueQa1+8KIWzgl4lA23mpu7Kt5mX2hBvHzUY7PakK3d0JavS7qQsOhvlYXh4isdFUUgMwzC1XmB2l9FXN1a9qZ1ShDQutv8UcIABcluvGfsRtJjY81sDAkhR1CPdEPehQ/B8r+tuVj+WbMy83fTDPMr9Zafko5h3ns5rmrjLj/uLM1BtzFzCW4mLGaNK2Hfuxk+A2Gwd/9EzCuUaL7hO0KuhMcj5xaXgNJClCQURV9MDibJ5MXQhWStDVhJM0PsENU0LO6ZeK0Wj048HaS0RTiYGWvHzvqgPKOg3K0fl5TjDtNuGwbhsqpCHQsCLxgIOLzLzxqpyW/IO/fA80ioTsDWgju3C4dpCyPjeyb7h3E9Ml5eVyRWJS5wjGPYgFenIUj0="
 }
