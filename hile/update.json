@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.60",
+  "version": "1.1.61",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "d31c7413d92bb3daa4b771d36e30f76f910869fe8c8189b20e1b47ed13a92870",
-  "size": 5405184,
-  "notes": "release 1.1.60: 24.12 18:46 update fix - runtime alias layer + structural metadata resolution (ESP/chams/cosmetics/roulette), preload driver leftover cleanup (drv_key unload + orphan service sweep)",
-  "sig": "rl9SFgIMPXDvAK4K//m/OZ146br65ygaLHlaozqLhJldDHOlRCx6AbVP/GsLlNZ6t6DgA4lime2SBrPff00kGHn7HUzakWBdpZ473M3Fvbv+0V1CgdvtOo1KQDAHtc/wTI1bbqNrJ7MhLsVhGoj/iyVEdm4tybOwCcjCrO3P3KRbHctoAbruXWkbdiCmRYi4H8/k7TuIeM3A4iiuZH+rY/Q/QXqJFWlkg7JA7V7y5Rinci1ZlO0KpM9oF+QpgW86HrTHceN/kx4b3tSa4rhMWQkW1C+2zs3Cg3RZgdPZWueQa1+8KIWzgl4lA23mpu7Kt5mX2hBvHzUY7PakK3d0JavS7qQsOhvlYXh4isdFUUgMwzC1XmB2l9FXN1a9qZ1ShDQutv8UcIABcluvGfsRtJjY81sDAkhR1CPdEPehQ/B8r+tuVj+WbMy83fTDPMr9Zafko5h3ns5rmrjLj/uLM1BtzFzCW4mLGaNK2Hfuxk+A2Gwd/9EzCuUaL7hO0KuhMcj5xaXgNJClCQURV9MDibJ5MXQhWStDVhJM0PsENU0LO6ZeK0Wj048HaS0RTiYGWvHzvqgPKOg3K0fl5TjDtNuGwbhsqpCHQsCLxgIOLzLzxqpyW/IO/fA80ioTsDWgju3C4dpCyPjeyb7h3E9Ml5eVyRWJS5wjGPYgFenIUj0="
+  "sha256": "a2ecb311825608524b535a2120645ba75241cc006a5a5eb0f7067e809ca7ac6a",
+  "size": 5502464,
+  "notes": "release 1.1.61: 25.12 20:17 game update fix (build 27672270) - refreshed runtime alias tables for 36950 obfuscated classes, Loot Preview card rendering fix",
+  "sig": "KdUBGTu3lklSbwqRkd4UzkjcoH71FZfdE+KQwrwkMFMgWuSp4oJAjnaHnaOnMV4J26Q9+4VJKc5jmCxQfMRVNFRe8oJ4WguMbDuSzq1W9c7+NDTmDF/U6CPtWMa9hlcBVaK/eJwWTpeJaTGUFAdW+HJRW6VhIZtoF+BZR+iNVYsnZqtHXMeQPrAD2uNXJTTJf748wJfqufjlWHkyt4ffWDDjAdHbDEz4JweUnPA6NhQXUDb6ac1bZ2j5xb0CrI3Alm3CT4oNAJEUUDAjNSrxbQYYJrN+0LfgyCOOBa3rBW7+YGQjcjVNJglYQWeUOOGdB8pDdu4ibYP/zyDfrU1vlp2xZpA9QPyAWZKfXUwV7K+hVBaSy9+b0Tdj1CKZTC8GaofPG/TIuENrc9sJiB02mSW89oCSHbig9Avko6YjfNKJ2L5HwNY9HhSa0h3LkALI81TeEULhpa1WcLTrvGxevXgqBNQswfBEYkNkJbes30PuIzS9PtEVdcyrlkpyZuAhop0UvMv8euWHCA7CTH7+KW7DDwGUc+FwRxRycA5heX2Qc/NUN6cji5crZpnOukRRAM9LLt45uHxyMSAco5ZXLlPZykuoBFzB27mi8VOYCfFB2FV+lHNn3bS7sgFGOldJMm/VddNkntcvCX5g9IptRi9bWezGC2EC9p9dTlO1dxA="
 }
