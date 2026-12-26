@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.73",
+  "version": "1.1.74",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "0a2cb6ca06d39cd8c7924081cec636ccc8c733806e31e0401947ba79ff30d9db",
-  "size": 5572096,
-  "notes": "release 1.1.73: opened-container item reveal fix - reveal-fill now fills both Permanent and Temporary reveal pools (dialog picks either), keeps clearing from the sticky inventory handle after the world map drops the opened container, preview cache is never blanked by an empty live scan or overwritten by a smaller snapshot, reveal range 4m -> 5m, reveal diagnostics log under the rr_diag flag",
-  "sig": "oCo+xJAmrgE7QaTIDDVy427zLsRF3zSJHWmygdCgyBExvD7kaBN/frzu4GHjuE1CtM4NUBG2vxCH5gq1MG6XlASq21zKPFFyGo2tXW2pujA5PfDj3ItilXm80TZce7bq07T3m9K7tzswEM80d8x82LU2Fxovf6sPdH2U/SOySEV8S4li4H8q8JiHhOAvyIsgBggPCABonNmEINSRrynjELSPBUMQ8wnYS1uM9TAXHUo9OAPZlrTb/U6QxL2gYNDfaOp//ljj4WkpOnpTlKAhMxlpdBj0bMOeTGuqlLgHn5G8sjPhAVv8b2PlajtquB3EaKPcPEZYC4yYgvuJKIigCDNWx3pRrlR+s8XL7qFVlZjLMbnS/cOyb4PjLRXJR79MEhK/T79OcLPLPhHpQDX6XcYxito32I1Xfg3t9RN2D2xB3wGIRGLhyHJ1dv9NmvtVrQNA6HLvMhrLj9WGkEg1ejZj9iVRlZEMy9dJQxn8TOIEKgPzUp6+ztLsl/7GYZRIz7DbtI6Np3k0hLs34h8RWeLyUK/Sd7whgAov8xIcixiWOxI/e66V/hW9LrlMloJ9MSt9UMXsHBvUvyzU/DPBj/O8k+tBvD9MReaAJWzXdH8oSg5vUuUU83lIkuGjA2EmBdj0xD0XkbnZjrWa+ZnIVdkeHJrDnq9tc84438smKtI="
+  "sha256": "dcf0d9292525a3c6930d7e7f8baa6e7004c60c1306ae72052a15b52e06e4f6d2",
+  "size": 5574144,
+  "notes": "release 1.1.74: opened-container items show instantly on first frame - inline oij.dixf hook clears every RevealContainerModel snapshot synchronously inside the native panel builder thread (kgg.dbmt) before cells are created, so no waiting for items to appear; manual pool reveal-fill kept as fallback",
+  "sig": "r2NhU97IcOi8tdIuH/iA3p7BMAGPLmJlweoxpRzvf/2uhJUA+Kusk2NttdVO8EBFPIlyHXUWceb2ADBBf6zBbFuWrnFmA4aQ+SEq+5gUXwgFPgoCSXn/oZOoIOBsrzPFt6954dJT5KxoOAt47aUouuA9vHYbEkiSIgfq/Bz+C1jcRFJ40RcAQUvsi8knW7ihtJ0MlWUii73U1wae59rwLhTi7KVopIvn3/Qmkejyrs5prcsddERaGyY+bON8D9Li8oei4osGMZb+UvWzkPd+Wpoj6bAlGTUrRk0b6cjazo3LFle1bkVRaRUJAVb4BrOa8h8Ged7oi22iuEj72fC+upKUuUpVVIsL/ESO2BSkowLS19aLPY15NQfCdJtCoG3rX7GTpQyyfAqXvAod1qekzUVg7HM3PgYCWvimMIlYmv4ri58dqVBtuUvRXwMgtmaAAPCW3c2IsFoDNzACgTm/ac3BTWTMII1GEWFh6brfhmWoJVXiTMhfCGTHW/qdqAwBj4+MBlodM5gWcsDi9/8kolUTbgInLSFpD1/7BMIDtDA3xydr5hbgSx5kb+Uj5V1vw6ivFrwqkBYCgYdzi+CyKXzPVFteX4mAchXWA7XuUnCOvZA0uGfGGLA+MeLGFh0m9vzsgdOJsYaUGxMXhWLdm3HOme/jc2vU/EiZL9EAVd4="
 }
