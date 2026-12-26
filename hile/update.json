@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.72",
+  "version": "1.1.73",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "95bc95af5f973d9fbc12fe891c84b956e7ac351bf710deed6d778f2371a0ca12",
-  "size": 5571584,
-  "notes": "release 1.1.72: FPS fix for low-fps / stutter in battle - diagnostic probe logs are now opt-in (no per-line log file opens on the game tick or world scan), bisect flag checks are cached, per-tick view/slot map rebuilds throttled, unused chams renderer scans skipped, field/method lookups and ESP text measuring cached",
-  "sig": "LO04J2JAzlCjknDDfSmUBShHTGqvd/PAhE6IYtSH92PZN9z19PT5hUcctlSd++TiW4wjPiRogB6gFE3ZLYquOk4EAUK7eM8xRAj1eDzTvMijAvYJnlqKLPrsfUmEcm+P1sTMO0L/wb/6QvtWsXq2U4pseZcq6TwsWEqL1ZkdkZgtCd8IHJI+iemm8ZonkNsNt7uGIOWY55Z7ZVrrHzTbUrbdqc5Tfq0JXatNf5cvs1pYq82BPyCQsxGS1yt4589LadnrQCrdAz9Zx7o8VyXXawFB/JvyM4FqVkyAsjk4dDsYXUwkYArzk8YJKTMM2Nd5XJTw4KOwQhH6Nj4Pt8GnFwR3Hxh443cXiBnZDRgMX5zDuweuy8wAdk7UvYdJOpMXLu7lvEe+riT7pdCtklo6uWw6CPXP7t2x/9btBhwPk4OJw97WUPzZa9i5m6OHkrwR5AkOSoPBFLGul35Hdd7dVTd5dc2J+3yhDBccmSbq0LJEhMCfmOoBZ6HJZyCOKRQ0QGV1VBFrquX9tyT5tObXED1fHMEsd7gOeUMAycr02iXFj5cxG7FPyxOEPYmO6d6WAQZvapLM1rxymvkOsB1dv4YcUXa+XzS0lKMYyTkldPYs3Nni1wjAXNMlsXR7CXt+mI2GDtl6NS+HPn5HEJFh3tvzD4FjhWFE7g0TjG4zUKE="
+  "sha256": "0a2cb6ca06d39cd8c7924081cec636ccc8c733806e31e0401947ba79ff30d9db",
+  "size": 5572096,
+  "notes": "release 1.1.73: opened-container item reveal fix - reveal-fill now fills both Permanent and Temporary reveal pools (dialog picks either), keeps clearing from the sticky inventory handle after the world map drops the opened container, preview cache is never blanked by an empty live scan or overwritten by a smaller snapshot, reveal range 4m -> 5m, reveal diagnostics log under the rr_diag flag",
+  "sig": "oCo+xJAmrgE7QaTIDDVy427zLsRF3zSJHWmygdCgyBExvD7kaBN/frzu4GHjuE1CtM4NUBG2vxCH5gq1MG6XlASq21zKPFFyGo2tXW2pujA5PfDj3ItilXm80TZce7bq07T3m9K7tzswEM80d8x82LU2Fxovf6sPdH2U/SOySEV8S4li4H8q8JiHhOAvyIsgBggPCABonNmEINSRrynjELSPBUMQ8wnYS1uM9TAXHUo9OAPZlrTb/U6QxL2gYNDfaOp//ljj4WkpOnpTlKAhMxlpdBj0bMOeTGuqlLgHn5G8sjPhAVv8b2PlajtquB3EaKPcPEZYC4yYgvuJKIigCDNWx3pRrlR+s8XL7qFVlZjLMbnS/cOyb4PjLRXJR79MEhK/T79OcLPLPhHpQDX6XcYxito32I1Xfg3t9RN2D2xB3wGIRGLhyHJ1dv9NmvtVrQNA6HLvMhrLj9WGkEg1ejZj9iVRlZEMy9dJQxn8TOIEKgPzUp6+ztLsl/7GYZRIz7DbtI6Np3k0hLs34h8RWeLyUK/Sd7whgAov8xIcixiWOxI/e66V/hW9LrlMloJ9MSt9UMXsHBvUvyzU/DPBj/O8k+tBvD9MReaAJWzXdH8oSg5vUuUU83lIkuGjA2EmBdj0xD0XkbnZjrWa+ZnIVdkeHJrDnq9tc84438smKtI="
 }
