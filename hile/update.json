@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.69",
+  "version": "1.1.70",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "e6df732c59db9d51e746560756a682ebfa1a96b28864feba7f09c3b1619eb1c3",
+  "sha256": "4e4500e5a3d883a2e032885b2db32393b1560b136c59aa1b9ea085409d3bedde",
   "size": 5536256,
-  "notes": "release 1.1.69: loot preview - opened containers now render all slots revealed natively through the game's own reveal model: real item icons in rarity-colored cells plus the header total value",
-  "sig": "od2z0EU2v/waqPMKv0kL71gnCW5+nPzHUGDQVudCpZTEfiZv8p72Dq5Bj/4fpDbD1hiCFkecVRqTjw6ThLDQ/HtfOvaOAEEgpkehwiq4ZbTtQC0lextTP9NlUB0c6YYruoI1akvdIV5waaSFL4+DRlocl9BHylCCQ5g0d5p0x/gqIb1zq3N7b8RRiJpOVDtaAPiuJuOVm3zwe8bfhZIyPbWSwIuSGuaQ4tGwtHphaBqvbPpgpFMAyeOpT6i9KyBiMaCi7NBTAYgAMtwCpPl6nBYGruCIRwLncPyBmyJ5T6CWWT9ZWww4i6za2hHXEELgE9RGLm+oG0/t+NiqlEvBq65sQrZeZ7OtcP3Aa22CzKfdku+uw2bTv7gja9PdARADbov3QigMlF/RWqcqato8YWUxpyPQUPxeidU90NpuicDu0hQnOmS1Xt7G5260rPVfRCyKgPp+5B/WwE2c8fDuNtHp548yVok6FbMQ2XtFK6cqlvu27GHULcmgN4Clx68iwLR/QYtTB+GdvN68RidLdk7bWOIJmOZB77i3iG1jDjvx3/rRSmEuwGBHit0m3Tn9xamzVFhC4Pch7aS/GnixaUymCiKPxXuzCkVTcavsHzAp/x53jCV1mAU/J+1lbOewR0Cfj3QGta2rxaklGCVmgyTNaci8e2JYM3cZK8Ebvi4="
+  "notes": "release 1.1.70: perf fix - reveal-fill now targets only the single closest container within 4 m and invokes dixf once per scan tick instead of every container inside the 20 m near radius; stops Temporary-pool model churn and frame drops while keeping the revealed container panel from 1.1.69",
+  "sig": "l53Yv5ub6a4rWhXoP7e3PwvZfRI57lJOAgu5gurRytKz0VonJ5wv7tAvfrScNPNE2zhTdg+PliA6auj3wxLxhWyQiJUQI25kXpvVkEuBg7DcNHC25H8KlUd5TKdqS6taPOKFK00WQFK7eeWhIXwy8lia7gPzSrrBbAGFE5by3IoyYkr0/n0NYxLLn5CMhPEKtwz7VHdsTX0mKhHVl5f2xKph1CUt4uTklpbICF3SgrPfhjLSDiM6Mzb//ryqOXm/d5wTNTFXzf+EcIadiR+37pJKONfGSFEIR3BXHXzn84NHWShR7cvJvyiNGaa6JQmxxrQzDXK+81+zvZIjCep+skskUyiXht3AAD9DUTI1km3RAcU0UytTE4F1pEP12+oIyE8S6Sbh7E/EDlW+n69J55w7clyCEUXP/vp3C5dyQ1whot2G9Wh94d/gxZpKLbREWY3HbK/jUymLi83sqhkkV/7GFESoW5kWCgu3IbXTiG39XcfRX24B9+pXf91fUiB6IhmbIuRr+PVb1SjmnOdeKAMYfAKGnDWUIGGLT4EYAcs0sAkOxPx9jLLa3JcBYojixJGlhZvnUII2+S3Aau7d5sbYGmrdHja/0D1eTho+MRm4tFbkzCNroCQoStIiHe02HCY4W6EINIF/0aa8+fAm/eoRvMu/Lc9KykR81IwsA8c="
 }
