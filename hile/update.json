@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.63",
+  "version": "1.1.64",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "9eb7329f1efe80bb84788b77f4e0597c310184a58cf1f0dcf1f85de7efc26f18",
-  "size": 5522432,
-  "notes": "release 1.1.63: ESP fix - players with role-only ids (prisoner/settler/hubber/clan + generic player) now show their own role badge and colour instead of being skipped; Loot Preview fix - storage boxes, shelves, furniture loot and building loot are now scanned and preview cards no longer disappear when no free anchor slot is found; Vehicle info fix - seat count now reads the real seat layout so 3-4 seat cars no longer show 6 seats, and player labels/weapon tags dodge vehicle info and preview cards; END/unload now clears the launcher last_inject marker so the next launch injects again",
-  "sig": "aFP+qeWkWHZqEpLgp9i9OGo/oYGegsyzNE4C4+fe/AndlP12wHG7j7D+yrfJ5wGQ0hBmiF65Qp3CgPJnGNa41iCLdqCZ54qn3PK/HnKoXuL8yRtLKLMXWACnzXcN/+nCv+CEBTlQq0bFwgpIar6GQCuq9I9zYGyUyREody3z86i9+7KWjTqGDtdOOGOt4kbl35PdaoQQr6G0QADZN+N5m6zmQRiey2bVePcRzy4jjTtburR0jil1ehBmUXY74w6DPwvGvKTmuCYp3IpnJN/DKzg/pBDx0KXqLoPuG0TtjmWHK3agJMWpKYTpauk1eaHUlqKggT5bX0MQQALQpQp3xkowmozNLsicOSbBJZNPxuC36DIJ5jrypCBaJdsNahwkRGAqG3/3kJtOQmfwWOISuQU4bR6LMG+usmSZRBkBUbLJZlYFPhL30vvOG/2bsPv1rB0YGimLOUWN+68i3IXAxX+aijIs24KcFJIR3hTmDbjiL0LnGXDktexd3kFzPnxzuZqqHXbgIVjIXd1mXXoFW7o5O+gdmQITkVWoHCDSZrgFsiNaehOz4itBy4k+lc1xT9VD5zRCEtied7tcE5MZr/Wzv+o4FTUuAINTTTbvNbHJ/9nKxhcbzIJlEuPLXeN9pyTTjCnSwIZLOTOcTAOuSS0L+q/Vo9lgvXO/QnTrnQQ="
+  "sha256": "3b94e0ce1bfecf5b18e69b75af4cec1ba87621600baea0192533e95ba6cc6613",
+  "size": 5528576,
+  "notes": "release 1.1.64: Loot Preview fix - the debug probe log used to hit its 1500-line cap in the hub before a raid even started, so the office-cabinet open in the raid was never logged; cap is now 40000 lines and re-arms on every battle entry / respawn, pp line only prints on summary scans, containers/storages/shelvings/furniture/building loot now log distance/near/hit/pv on summary scans plus a class-agnostic WEM map sweep; inventory preview now resolves ReadOnlyDictionaryModel._models and InventoryModel.Slots by field name so locker/container previews keep reading their inventory",
+  "sig": "pDmk+UfRN6mHjAKRu0R+LKdsygUhAe/kkQ8IuxtWdVt0qnrZpP1NrQKNODECFjiii0SWY1w0RijrAAKs25RXlteiNIdFxGVBFZZEAp/fNABszrncLXR8+O+BlzxtoGEvtFb7SRheiyDzK0NSYNc2Hyuc/YWyV+ymSr69LnIn9jL/bmicA9M+S1v/3xeJPrUU+KGcutvW9Bjzxg9OOOwzamKb2aijS5yN6mocKLKV7AwptQY3we+260saf4vPUcrGNwCYr7Olv5Vg/jdn2a7moVjiLRT2P/CyxVe9cYE28dID0I1zlsSOALoHSjDzHoRugH75i0qcRJTMkcovMWpBc9zCxSt1kcWHNPayiIbxvp76XRYzMV9t3Z9m8dRFF9ncXTilIL8Ewkb8wr2erPvzutuJ+PSPqsnH/VMRJLcdDgyM/SF8S57URi1juogE/JodhaMb2j1lsel+joooKKn/q63P0FyiJlUSd2XyvwGut2iJW9fJoR+luLhO5HVcRq70BzQc28+atbFE8Kc5escXsmRDPFAcNBvs1FV6hEAgzjeVYpDeLcb6mnZVIMnNcpxtzke4sfhERhO3QhDYtOAJkt+WKxCLz5vhCorHOhaAgKHsPxFRkXKosaWIAhincveUmJiwTjSlQpcVi1wiJPqxt40kFFqir9GtIHuaI7guOlY="
 }
