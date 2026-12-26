@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.71",
+  "version": "1.1.72",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/ROBRUNHILE.exe",
-  "sha256": "79c4ff7c260ac9ea0dcbee91b7440f0ce86e96e9ceb7003a4c87bb7881559465",
-  "size": 5562880,
-  "notes": "release 1.1.71: stream mode fix - enabling Stream Mode no longer makes the menu vanish; the toggle keeps the menu on screen, closing it hides the overlay while OBS/Streamlabs/XSplit/NVIDIA Share runs, and the menu hotkey (INS) always brings the menu back while the capture app is still open",
-  "sig": "XC0ZoY3ujeRApRD4vnRK6gKcqv2fgz0kEFuRbt6CGpCWuh9w6D0p8f6Fa9o31hW/grmBMfnvwlv01/VztAvPxOqGLM+ByS3KicTi3Wd5R92sRZQEsE5A1G8QS7QbrYyQZfJUgiQTMWCWZLJGOZIlyM8lmvoEKkPoamvLWQk9bf/szP7sPpVlCaa39q9HNBaDRuF3ClFEUj0eUNbaO7fSvleMNVBxFh+ckRASeuBDmEBVtsCP0wlVOxtb0i5SiziSkNtWPUZgVW0JudNktdjtrrlg25wrLQ1BmUTBvA7GGtBSQFFVjSUza9XrKqSxOIQw4eHulhE/ObsD78jJLOOmqDVX1xdz2pgQuFUZVFzWRPUzjSUzzaQwBdN7MVykChFck29fxkQZ6Kqcgl/uRjXCZnJ7aycdmAxL2UsODg3RDYPshrAo10ifp/GQsuX95l3jTuXSVEF/qq22lRQ3Xmedw+tiBzYgkyPQn/961+ml4HKIjh9W6Wd4OMHleRM2QmMtLzYpEr0I26m1ARaA1LE3hRLXt04GmgUjgJeYrTmwOIaRAHCHLkND+MFXmLURoKS3sp8MVjWKdFRv6ox5e4MSBa+wmAxItrbU0YKQ1FVVUNZ0m6sp5LPHctIdXORyKzku0LeAgAXd8G00UQq1NPNh4SQuKTDmSZKX3aYgwNlf3T4="
+  "sha256": "95bc95af5f973d9fbc12fe891c84b956e7ac351bf710deed6d778f2371a0ca12",
+  "size": 5571584,
+  "notes": "release 1.1.72: FPS fix for low-fps / stutter in battle - diagnostic probe logs are now opt-in (no per-line log file opens on the game tick or world scan), bisect flag checks are cached, per-tick view/slot map rebuilds throttled, unused chams renderer scans skipped, field/method lookups and ESP text measuring cached",
+  "sig": "LO04J2JAzlCjknDDfSmUBShHTGqvd/PAhE6IYtSH92PZN9z19PT5hUcctlSd++TiW4wjPiRogB6gFE3ZLYquOk4EAUK7eM8xRAj1eDzTvMijAvYJnlqKLPrsfUmEcm+P1sTMO0L/wb/6QvtWsXq2U4pseZcq6TwsWEqL1ZkdkZgtCd8IHJI+iemm8ZonkNsNt7uGIOWY55Z7ZVrrHzTbUrbdqc5Tfq0JXatNf5cvs1pYq82BPyCQsxGS1yt4589LadnrQCrdAz9Zx7o8VyXXawFB/JvyM4FqVkyAsjk4dDsYXUwkYArzk8YJKTMM2Nd5XJTw4KOwQhH6Nj4Pt8GnFwR3Hxh443cXiBnZDRgMX5zDuweuy8wAdk7UvYdJOpMXLu7lvEe+riT7pdCtklo6uWw6CPXP7t2x/9btBhwPk4OJw97WUPzZa9i5m6OHkrwR5AkOSoPBFLGul35Hdd7dVTd5dc2J+3yhDBccmSbq0LJEhMCfmOoBZ6HJZyCOKRQ0QGV1VBFrquX9tyT5tObXED1fHMEsd7gOeUMAycr02iXFj5cxG7FPyxOEPYmO6d6WAQZvapLM1rxymvkOsB1dv4YcUXa+XzS0lKMYyTkldPYs3Nni1wjAXNMlsXR7CXt+mI2GDtl6NS+HPn5HEJFh3tvzD4FjhWFE7g0TjG4zUKE="
 }
