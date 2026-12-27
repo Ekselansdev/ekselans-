@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.76",
+  "version": "1.1.77",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/Serenity.exe",
-  "sha256": "a397ac8669b0858ee9d39e420ecdeb5b2a400c936a872e77ca7effc28b36b01d",
-  "size": 5575680,
-  "notes": "Serenity 1.1.76: same-role auto-ally removed, knocked ESP + aim friend-ignore heal (rev33)",
-  "sig": "MMkn2SRfjT+IKbdyL8oPhItipX9UW7R5jg2eCVsXHRIPciWYuP1Oq1e1bXdZ5QAxcV7/9czn1qc4Kpft6NH2OS7VH1LvDPuqZGMoOUIpfSF4/fufbRnFrsu/HMP5eLRvIBl/wPOlJK60HpZdsxQNNuAQpuFpDGh5LewR+F1JXuZFuOY6xxNRUtjZVuPvOu3cHCrowHVIVu3TvGJCUbhCAVjlFWLkYC9KvyUxdglPS8jwMMdv0k23etKrMENt08dHg7Jf7FiXMMwSoTMW15KOu6BhaH5GryfSlYzTrbXWccsylHkF8frIDIWM1d+VE/3nn/Hcf/58hHVCq+MLxAYQbPAzwhZuXWO6zmC7+yUYSFmLTdCLCOrh5wUdDYkzlxqnrZR5E/h0nMMfuJmwQoi/mfB2QBEAKH8jv2ZsX4Cn1ZZWik0X+ug6HbwS7HgMjxS+Jzhu1k0e6RCIFYwBIaLJjCCUQ/xSLDe/GTgaSxZitwP4WU6QpJaIci1eC09+VXtTH0aM1OxPqjkk6Oh6Au4QDsSpdI2sQYIq1bcFSjbfXkGBnKAOUYUjdC066ZMwOXuyfTyuGhSXuPzO/WQEoeHVkLnfNmoqWGfw1ofhgfrs4fQTywgr/xv38a8viWrsYKvpm43sHUxvJhKtUCi1z4hODvUEbZHYkOXGNgg+jq95P6o="
+  "sha256": "72f07ff217d59053fdbc468f6c30aaeb8214adf9a7e2289552f6380c71b4d268",
+  "size": 5573120,
+  "notes": "Serenity 1.1.77: gdrv preload kaldirildi - surucu artik EAC boot boyunca yuklu kalmiyor, sadece enjekte aninda load-inject-unload; kernel trampoline pool sifirlanip serbest birakiliyor; stub sayfalari W^X (RW->RX, sonra RW, RWX yok); scratch region 1MB tek sayfa/candidate",
+  "sig": "bJYNvj1caiA5B2kpkdIjZPDeiNj/6x6KQudxT7/8kxlBu6M6aD5uBd4gpMIVa4UxHGN6bUzHRJdVUUDXxOaueAEGW4YxCx7Hn77Q6geY0T3WYcNcGFrL+0x37kjOwP798sZV3UHZvjza0pqHj6iMcQjVfOBSPCvBsmc350/P/PpYcsMJsc/JXwCrvIKDXABHuuFNT35OKIl3v/1JmGgsoMT06FllIxN4OFd20k9AIeXU9Lz561bVrudoWrf+jAwIwgSV4gyTIj8WFc9M5OXbi9qNPGpn6ECZLjkGzrGGCkgnNpEMcoPjvmmNIf3Cen7vvRcmOyYAfllNIKYWQDJ9eyVaYhuPA/TZcbtlAs7u/AOkgXEdHL1/SWatpBENvG2bQoUs8xeli1sY8yphwdI8ytu9vFUXitCh/hCNUiNutngtEXfXSd4cyl9fZ/vBg/C0Hc6mx2vToyHbBOp4HzHeCFG2RKjs+hqctWcD9VVYQrtruFPodGtWQDz00V8zXm3dmw6zgquvWDQ96DefVdE+p8P8ej6jVn9SF4LqT0S2V2GpW4mo8SxY9Mf6XF6h7KgUKababRHkXI47ge64js5D9RVhmxTQqTdZGV0YlurAsUAB6F11Exlx7w0STLeLDGfvNBaMtT2CaLtY1IA6MkECA4bgw3GpWe8+1dk9ZJZq9SI="
 }
