@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "2.6.8",
+  "version": "2.6.9",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/EkselansSpoofer.exe",
-  "sha256": "8925eb7cc8f3e06fda75f82088daae1c91105e6b696c501b185b0c5aa9ada00e",
-  "size": 2669576,
-  "notes": "2.6.8 - 25.12 guncelleme izleri (EAC EOS reg, Steam Apps 4262460, Unity, Sentry, CrashDumps, EOS ProgramData) + Cleaner'da 24s ban kaldir tam zinciri (trace + deep clean + spoof + verify + audit raporu)",
-  "sig": "NycYfDzWWhunOZHiUbRm3Nwwqj+qw6dKkvWNHY1gx81MTuUSD1U1/8Wi6yMV15b3XeXrydXOQ0TCuOHqKaED1m7nMQ5eICTank0YnWgcOCpQJsCUq5QQV9wVknJrO+cLW//Y5T14Tt1yvIjc3X5O3B+VTQ4qKMdXLDrzwQ9nIsjPCkNPg2T+hReWUZzIo8HwKLFlge7WQ1njLpiCMM3wOcB3EQ7bXaFfPbr25YmUn2iETqdu11N5PLylER9hKIMZe/Z3wX0gzNMpVoBH7iEO4FfcjIxRj3Rw/K94pcDA2b9wnbKWtH5LZ6FuWJdIOZuKLmg1pR1FVZiLz2phQd7siBhN3m1dqEdVy9YweYw4IGAsXKQR7nvYqcxWgLauMYkuJKTKaIiSfSifGOYNTBpvsr4wihrKW0jSPH9zEWTZoHf37IfAXIp6KRugevjNyVo3NqOl5YugWU5TTlLeo4o0hBjoYmHAi/BWs4UK7mriu7UkQ/2+YvKp60Qj5UocAoqTNq26DRUP9l++o56IRLWA1LpBysjQh++OwIjLCMO9Vg7xD6zUxYJGlz+gr+LCNoA0f5/kdz5X7p5BmM9EUH9qA1lMlgOk59mNMnBmokWVmfvqZ51nKGXgBClIEjTLupK3R/mwA/I+TPe7mbh3g6sDlBO6hfc1FL+05pmiEC545+w="
+  "sha256": "d805dec21cd8fa5ae2f00e5cd1b80591961b183c2414630361bcbc6c7ff51fdf",
+  "size": 2687496,
+  "notes": "2.6.9 - 24s ban kaldir: hile (Serenity 1.1.x) izleri de temizleniyor - volsnap config, TEMP robrun_run ve loglari, LocalAppData robrun, ProgramData update loglari, legacy EkselansRobRun reg, yetim preload surucu servisleri. Lisans dosyalari korunur.",
+  "sig": "LL7TGBDtzlZkkJ4gbqx8nJ1S/D4oYg8A4wvo39m8t7Ls//P9yTBy+6VGZQ6ZCnGA+QafONOFE7ZaSckU3bk65cB09gik95ZrHYjWqI5u18/DS8iirjEAi3EiN9yn8JyrIjqpGdxl+7+Z7inOokb1zbgDCDAEKLyoFI0odhy8HtWDaJ2psVW5FrYKhF+8joZhkN230ues81ZgNNcSlMU/JCsbz8sD18NoykTYEy2+H85PmY7koNzY43uMLjKUHx5QYWcLAR3iCrEQ1V6hPeMw2p9+j+ifDLjrcxtL7zCZdVXdCRdAhxuKO/Jv2/5IuvQAsUv3bg5Oyt+jIFPh6dxLqwfJQ1mwEXWsIosU7+eFhyPXnbfDfWm5u3vKesb3Y1MD1l8EJpcwDJyz3Icx2xbAQlIH8t8zHIFE/3AY8pQZKkPi3vZhFRY7HEjRVpKhLLQz3lonyaYWy0Em5emrZ2X5ghgkVKnL6JuhFmwXSUa2RL9cfnfmU8dhbM4yf1lApZpx1nCTH8XrYWzGUjZcVPoIux9rVGMckXglB4PU22u9wDa5PV3NkW076cwbnFN1g9frh9dKtq7nmxMvXYIrPRkvPCZTsU3zWxxXrHJLGuGuE1+mAmbouLpApBh/8Q/b1I+ynHo1X2Zl3zA6X4v6ctZU6KDS7j+bi8ZvJRt1oyVFkqk="
 }
