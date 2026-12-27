@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.79",
+  "version": "1.1.80",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/Serenity.exe",
-  "sha256": "8d2181669b659e196a53b3d24b9929340db819e8b8671e326f8f775dc05db2fe",
-  "size": 5569536,
-  "notes": "Serenity 1.1.79: Loot Preview gorunurlugu korundu; reveal snapshot bypass kapatildi, esya alma artik oyunun kendi reveal/alma suresini bekliyor (aninda alma yok).",
-  "sig": "blD/nbVrNWC1pIJ70Ca/PzvYm/zPt+2ZXGyySk0AkeC8SK+cWQeRh3sWv+CX3C7B9zt44sUiYyKQWBLhlVRsUaJHQ/yuJcR2x4Q14jYaEdZLBFdZWGmKq83/wdROB6j2yemmNwL3xln8g6xMT9Fz4Z6njzUCZAZIyKd3uOGftmzfe/+Gcw4MdHs7iZlBNX7xoQEm+DAkGxR+FjtZb2XpZPWbRXRek2vJdWvM8b0lGKlscILsL3rT2vl0b0oYgsH34ePrpxO0udSXxjqv6DbQcgBsduBylbactyrJFNtunawH26ptjIQmsw33vouj+wL2oAmxRRhfMU0KLBXlVogbQ14DyDrw5w6DCouqFfHqfiFuOpQIl6tJDo4+TNOhsTK3eN3ZxwyOx4gCNF9LpOw3qrkpCmEecFl0bF10B+JkyNNHA4R0w6OySk+ZlIojs0BGGtzjlk6koODmOZOndacvMDvNf8MIlpwZZI5X4t3f0IMyyQOf4JpoWWQOkgYpaEjX3Vyyq6yP8xg+72BT7UKYB9UubrUz+6luyb83psSuLyIXqWjWau4C5mz+UzY1tpj3X/EnOH1eehAb+KypNSjTSB2SwUP6SJk+0DBUE/nYKRZf4BYgVP1FxyVkH2/qjAYCrz9eLJDz4wlPuShzxUttfVCCzcA0mcAqkacJdZ37/QQ="
+  "sha256": "e5205e424a9a1676dcd8dab02e2539ffbdb277e540c18b7a7ccebdd008f6a574",
+  "size": 5561344,
+  "notes": "Serenity 1.1.80: anti-cheat ban fix - GameAssembly uzerine yazma tamamen kaldirildi (MethodInfo hook yok); ana thread tick WM_TIMER ile donuyor; yerel anti-debug ve ThreadHide kaldirildi. ESP / Loot Preview aynen.",
+  "sig": "q03nffw+P5+71CQMVAiZiKL9vjuEzGOcaVE+JIdPCpNllOBz1ykRKCpbIrxhKd0EunkZ+cq/RWE9+Zu7AA8BohIhq5C0IHYvKkNr+9C1NZrel6KWOsfWcw9jz9RBk4nzfKrD5OvuqU1PhxzF9BV+Cte88HflDb9BRRjuSP2GzmEkgCxqQSbHjjRSi32FmoosgWCqkZCgaxQSjKRFinYT2mdKFbkYaJVYyIuujTHUzZFv9g4gMgg/eb+CvwlXxFSiXZMR8ZcinG2TmMdnLAQnnnEu97LWYBniZn9PQJRxYuwniZFOX6VIvHQ+lYnUjXFnxamcjPjGguQ/7vWPOkbRnxq1y6cLk9zIDYsisI7JDlNTpSLII/iLD9f2YCxkEHbm4eIhmR0+1a39zIhSQJYctV5/6+0RaNQCQ0zmCu05m5XZFZEP2m+OcrWRM9bsRMGriTCYxRLcsDv+5eAWPoF0mM7gkajismhifGb6bLSoyXcJaRHt1ItnTydv2iFcP15yo12VML/XVORrPsozxMbtJvpmhDcRp4gfvEY3m/FfRNqoo23K7zK9+iVnUuYxv2z9VFk6waKg6YfS+cftenr39D2xwfExd7aEabdJtrrYS10cWoEwke3XAwMux9N5/6P//DYOrGjYGEGa6ohx1aiAJJOEJneUWKSIOkHgyMT1hUY="
 }
