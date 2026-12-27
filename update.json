@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "2.6.7",
+  "version": "2.6.8",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/EkselansSpoofer.exe",
-  "sha256": "f63e4c628f378bcf028bd3300a2a4f602d36bc3a1bbdc5b4c85c06db892a2400",
-  "size": 2611208,
-  "notes": "2.6.7 - EOS/Epic Games izleri (LocalAppData\\Epic Games, ProgramData\\Epic EOS, HKCU/HKLM Epic Games) + LocalAppData\\RobRun lisans cache temizligi",
-  "sig": "G2ZYtOI2yKCLRWWWWo/NwVkcYrKLCqsOEMF9nJFgE/n3+7skv6JxwiNiT8edhwhNwkdqa+PCNJ1qPuBKN3N1y1gFvp4vcWRrf+A2JV/5hBq+kisMSm0+PHO9rFixXoNTh/xpjWU5DL1E+geY9keCEMaf5tULMZ7nFCPW20lwB2NKkEElrohMnRnsS3V+VJTmYXjGakjcOqyrt7GV89qYyV6TcRZl1CD+2/vllXmGBlSJ5nYRsWhPSfP2kYu8FJO/yiOxUBcNcLmRvm1t2PjwDk6lsJ9zLXSbSovoEYegs/4HpV0BRwylxA+J1OR7608/Zt4DvOlLG7KWtjiUijFvpzcMIp4vZc9V3wZ02Q2HvL7gEvuG9M/yERKP+32k9XUPGYBlt9MF9D4GTmNEOk3QSH9fLv5bOgdSxJ41QLtl3A+eWSPHR/HxIfGafv3bkuIDaEmPaa8M/eZ0PdacXnNAuFfUBs3TQ5wvw2HbCjE93lTLk+uuEv1lUCgC5Bstk6vaDWCbY6rZe44zSYG2BMbn6LYCos0B08sF/qPKGhiLsIPdKcQwdT8ldvJ15ihjtQudTRbLlk4sypLeLcozYaq5m6lD1hzCz8QnYKZl9YrrXJy3aOTZzW7cU4RE4MB3XmhdbxRXlyioYm4Hfz11UKyJkq+hLfBIeC4jN3vG4rP9HM8="
+  "sha256": "8925eb7cc8f3e06fda75f82088daae1c91105e6b696c501b185b0c5aa9ada00e",
+  "size": 2669576,
+  "notes": "2.6.8 - 25.12 guncelleme izleri (EAC EOS reg, Steam Apps 4262460, Unity, Sentry, CrashDumps, EOS ProgramData) + Cleaner'da 24s ban kaldir tam zinciri (trace + deep clean + spoof + verify + audit raporu)",
+  "sig": "NycYfDzWWhunOZHiUbRm3Nwwqj+qw6dKkvWNHY1gx81MTuUSD1U1/8Wi6yMV15b3XeXrydXOQ0TCuOHqKaED1m7nMQ5eICTank0YnWgcOCpQJsCUq5QQV9wVknJrO+cLW//Y5T14Tt1yvIjc3X5O3B+VTQ4qKMdXLDrzwQ9nIsjPCkNPg2T+hReWUZzIo8HwKLFlge7WQ1njLpiCMM3wOcB3EQ7bXaFfPbr25YmUn2iETqdu11N5PLylER9hKIMZe/Z3wX0gzNMpVoBH7iEO4FfcjIxRj3Rw/K94pcDA2b9wnbKWtH5LZ6FuWJdIOZuKLmg1pR1FVZiLz2phQd7siBhN3m1dqEdVy9YweYw4IGAsXKQR7nvYqcxWgLauMYkuJKTKaIiSfSifGOYNTBpvsr4wihrKW0jSPH9zEWTZoHf37IfAXIp6KRugevjNyVo3NqOl5YugWU5TTlLeo4o0hBjoYmHAi/BWs4UK7mriu7UkQ/2+YvKp60Qj5UocAoqTNq26DRUP9l++o56IRLWA1LpBysjQh++OwIjLCMO9Vg7xD6zUxYJGlz+gr+LCNoA0f5/kdz5X7p5BmM9EUH9qA1lMlgOk59mNMnBmokWVmfvqZ51nKGXgBClIEjTLupK3R/mwA/I+TPe7mbh3g6sDlBO6hfc1FL+05pmiEC545+w="
 }
