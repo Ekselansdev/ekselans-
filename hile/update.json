@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.80",
-  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/Serenity.exe",
-  "sha256": "e5205e424a9a1676dcd8dab02e2539ffbdb277e540c18b7a7ccebdd008f6a574",
+  "version": "1.1.81",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
+  "sha256": "7d7dc0d2d758470b69af63947453f83656227693def00174b1b6db45775de06f",
   "size": 5561344,
-  "notes": "Serenity 1.1.80: anti-cheat ban fix - GameAssembly uzerine yazma tamamen kaldirildi (MethodInfo hook yok); ana thread tick WM_TIMER ile donuyor; yerel anti-debug ve ThreadHide kaldirildi. ESP / Loot Preview aynen.",
-  "sig": "q03nffw+P5+71CQMVAiZiKL9vjuEzGOcaVE+JIdPCpNllOBz1ykRKCpbIrxhKd0EunkZ+cq/RWE9+Zu7AA8BohIhq5C0IHYvKkNr+9C1NZrel6KWOsfWcw9jz9RBk4nzfKrD5OvuqU1PhxzF9BV+Cte88HflDb9BRRjuSP2GzmEkgCxqQSbHjjRSi32FmoosgWCqkZCgaxQSjKRFinYT2mdKFbkYaJVYyIuujTHUzZFv9g4gMgg/eb+CvwlXxFSiXZMR8ZcinG2TmMdnLAQnnnEu97LWYBniZn9PQJRxYuwniZFOX6VIvHQ+lYnUjXFnxamcjPjGguQ/7vWPOkbRnxq1y6cLk9zIDYsisI7JDlNTpSLII/iLD9f2YCxkEHbm4eIhmR0+1a39zIhSQJYctV5/6+0RaNQCQ0zmCu05m5XZFZEP2m+OcrWRM9bsRMGriTCYxRLcsDv+5eAWPoF0mM7gkajismhifGb6bLSoyXcJaRHt1ItnTydv2iFcP15yo12VML/XVORrPsozxMbtJvpmhDcRp4gfvEY3m/FfRNqoo23K7zK9+iVnUuYxv2z9VFk6waKg6YfS+cftenr39D2xwfExd7aEabdJtrrYS10cWoEwke3XAwMux9N5/6P//DYOrGjYGEGa6ohx1aiAJJOEJneUWKSIOkHgyMT1hUY="
+  "notes": "Serenity Cheat 1.1.81: isim degisikligi (Serenity -> Serenity Cheat) - pencere basligi ve marka satiri; 1.1.80 ban fix ayni.",
+  "sig": "FSa8jeDX2hkogdSGQrDxY4DpLo0F0wpapBGm+fNb4j6NGvzJKk3ifk2zpOdjIodwfffQFsWw/3ViFxxmrJf4Sj/zAegxGzwd+2X3pTpoqefu2vvi9m1JvE5chORh2AjE67/amfIsbSbnRzSOMjO4viSYxNTNQUSXierZ4BKWGNvF5Pp6flE1B+V62aSeVF/1RN+DoPhQ73QDVtHt9asgfBcRs5+u1dTfBXE8Kr04AktPjux43QNOqI5p8ba1/AALhvoQ95X/PdQ0GE0yJg0X3K3jjz0O0L39E+4zBW4LOHeRUXo150EOTOytJt7om+M80/oYljndXE0zAPkUzlzh+X7z0ax2BQ8SmBFyMja1qJ6SP3h6MxegQhQS6alR6l8tVq9SxHmZpnAhhdt75QSGtNoAuqpQJQuoPqnU181WgXpLQS+h2EGCpST5p3QuJvfqIPaH01OCPl/59QSS0oJ9kZ3pCQLzrmLOfyd5qWIkT4OaZmCY0jvHDsBPZaY91PitERMdxpvqm1Rv9tItwRNhYRYEYYLEOntS0cvAozvYx7wAy5SWYgetE3UbnGzOc1RyhZGJ0oTx/2YvgSi8sOcUwbtm0SagT6fPGPggPany51rnJGDUuJ4b/TBh+9fJICB4dnOUg5LkijzTFlcgkKA9isRlj3ld6X0/tu6NCvSHGaE="
 }
