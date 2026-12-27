@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "2.6.9",
-  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/Serenity.exe",
-  "sha256": "d805dec21cd8fa5ae2f00e5cd1b80591961b183c2414630361bcbc6c7ff51fdf",
+  "version": "2.6.10",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/SerenitySpoofer.exe",
+  "sha256": "9537136c736e36bb85e0a0ed78141d0a55c90db134d4bb759abec8c7f10cf63b",
   "size": 2687496,
-  "notes": "2.6.9 - 24s ban kaldir: hile (Serenity 1.1.x) izleri de temizleniyor - volsnap config, TEMP robrun_run ve loglari, LocalAppData robrun, ProgramData update loglari, legacy EkselansRobRun reg, yetim preload surucu servisleri. Lisans dosyalari korunur.",
-  "sig": "fCOesqmRQKU+m+uaFPWcNDYaYL6ErocQFz60FM7GvO8utBD9RojMdQBNbsKi2yKv9cVd+LfMn1IYfPwUvbEfPSJYIAmlOyHVsdABBkfBoaoLfezQbDFoNvI0Oe0+YeWGQM1Ci1C2WQDd3MeoY5SWHrfwIF4A8cEaUgH+HbwerEK37/u3NUNAI6FXBjM+XTsalsy6FbziGVECnasQN6FmVr7hkM8gYQUzugCIfl0jyyno3jm2mt+ZJa7LMz8RQYzACMwotsLnKQqtN7zQXMrkq1s+Qm2IB2Oa+vZoz53Hdg6S5KpxdF4TSvrNMIOAcCkMwTlA7uB4SvOL5xYdDcHxlaeIAKn3qbdwWwq6FhGiJ9On+qkmC37iAcqSDZixH/Ktgly3mtLfL8cfIyDBwTUoAdxRj9D4jAOeGsjOzGlE47jRV9eCN3CsBMokJfZYC/jeFtivQkAcBNb2muv6r4IkfY45PqWSgrA0oOG7KIt+urZywWF9t/AP79vB1DNFvYzVoYp2oBcJETj6DqXFdsS/x2ezg2zFZM0KDnO68qlzJTlkeFaUY7vZENa7pyq+NUOOwgcXp4VU4o1uQFwx+zziGRst6anrb9sNHhdZ29RzNA/PhXcazgy/xCHrHVcVOyd6KuPDxyiN4R+qjZTKlO3bfzHx0MsKpBwY6nMyqxmOOY8="
+  "notes": "Serenity Spoofer 2.6.10: isim degisikligi (Serenity -> Serenity Spoofer) - hata mesajlari, rapor ve on kontrol metinleri guncellendi; 24s ban kaldirma ayni.",
+  "sig": "IANRaU54p2v2ad4jjB4Zwf3t0mnWRO4XZouVkJ36jd19LMlgGlFDy2eialAV74dOPBFubh/p4+9LCLtqnOnjrf7Nb98D6pAe5CdQhjAHDmj6AhxW0O0Giw4fyuiw7+PUwihQT+HnHTJQlu1idqIqpABWWBQvCJwQP1YG+mHRkyq0TbLGjV7FH30f7kVUDVVDE760/7LYfuNBRFUi887ugxb64hiBfLKhuB7RdATAV+0s8NtrFYnKFh6QiFh0udG2jBuvv53on83kFKROdUcQJoUPwtaw1QULiCm542cUThW8ACStB8xBvxwHbuV5i5TTEZMDEr8ichvojOFILqhhlWyWmD7DIm9ZfOGpFBxo2oxrUPyz2KBUXbbvN+YzL+dhAXQO2FIrktTg16+xZT4ZngK4W1M1z9JFE98K+76h+i7Wu0hRhLpg/7ATc5R5H5zG67e0Zeq/IaEOQRYnWZrzfLZU6/1Ut46GbOqYstjuAiZOwt0TGVXiGIqjavyalrXJ3mvJL0stPtWjfWks5U4dABhu4Cn+o2Z24Oykmq1rjgNZPfr1Cc5edqRFut6RI6bZeHTcn+uf8lfF+jX1ziGE4LYJJZwjIZv+Hnwga4JN1tY1NusCnSam312xUJmMteZRpxc+H7klEQiQDOlrqVVkRU1mkwI7PfnH/wL+aOMG2bs="
 }
