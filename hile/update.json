@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.77",
+  "version": "1.1.78",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/Serenity.exe",
-  "sha256": "72f07ff217d59053fdbc468f6c30aaeb8214adf9a7e2289552f6380c71b4d268",
-  "size": 5573120,
-  "notes": "Serenity 1.1.77: gdrv preload kaldirildi - surucu artik EAC boot boyunca yuklu kalmiyor, sadece enjekte aninda load-inject-unload; kernel trampoline pool sifirlanip serbest birakiliyor; stub sayfalari W^X (RW->RX, sonra RW, RWX yok); scratch region 1MB tek sayfa/candidate",
-  "sig": "bJYNvj1caiA5B2kpkdIjZPDeiNj/6x6KQudxT7/8kxlBu6M6aD5uBd4gpMIVa4UxHGN6bUzHRJdVUUDXxOaueAEGW4YxCx7Hn77Q6geY0T3WYcNcGFrL+0x37kjOwP798sZV3UHZvjza0pqHj6iMcQjVfOBSPCvBsmc350/P/PpYcsMJsc/JXwCrvIKDXABHuuFNT35OKIl3v/1JmGgsoMT06FllIxN4OFd20k9AIeXU9Lz561bVrudoWrf+jAwIwgSV4gyTIj8WFc9M5OXbi9qNPGpn6ECZLjkGzrGGCkgnNpEMcoPjvmmNIf3Cen7vvRcmOyYAfllNIKYWQDJ9eyVaYhuPA/TZcbtlAs7u/AOkgXEdHL1/SWatpBENvG2bQoUs8xeli1sY8yphwdI8ytu9vFUXitCh/hCNUiNutngtEXfXSd4cyl9fZ/vBg/C0Hc6mx2vToyHbBOp4HzHeCFG2RKjs+hqctWcD9VVYQrtruFPodGtWQDz00V8zXm3dmw6zgquvWDQ96DefVdE+p8P8ej6jVn9SF4LqT0S2V2GpW4mo8SxY9Mf6XF6h7KgUKababRHkXI47ge64js5D9RVhmxTQqTdZGV0YlurAsUAB6F11Exlx7w0STLeLDGfvNBaMtT2CaLtY1IA6MkECA4bgw3GpWe8+1dk9ZJZq9SI="
+  "sha256": "00324aaf7bc7c9498b009e33e6c7811a497becd6cedfcd5b5db03331e9154ba8",
+  "size": 5573632,
+  "notes": "Serenity 1.1.78: kostum maske canta degistirme duzeltildi (SetMask 5 parametre + deform, view dogrudan okunuyor); ESP silah gostergesi ziplamasi giderildi; bazi oyuncularin ESPsi gorunmeme sorunu icin eski config heal duzeltildi (hide_knocked, bandit, ally, teammates)",
+  "sig": "HeRNICalH5+Z6o11KBRuX5f3uKdrLwLLLpuNFqpeJfrEadPxbTmWIf3vOOpWi9Wza/WqW8YY7dJb68vUpYpvKpmdi2fVuRmFv2qhEBxWuRaMrU2toZe9CZ4gen2gNTDoQ/FZD/YsDHQKrSzPD1zLTfPyJy1Vd947kCuNBWJdiNQ96M2rfJ5DflJgELMkR/9249p4TWS/7c7MpYEDUytGrlTvuqVZVxKovAGrM9RNwK8jQATLOhtVQbdwW4q6V5nWXUIobqdQVsJtGo3fiBdOgcsurPC1exLKdUvNrJGy2ypZk19ArDqAr5LOBplNK+6a2+JYoJGr07JaTpBB05CuVHmI7zNmP5YuZpASQCARRdhO7mUvTmAFS6+voX2cZJVobyOiHqvrdvWT4hiMxeWJIq0TMdr+hoKUFasd9FNfuTtcAUlMvYrJDA55kU/q5TOeMY/GFC04Sz3AD5yRuUZHM9TWBq4M5VAGVZvRMzZUfR8hahbtAwnmROvKHUe2WDvV2fwYF4Sn8CX5fGTycxtBbo0kK9rs2iMMIPmpTcEIHajw87KQF9Au2x+HMkLyIyahU0DDc+TPs/eL5s20UNeJbOigxZGzBS1p1NfL6ANlvX4OiHT7pLGX94KzgObcU2mAgC1ZY1XDSnETtdNtvwJzysv3L74LozHXGCVJK/5Bbjk="
 }
