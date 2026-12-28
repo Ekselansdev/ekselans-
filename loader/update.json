@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "aa04e7c2d965a475f600059cf399daadf449113f265e31772d2c3916290be0ac",
-  "size": 7724032,
-  "notes": "Serenity Loader 1.0.2: uzaktan guncelleme (loader/update.json) - musteriye artik yeni rar atmaya gerek yok, loader kendini gunceller",
-  "sig": "CZ6bODC7BPcRZnyL3vG9St+l/mb15Bql6KxmH2jf0E5CWAmILxHC2BJ6pveikJ80zgZAdB+slkNI4cKNZSuFmBXGcvxSpZFnD7n3aip5qkrc8iL3HS5mTOLQ5Q+P4FOKYt8xVcTauvLc56TnfNaFl+1hgjgUcFIQ7QPGogjGgJpNy/wlS/1BknTWGPSgEbsm2I97S2juwVvh004O7Jo5XpZMqVKWdSJiUFwLRoMe0UpDwVIQZ5YEkIPzoUgj1o0FO6p+abaO6O02k2dlBwsngrrv7UsSNuIqySUZDE0S1M9//xwzFSt6/GmBoyMkKtkfqo6KPZRurW3kGKFXP9lZDo0xHpnurN5rQdOKBmNQaCKSrPVf+1KYQAmdQofDrcAywCnUX5fyUtDnnNmCBsAhH4viXH6PskGvuy7HL0NBNoDchhtXOzKTKh9rO9V0HvJmWOB24ZHfiJV3I9BBpTCaFDHxMw7K1xcJ1bSXOqLtWjI0XAztnwwAL5lf/J5neCYclIu6YHyXNPSc/0LnrrJUObJMsuC8rk3MujZBoNTAg9EEwHa1+Uslw4a78goIRd1WSUG96UFDk9Be+V0H/efUVTTJxaxjeYev6C4DOOmAVbO3yXqpUENohVpynFvmMJq+Vh5rHy4HD4abRdnAZ+AA7GOydfaCvTBcvMjQ5+Aoe8Q="
+  "sha256": "172d3f69f457a2c43490f527ff99d4d1d13945b535ddbb754ee1376101736352",
+  "size": 7732736,
+  "notes": "Serenity Loader 1.0.3: makine kodu ekranda + Kopyala dugmesi - login ve HWID penceresinde; urun kilidi - Spoofer lisansta Rob Run kilitli",
+  "sig": "Mn69NTZoGuFYxAqElAL1dTUSPKIOLeHwKnZIW0fTdmRse4PFLOs2fKq52SjNray3iSxJLWnuXJPvCh4zm7hawj8iojr/SwHF2JNMM6WykA4YU3pj2OUj8YKSfK435Q4hLBfAPoS67Hjw+m7kizzCoFkYhkJeShthm6P7/LvL4SPqhLMXsCdukhWq0jwh0HgDom+ld1BzqpoVkBjiVzSSqcisd9mphlkOeievdo5/1d8PdyDXwD4XOmu6JzgbETzl0MPmw3745FiIObkbC5M3LZp29YcCjeO8Gin/k8dUC7gKol3ZzoYRICs9cziHovbmzA96wYDV4V4Pd2fKv/MLHUdtiRWvoT+atujBOPHhxVLvEqvEu2R4QOF/wO/HOngUiC+Ol8loUuQ9clpMPYMHaNTzUw+y/8O9d4gBcpbaEgeyOMY0oU8pk7JW9pqzInjmTgDQqNYAO1hOieNupR2YhGRNTlCj2EKqgGkycvmQfAppCrmocwq1z/ibK7Uq/QW7Af6FcPty/C7mX1Bqqb7KlPTgqFkKcBuV0VoUqA8o+XG/QkAMWLP8955dtDDRtoaSrSlGhZgCkU68Ky/KkSbOH08kQy6ow/X2ED1h90Bve1c/BKuGiLXoz7rSXc790Svm7LWGV6Jp3pIFxR0GUX+k3e6avW8u2vkO7Hnq2EJW+Po="
 }
