@@ -1,0 +1,9 @@
+{
+  "format": "EKSELANS-UPDATE-1",
+  "version": "1.0.2",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
+  "sha256": "aa04e7c2d965a475f600059cf399daadf449113f265e31772d2c3916290be0ac",
+  "size": 7724032,
+  "notes": "Serenity Loader 1.0.2: uzaktan guncelleme (loader/update.json) - musteriye artik yeni rar atmaya gerek yok, loader kendini gunceller",
+  "sig": "CZ6bODC7BPcRZnyL3vG9St+l/mb15Bql6KxmH2jf0E5CWAmILxHC2BJ6pveikJ80zgZAdB+slkNI4cKNZSuFmBXGcvxSpZFnD7n3aip5qkrc8iL3HS5mTOLQ5Q+P4FOKYt8xVcTauvLc56TnfNaFl+1hgjgUcFIQ7QPGogjGgJpNy/wlS/1BknTWGPSgEbsm2I97S2juwVvh004O7Jo5XpZMqVKWdSJiUFwLRoMe0UpDwVIQZ5YEkIPzoUgj1o0FO6p+abaO6O02k2dlBwsngrrv7UsSNuIqySUZDE0S1M9//xwzFSt6/GmBoyMkKtkfqo6KPZRurW3kGKFXP9lZDo0xHpnurN5rQdOKBmNQaCKSrPVf+1KYQAmdQofDrcAywCnUX5fyUtDnnNmCBsAhH4viXH6PskGvuy7HL0NBNoDchhtXOzKTKh9rO9V0HvJmWOB24ZHfiJV3I9BBpTCaFDHxMw7K1xcJ1bSXOqLtWjI0XAztnwwAL5lf/J5neCYclIu6YHyXNPSc/0LnrrJUObJMsuC8rk3MujZBoNTAg9EEwHa1+Uslw4a78goIRd1WSUG96UFDk9Be+V0H/efUVTTJxaxjeYev6C4DOOmAVbO3yXqpUENohVpynFvmMJq+Vh5rHy4HD4abRdnAZ+AA7GOydfaCvTBcvMjQ5+Aoe8Q="
+}
