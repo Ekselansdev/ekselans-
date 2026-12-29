@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.84",
-  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "104492a49f8661e83fe457951a60fc7be2f0125b9be707cbbb149e0a259d05d2",
-  "size": 5562880,
-  "notes": "Serenity Cheat 1.1.84: menu artik oyuna girince otomatik acilmiyor (INSERT ile acilir); menu acikken imlec takilmasi duzeltildi - kilitli/gizli imlec algilama (lockState, GetCursorInfo, ClipCursor, donmus imlec) + sanal imlec ve WndProc watchdog.",
-  "sig": "AzvxplgIld27V9aIHH5kdU5UHpsC7o2zn8Tpf/TAAVwBBq3pUph6UaqOA5ICozjjf0sxLcB8+4thdlRcYP733AJuKBczvPrEQuUVLWh0PBR4KBklsEJw0XUT4Q0k271uP9PaMKvtwlxC3c3MgopZXLYjxiTUhzw5qChuxhqEkIzV+0LX8rKa89eEDv0WYIwssiAPeWgimD/mUv1qR1YRc5xbILoQcaAapZUfdEnJgFrBxE9Pb0/ZnZhkPuOiGozL7lrpZ7lnbwbXicWWbs1fj0xhLnvbPGMq2qW/4SaRe7T1LAFZIRYdTrXl0dSEwRnKttGwf6MFhadSD0RFFnEmwCc1EdAQzgNRK1M8Ug1PAlSN42CRXHEQDBBGQOs41Nm/0uxXtChI/FVrx5BGZTFitBwtAp+TydPvK2OU22VAYNHdyWD+hQoHj70kffNeXTf6LxaGAyxbLVlTGlXXv1HWYAqZ+fUlk2I2HnaGaLjQXgfLRdSXy1egye1TeZp6VxVqD5odcDrndp+HbTQMrzbeRjzi5k2EiPtxVauMUfFjuafSnY8bzVX5tZHanHc6UyCelXGTVAnbggFzqjYkvP+ja7hy19nY1J5GCS2+z0TlZ56Y+t/67PZNERCAQuW3YKzzZzhXbj0iCBnNzGhj9Ou56C02VfQqXmlAjpqEGiMqaRc="
+  "version": "1.1.85",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/Serenity.exe",
+  "sha256": "6234786371a7d682362aa2ed91f2e52ffed114ecb318c86dc8caac49de3ce59b",
+  "size": 5564928,
+  "notes": "1.1.85: menu acilmiyor/klavye-fare kilitlenmesi kok neden fix - WndProc watchdog wrapper ustune kor rehook yapmiyor (sonsuz zincir/stack overflow giderildi), gercek orijinal proc degismez, WH_GETMESSAGE tick pompasi, imlec koordinat clamp, cift pencere dogrulama",
+  "sig": "bCOMOGlSQxCipfSzrwyNxPHLBDSWRWEHfh/euhm//lDzDuaiLG2AN7Z98gO1XiNIDoB0Q9c/u2+uaDEwuynKvheTSnVUTPUK8vWYyJW3Lw29ip32j5fQ3FrHtIU0kUXotlWk/tSpMx2w1UYTcsWwNaCFrBxSHBxR3e8jOuu7a8pfrW6D5nd/yIZLol6AeqHSGTrwlmzzOOU+txg4UO4vIlhXILI+L46GA+7Nrj8LYlehMJZxIIOC0QOfBg8ZobkYep8LVXdrhhlcGESSBPtpBlE4o8k2+UPi6zQZBa2DJ0Rw0EJbmL9HhL49uwwgtLvSqQ5QgrP0BeckrJwypGM1L/RM+E5Hv7JxXuV0UNGis54cHz9JsPR+3SLabaoTRgrjrx2J2A/iX6fIeu6fhMnsRFKEKUb2DivHG4BdF6EYYgBGasLw4kp17ybXVU1ktmH9ZqG55CnHUeBDwso/KOrfRDPazjgEwMFfzK1JDwnpaD+hfpc4Tzbrc/v//hWL+qbo/lpWcnUjLAqrpopb0ftKmW8tzjY6uKle6MKFm0VztPOf3N/CYkvlGDmcj8I92O+P1lXyTVVq2X03NLBpPNNpr8KGTF4Fi2YWUkSMfTrqTcwGOAuBiM90GknGSIoPDMCeGLJ7oU2CDV8QySID+xvYLN57C08+WqY+7u7KPtsZWqw="
 }
