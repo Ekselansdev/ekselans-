@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.86",
-  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/Serenity.exe",
-  "sha256": "dec2ae6ab680dabae874b16f75bf0ee1ecc0b7b633dcfcfbc3f3d08f904ad31b",
-  "size": 5559296,
-  "notes": "1.1.86: Steam 29.12 build (27754565) uyumlulugu - obf_alias tablolari yeni build icin yeniden uretildi (fieldAlias 6516, methodAlias 77953), scope/arity farkindalikli tip cozumleme fix",
-  "sig": "RI7NNfr3DirA2RQ0lywob1qVQ2lFTAhjGffJzvrOgfxrRLFi9BKKlCmB6XkauWkicYtTTQnxlpZXAjan/I1Tl/gCJ9AccqPO1+h71pJfHQXQcVPm6l9snht68mXhrcLSudoNnnetyNqgR6ToNhU3ohWVEaSU+IZG/1XkVTJoNdJts7QW2bJrVW4W2VzP1nFUwuzht7uNXRAc3XspGM2CGT2mgcACU9ZIi5pwa4EdDSV3Q7PhbzpRoAjUzOiw+zqrcRJ4u+cWZhE95gcsodcnUeG4WqrzGiwtGTg76V88ewH3NsK9rwf6+v9REYhzZhUlG373W0xEv9cZ0KDwb39SEwpzdz7OlVugt2nE1GAiDm+rbCisIuzljBSchoe8FXXwago73dWeutF4dpK0BRuQMtDZ0Eh7xTAhLyZ3gpghZmzO2ptUc65aU2JDL8gsLrCtoakJiN68IAaxQ5/EVKz/V0vOHUKvWm/imAFCuIkt2g836it0NmqJhR9BaCDX65PlY+7uBvA6IuXLtTrVaTNEDDO1ZZiqLICOCi+y23RookmvL7/mIoCOvUKmWTphYzpJJ8qzLaBkOqbJNCD0QIpCv0SX3tvDwztzabOA+TYWr3U6XZkfw/Gj8Y8naTEmdV6T+6TKiN9//b572M0wCiA6EBm8A/EwzrcMWQ+ViBY7uVU="
+  "version": "1.1.87",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
+  "sha256": "6133b5d140ecfdcd8da60159f4c31dddd4e90adb98a954ef269f915397daffd7",
+  "size": 5559808,
+  "notes": "1.1.87: menu acilmiyor fix - manual map altinda thread_local depth guard bozuktu (WM_TIMER tick + pv_dixf detour); atomik sayac + tick watchdog",
+  "sig": "r5dafnhg4dAAjqrnd+wHvZ3XWl1NPhyzhLKol2q2Wyuy4zXpbHt8I6LgZxomlOctJKYYBIPCFngJECNVLCZjt+NcArnTjtQ7YL58E/jfDGJlrsnKeTmw/IoYMyZlMbblv7jcIA22sNXKpQugFLqtRtC8xOVJYICUXlGTHcbwmm/c6Kkqfc8ofpEolqMmllmgD78yqLNtjcS2wPgxmiqKPh40wqwV0Nxbc+OksFMBFbhJrAZ9ON+Odmz6SY9BG+6Ad8eZCWMRt6YYfBAOKyiIkWfe8NFwraaNfV+ueuVUhOiEm818b2rnd3Kln92TKsCoRQLfO5yAu4oQM8rERiMJZjNp1Ta00es2fJNDWrpxxKK9A7A2UkovE8eNdc4nqC01o1/C/hObRyRGnJ0AMuCyrY5zBmY97/vMmTzQVjIGDeEmmhwmTX/ubQKYg6w4EkqG9i3R841KpYOybTfw3MNFfmbnnwYkV9O3iQz0lyfh2twSOuh5kVAeAmb5oLtLqxmwLc+/Axpl9Hk32kMu3bb2chJgJ20ZmcX5bHAW50IIf30cnGpYYR+JAFN098jf7y3cYM1Q0K9IqSuczhuyxfNixA51ipN10ovLo4XIvJ6Sv++4iwkaDdO+Y1lyFLLqMO/9v+AAQDmTy+YC16svMX0C6Sz27nh65oAEqHUOL6t4Nv4="
 }
