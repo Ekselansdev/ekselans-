@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "1542df0d42c3be1f9f3be6985e9d8c3add925e0da4c0c03a276bdc67e27ddac9",
-  "size": 7801856,
-  "notes": "Serenity Loader 1.0.9: acilista 3 saniyelik yesil Hile guncellendi - guncel surum bu bildirimi; Rob Run Cheat 1.1.82 gomulu.",
-  "sig": "TlRNfn2faI6cOX9ugpZCOWQV4cKxlBtDIFi1NLVwjXvwhdkG0CK3US6PtH3hdh926QOawt1gUYYuhaKTYyYDKhz4tybS0rbNKwiV9flsWqUgCp6C9eQFOg/DwBvdksuABQWQ6n4a6D3+7gg38xQUbe8ZX8eT6uDqXU/9OZ2E53FMLyhyBxEpP8XgBswzmrTbqSxryRZI2cBwZDISKi69TW8LKRdSEO3ZpwRDwfmFcGwjS6HOt5V744BgwuH7ArGr9wgnJRiPZ4P90eize+tdGHYILq6p93S7Kdr4mDRCCtXBh0XBVc5fyL/KSYCEyXNliExF2iZkCVorYHMRIRMK6jDiQ0OwkEpjgbWbgzenUv+oovBV2Y0TiXRaiA8fAMPHKNcMaszv62PHOnK3of7FsCeIUC90S3kZxqM2SER2RXt4Mjdzbk51ieqZcLrdXcBpYfF45G5e9N3BsRWXeJ+qKXCkOnLfWDxph4Mt4/NHwbuIPDgDpjuOmB12ZR2S/oFT/try/gERBD34T6OvnLipzbEPq0pmuJVH2Lq0vBQ8bdXxpY1ZHd+MsMMvj5CQpyubO+tLaXnrqvFVjA7a+SbYaRb9DoE2ewSE4WlZbZx/m6eeWbOKC9fYxMu1Z5XoScM0gnl756dyH/I5GhVq8n8XPhB0jij00+VchUSBeYDnZrU="
+  "sha256": "0c4a26382a15974db3e32b93480effb600e21eea777e8aaac9261feed40b0a0c",
+  "size": 7799296,
+  "notes": "Serenity Loader 1.0.10: Rob Run Cheat 1.1.83 gomulu - menu acikken klavye fare kilitlenmesi duzeltildi, eski surum otomatik guncellenir.",
+  "sig": "fPisfhG8my0+FnuL2nYH/A47B5LE9V0engSkzUXiQ2KyMoWWAaRolhLvgQp9iZfYC41rd+CgcIbRXvj/D8F4sKfFddZW6ClizRZLWEqdrKedzucvuFWSV40JTtmY7Ij3vV+O3spYf9WCugd+dengm9mk4/WVMyWZPkR0q56TEDjcLTyg5CXNf3oOrFFZ8hNITJ6Oh11A38zLbwmcwOO99wIFZ5hOeI7qNWGj2ZKSEc3SvZ9YgtohLujorbaYflzDWkPA/RVgq9oX8gFbWRxeS6xd6ez50sUqqV8BvCYWwBoyNw/0xsX6wwAis9fcoqNfbKYy6osZovp7mXuXl2OsXB1xz5wEvmkvOXXprXN8iXZaxam3TAkrA/MdxanLocpXfBBR8cvs978/1ZVde3Z70l/mTCACbRhfISFBefsHaM0UKg/I7EaNeEe2RobuHQFDqxxBZXzfFK572t5aEAwy/1Uydk3mS/1p7QLeawd8D9IM9ZZ4vomc3IX4OS5xmrrGILZW2QWJfbJY56o5ddErpPd8bjTCBsWlSjklewE3+wgY+eTRt82FU97S9RvTNED/+Df4GyfFdkVFevpYzgh/UCLVcpemiMiSjJTwC43ngscNv1zYfDhKXbI5rgW2kW4s4hcPKf/MSAkMSHjO5EbfOfTt6O9zzK9ET+FVUPHtN8A="
 }
