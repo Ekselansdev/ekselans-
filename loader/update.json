@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.12",
+  "version": "1.0.13",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "688707a0bb84091116e68ee31add32a1ce65e26826bc20313ce8840f3e19c428",
-  "size": 7802368,
-  "notes": "1.0.12: Rob Run Cheat 1.1.85 gomulu - menu acilmiyor/klavye-fare kilitlenmesi fix (WndProc watchdog, GETMESSAGE tick, imlec clamp)",
-  "sig": "SV+cH6Pd0VOwowOkIae+tQiLj2QVFKcb9iZ//iDyYhLlWiFIZbJ7FEGoeL1xkwx0K+hXu3w6zaPSvnLykqWqsm1RTl4I66QCIlpCo3jsSXpACckfYNQ598I03SRuRugz3TCIrUnSktCBTfv8SbauQylL3+8vVJv0+uhypDuBGKUOz+Er2Jz4AI/pk9iAl/FPGwh/iibOCQxUp52fODjbv+cZ6zPCl+RHBFHN72YSsX7isrC3XT7YtsRSMT3y53t1nMyZ5e9ysyEHQ6ZO6xJrmY/FIYz8rdwDRYPX7o3OTDIkONgdWAKdVGO8Lg6sdi3F4/y6UTOXNFy2Mr0+V7FadTwTHTDN0/GBLE7ZNMNo3mwFnJjftMm9u9Xm7/sIeT6oES388o0+RTuSGHf3LDYl0jNJAEwJF/RJiVAXefuzOxgXWSKmWBSL5r9oWzjP9nrsFydFZMfXIg1ndmpO8eFxhvJn+JcPWSthlEjgMm7/Y/V6JF2lmjBz87KidocdWhjZetZseCy34DyAnBSofa5iqyT6ItQDs5GKzzPr93UnwwbaKU5jlpkNjFu/cOVoIxGY6E30D3jliov0gAHgXWj40MwmeSBHLN9so6rzTHWL8AyP8kSIYib1j6EU9qrHZkDVFKWsiurzC9DMKyRGPcgBT/HGBqJZCyon0+Sih9+SR7s="
+  "sha256": "abb1277f0f2b72fdbe9bfb752fa887ea4b59677db53e9d821c5234e6e4e00134",
+  "size": 7796736,
+  "notes": "1.0.13: Rob Run Cheat 1.1.86 gomulu - Steam 29.12 build (27754565) alias tablolari yeniden uretildi, scope/arity tip cozumleme fix",
+  "sig": "WWUDdHwnmwpDLUhJm63U4OUeolODcfjckSW0TFQFNrJsXQGVj7eI+7TlHkXdkOLyAozW/lJgz+9EMImadWJepLEy3intzENcBeFs6G24yOsekUEXr0lbgSPmCSRQCRv+0+ZGYFc8basuT5fA2GkNFwEeoxV/JU6y9kXUuBjPNESnhD32JBd8ClZGfKmCR2g5NRpSgl9B756j6h5E15IsEhwMJJWwoH8+LFbnExx0szBU8DjTTcNfrPzxyCSvpNJkNdqn+3ebysmBopXbTjE6TcthhZTEfuquKEc9cMJeqLusntqvnmYh/zU/rqkIpxKGFygv00/HZzQVb8szAl7bJIh3dKdMHsBhWGtmIxRafqNuHY7i+D9RIxbe3KFdlGL8ywU2Vjla1zytIUh+aIbfSHKI7bPvjBDQ6DGknFvYE6c7Y+VQKExy/RNMTVN+kJJUDO8t6E8DwSMj4dWgp8t5BuHR1NkFkmPeYDuMGGiN9LTUSrpOWly0cPj+y8TAC1eXn8Bu7nTsDDheqPgBCQBNMzAENqg7mKl6GF36hDfFFpxSd/W0A6IOhfGPWY6hk0i1B9EBoRUPrms0hN6DE+VzkOln7dtgc24Ray3R/mt1QLOcYRiC0/oQv00VnypCdKGo54C+PDb5l/I60O5eRNXghaqLmzdFcMdnLDW2FeH8LUk="
 }
