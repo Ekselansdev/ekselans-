@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "0cfb154c69fd29fac63b3484ae99899e528a404f44bd7e9bfd12f59dba98abe4",
-  "size": 7795200,
-  "notes": "Serenity Loader 1.0.7: Rob Run enjeksiyon master duzeltmesi, Discord onay uyarisi, lisans kodu girisi",
-  "sig": "rEYIyh4JYAY1tKRPzHd3SSI5lMXVPSZTrqwQjO2cWmxvODzeNYChILeOu4VIfFSIGMkNKfEB5QEngE7ivRsbRKEjXRlVSlbFbbouidTHPRITMi7sR4ke6yfDx37aWkja4OyALGl5VoGaQmUp2tc8hat5DZyO8m4RMjX5jdbIPs4HkezTKG3hUcoVaS0InB0Mao/KWqHHkX9I+gMeBuCaBkHaVh+GWx0MH1uA5ZZ1zJp7UWkVnrsXzTyLII/8naMOCFySfP133wp/k7IALHDLAk8jLwTnarKETqlOrlicL+X6W6jDeDIEtO+zCFj0i59jK7uaRFbk2wfa1YLgFeLM1rg/wnROpOD85S9yM60hRrQ/J9Su1QvNtxY8xxBCAk063SaMJ8ztNDYY4S5tDkZ45Dgdp5kJs5hrM8LmcR1q302syq+XfZC3o+4GmjRe9J4XQwfCxyNQvPHT9JkJkdvFbrG2H9N1iSkazEONUUqeKKsACzFaq1Egcsfx9A0tGvE2VEqPQtzeuY0wR4ip59KoFJ4bF4AtdmhpvKraZTwxjqayqM4WQaq/jQ2Gr92Aw4j5ZIrLVdjbiFv3lSYFN0YXUPT+32Pxf1AjCSOz6HyQMyR5Sruwg+ODoTbF5rAdScA2lbECXfBtAjMlmiC9KZmqyl5sTu+W03F9CdPKEvZCF1I="
+  "sha256": "0df00fa3f67c9c519b68b7590abce45c2206403cee7ad05498974b7648dc2d66",
+  "size": 7797248,
+  "notes": "Serenity Loader 1.0.8: Rob Run Tekrar Dene butonu - takilan baslatmayi iptal edip bastan dener",
+  "sig": "vYktVDKrkczMgEPrt+MRzvWZ0BJe/MYWgG7IdScht0VjLFZbT+53bICw+RbT1rGMiSw+DciGN7OCr8snGJx4geZpen7oVJEFde0b9wiCtssnlTuPrFaf6pAZ/9+MzcLRn7SUROTkjcepO7+F9L7r0I4VIE1pIzNRWWjlw4KYsA7iHJ+UU8AbefxZhjJZy6Re607irZoMAAiubipEEhX96Phyq9Xn0/FgI7MMQWnXjig2riDFp8IGPB8yum4xdupSE0V2IGxU35BNUtuKkrZElMrkaNI8+HJ8owmBS0mK8s4JXR7WmYPwfbhWFr9vIJ3qjzk7v7NpkItZKtIdH0IeF/0T8Jb4tu2bm7jvTdfn7yEuR1EyorW6KaeBbXk2zifjTTOq1B9mQEZWVucBiC7IpDU2wKdMGEDPRMtZt1UpWze3iXdPQekvSAPfUcdSqXwLSoQw7G6WkaLqpkAhVv4xdtv+vpmWhlfGBRP84fkLF2h0dZk7xyWLGO1FS8M5d84xg3MIc0I9PWCkX4vHt166ULAcsIHROLmiZOtWEqdFjcVyJwvf79s7zJ9FymTnmd/Wr4ajbpwZ8bbq2HtwO7RGGjjRs2FcufshMuZkAWVgny3AdB+WyXyFsFWbct4YNq7eoIla3zO1+GfBmR1zkTYFpfVUFKh8zMsntWy3dAYHics="
 }
