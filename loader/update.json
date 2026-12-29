@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "c61847ada6239ae71a187c3b4d18ebb7341307811de352f4e5fd14d4d156d9e5",
-  "size": 7800320,
-  "notes": "Serenity Loader 1.0.11: Rob Run Cheat 1.1.84 gomulu - menu otomatik acilmiyor (INSERT), menu acikken imlec takilmasi duzeltildi.",
-  "sig": "tEhMKlWFh3QGb3LIyqBm3UvP8ITnj0IaKWe/Ka9Nm1jrfKWsgywgYg4nBeBi8q5VrITFD2nG30kb8DXxK5oWYx/AdsgXWiJCWcbaMecqTsTGrN0prjNax/o/V2110YI1lpJ13tCFBULt8S28KfOZToFpgWIrT3m26TdHiVVuLmlxqKIvD9HwSZImtdXWHBaJLmdPRi8Tdn+aW6pE1Oe17XOxBAFAU0d7q84WnYAjSJcz6aqn3xuQSdTgtjWc95GvI0CIvtkZZ/iMqqC0PuR/JHEbAzZ2qhMH6Hz6THj8rmy9DhRbW5R9+2t1keke6M5IXHWI7gUrG5imYoi5ifWaeWZrHSKseG5YT6p+kPrnD4HJdav6cGbOPYw0NhR04A9obfXRaJTKFgE9NhD64uIxx8wRH6jNtuhk3sALMs1NCd+BTWJ4ACyHHknRFovazqFZXIEYCLXzCG3cfOzAp7TQqjZMTvSPO76PBV2YGxskG+OoOIsEHocv3i4BQIzGUzfInCqnMAGYaC4iR0yeEgHHUY5xuI2njHRK+GefAI8jgdlHtnD7odiXuE6g66mzUdOAwm2s7jFPJ34m8Krug5c0jp6P3tXEmP1N48zIAsP9c+o4+TrRDbgoykcEGx78JLb0YCEgOQDEE3qMXhDmQDkT3EnPTgl0fK4M0N8QDzOeOqY="
+  "sha256": "688707a0bb84091116e68ee31add32a1ce65e26826bc20313ce8840f3e19c428",
+  "size": 7802368,
+  "notes": "1.0.12: Rob Run Cheat 1.1.85 gomulu - menu acilmiyor/klavye-fare kilitlenmesi fix (WndProc watchdog, GETMESSAGE tick, imlec clamp)",
+  "sig": "SV+cH6Pd0VOwowOkIae+tQiLj2QVFKcb9iZ//iDyYhLlWiFIZbJ7FEGoeL1xkwx0K+hXu3w6zaPSvnLykqWqsm1RTl4I66QCIlpCo3jsSXpACckfYNQ598I03SRuRugz3TCIrUnSktCBTfv8SbauQylL3+8vVJv0+uhypDuBGKUOz+Er2Jz4AI/pk9iAl/FPGwh/iibOCQxUp52fODjbv+cZ6zPCl+RHBFHN72YSsX7isrC3XT7YtsRSMT3y53t1nMyZ5e9ysyEHQ6ZO6xJrmY/FIYz8rdwDRYPX7o3OTDIkONgdWAKdVGO8Lg6sdi3F4/y6UTOXNFy2Mr0+V7FadTwTHTDN0/GBLE7ZNMNo3mwFnJjftMm9u9Xm7/sIeT6oES388o0+RTuSGHf3LDYl0jNJAEwJF/RJiVAXefuzOxgXWSKmWBSL5r9oWzjP9nrsFydFZMfXIg1ndmpO8eFxhvJn+JcPWSthlEjgMm7/Y/V6JF2lmjBz87KidocdWhjZetZseCy34DyAnBSofa5iqyT6ItQDs5GKzzPr93UnwwbaKU5jlpkNjFu/cOVoIxGY6E30D3jliov0gAHgXWj40MwmeSBHLN9so6rzTHWL8AyP8kSIYib1j6EU9qrHZkDVFKWsiurzC9DMKyRGPcgBT/HGBqJZCyon0+Sih9+SR7s="
 }
