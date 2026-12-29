@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.82",
+  "version": "1.1.83",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "133d37a5a951167b1bd02553c4ece435532a71db7993c3d6491dd5bc3101ffaa",
-  "size": 5564416,
-  "notes": "Serenity Cheat 1.1.82: menu acikken fare donmasi ve envanter/item surukleme duzeltildi - panel disi tiklamalar oyuna gidiyor, imlec kilitlenmiyor.",
-  "sig": "dvrAFneB3AOAxvg7HsGXraOxfCnTmWskxISW+ZzsIC4pQCV3u00JXbaCKVFX1ys6QvcXFZdGLHcOHC5H7RcIi+TkyYbjdoDdvsEZm5FVVv1mjkli4dUcfwjAEnOZ2SBjx1cOPqiuarhi9iBHOZgm3tn7vAI087gV8e8oHjhMUflq/gxHVaB4pIkOiQMEFnXfj049MJC4/r77n5I23WTG4gJKTxADcYQ/8D44oQekSSgwOksiYOq8SDR0hzd3LuSfE4sCEA9ZuPy2+3uL8Y1KVWsIItg2Xoi6Obs64Z50ZAyysChVaqSmEqu/CLsDG38KBO6i2IKyDg+ePbpBD7PFvqxe7niBrGbWZrZMvUo5ztbOk9y+V2KSZCYbgn3OQBoBppslBy7fDoC/7jNYvNUq3qvn8PgysXcRdRI1xQ4fsVPm/PXXJczF5EhWvznJPUNsLDpZA7Zz4TGF+2VXrUJW84IqwaXnmd8xN4BoFk60425gmQRR0zhUfK+LcdZ9yhG9ZvfMCxt2iUfvU8EHPVzqTZ1P9qj36sEwjSagTXRMQg9ZF9S7R82EzF+LillUOWgly0BJcrPVPFqSNr447GmRgEziiB6WL5ZSp1Z3hjxw0fknTUY//TW+OZC1d4UHGt8U5q8NCSDkBD6EYuWXMtCwzLCWn+1Heymad7SpDhyvQAU="
+  "sha256": "9a075e6e6907db74603228a86c7d9d55169f71855fdaacbb657cd953d5421b2e",
+  "size": 5561856,
+  "notes": "Serenity Cheat 1.1.83: menu acikken klavye ve fare kilitlenmesi duzeltildi - 1.1.82 cursor kilidi/ IAT kaldirildi, oyun kendi imlec modunda kaliyor; menu sanal imlec (ham fare delta) ile geziliyor.",
+  "sig": "wIqRnG6MEFDPrsCLITZ/AuDMFjUJrZq/w0Umt6YuuDAp2SWX9GvRwr4ogJitXB4TrB2ADbJn3tW5yJG950tGBJnE9wZRxu65Ev7SUFnJNL9z/W7XKEFHI1m7CRq8fPvuwQ9B8zsmOjO9WV3dgnK/zbRdbHqEXY8qLEnE/3TvcwRbquVq2qGEE/qtHF4LPvkr00QKgSoJhCg3F7Blknme3E5uKmyOall3SDDtpKNFkKKVKZuWJebjIEXuCWjlk4VC2dC7eagtovHcnnLm4NWOMyDTs32eWAdCZ7rbLcPYfQIgdBdKEEK/v1aEI49FDqTegIsWYuc2hU/EMiHX69ZTmYd2SMPYAH0z1P90rxD8XTQaaaECkbqGD9ZHfNzN+Sjoc4zjzpUdum1AccAtdWaAvqFDgl00xKjacGnMgqG1eQTe5Rxakl0U08qSVC+htpzJY29f5c8u53S8/KzOEENfVL99Lu9NnEufeFdL72xKJHNJygZAXY8XprdlVCtTmzLfIaZ3qE+v/VB4Q1XJNo92V+totm4gQ9E8y1qNZrOv9EEnVkcMHVkEUCsu0ZCCQ4qwQcovPrrH+5dbv1hsELkSlVOyfT6gArwz9Exo2oHW0TZ9IZ8KdUUslA3d+BEI10bt5Ee+O/BqQLcy52lxKhVeY187VNSuM/D7fumDZJB2f1c="
 }
