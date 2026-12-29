@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.85",
+  "version": "1.1.86",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/Serenity.exe",
-  "sha256": "6234786371a7d682362aa2ed91f2e52ffed114ecb318c86dc8caac49de3ce59b",
-  "size": 5564928,
-  "notes": "1.1.85: menu acilmiyor/klavye-fare kilitlenmesi kok neden fix - WndProc watchdog wrapper ustune kor rehook yapmiyor (sonsuz zincir/stack overflow giderildi), gercek orijinal proc degismez, WH_GETMESSAGE tick pompasi, imlec koordinat clamp, cift pencere dogrulama",
-  "sig": "bCOMOGlSQxCipfSzrwyNxPHLBDSWRWEHfh/euhm//lDzDuaiLG2AN7Z98gO1XiNIDoB0Q9c/u2+uaDEwuynKvheTSnVUTPUK8vWYyJW3Lw29ip32j5fQ3FrHtIU0kUXotlWk/tSpMx2w1UYTcsWwNaCFrBxSHBxR3e8jOuu7a8pfrW6D5nd/yIZLol6AeqHSGTrwlmzzOOU+txg4UO4vIlhXILI+L46GA+7Nrj8LYlehMJZxIIOC0QOfBg8ZobkYep8LVXdrhhlcGESSBPtpBlE4o8k2+UPi6zQZBa2DJ0Rw0EJbmL9HhL49uwwgtLvSqQ5QgrP0BeckrJwypGM1L/RM+E5Hv7JxXuV0UNGis54cHz9JsPR+3SLabaoTRgrjrx2J2A/iX6fIeu6fhMnsRFKEKUb2DivHG4BdF6EYYgBGasLw4kp17ybXVU1ktmH9ZqG55CnHUeBDwso/KOrfRDPazjgEwMFfzK1JDwnpaD+hfpc4Tzbrc/v//hWL+qbo/lpWcnUjLAqrpopb0ftKmW8tzjY6uKle6MKFm0VztPOf3N/CYkvlGDmcj8I92O+P1lXyTVVq2X03NLBpPNNpr8KGTF4Fi2YWUkSMfTrqTcwGOAuBiM90GknGSIoPDMCeGLJ7oU2CDV8QySID+xvYLN57C08+WqY+7u7KPtsZWqw="
+  "sha256": "dec2ae6ab680dabae874b16f75bf0ee1ecc0b7b633dcfcfbc3f3d08f904ad31b",
+  "size": 5559296,
+  "notes": "1.1.86: Steam 29.12 build (27754565) uyumlulugu - obf_alias tablolari yeni build icin yeniden uretildi (fieldAlias 6516, methodAlias 77953), scope/arity farkindalikli tip cozumleme fix",
+  "sig": "RI7NNfr3DirA2RQ0lywob1qVQ2lFTAhjGffJzvrOgfxrRLFi9BKKlCmB6XkauWkicYtTTQnxlpZXAjan/I1Tl/gCJ9AccqPO1+h71pJfHQXQcVPm6l9snht68mXhrcLSudoNnnetyNqgR6ToNhU3ohWVEaSU+IZG/1XkVTJoNdJts7QW2bJrVW4W2VzP1nFUwuzht7uNXRAc3XspGM2CGT2mgcACU9ZIi5pwa4EdDSV3Q7PhbzpRoAjUzOiw+zqrcRJ4u+cWZhE95gcsodcnUeG4WqrzGiwtGTg76V88ewH3NsK9rwf6+v9REYhzZhUlG373W0xEv9cZ0KDwb39SEwpzdz7OlVugt2nE1GAiDm+rbCisIuzljBSchoe8FXXwago73dWeutF4dpK0BRuQMtDZ0Eh7xTAhLyZ3gpghZmzO2ptUc65aU2JDL8gsLrCtoakJiN68IAaxQ5/EVKz/V0vOHUKvWm/imAFCuIkt2g836it0NmqJhR9BaCDX65PlY+7uBvA6IuXLtTrVaTNEDDO1ZZiqLICOCi+y23RookmvL7/mIoCOvUKmWTphYzpJJ8qzLaBkOqbJNCD0QIpCv0SX3tvDwztzabOA+TYWr3U6XZkfw/Gj8Y8naTEmdV6T+6TKiN9//b572M0wCiA6EBm8A/EwzrcMWQ+ViBY7uVU="
 }
