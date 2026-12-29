@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.13",
+  "version": "1.0.14",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "abb1277f0f2b72fdbe9bfb752fa887ea4b59677db53e9d821c5234e6e4e00134",
-  "size": 7796736,
-  "notes": "1.0.13: Rob Run Cheat 1.1.86 gomulu - Steam 29.12 build (27754565) alias tablolari yeniden uretildi, scope/arity tip cozumleme fix",
-  "sig": "WWUDdHwnmwpDLUhJm63U4OUeolODcfjckSW0TFQFNrJsXQGVj7eI+7TlHkXdkOLyAozW/lJgz+9EMImadWJepLEy3intzENcBeFs6G24yOsekUEXr0lbgSPmCSRQCRv+0+ZGYFc8basuT5fA2GkNFwEeoxV/JU6y9kXUuBjPNESnhD32JBd8ClZGfKmCR2g5NRpSgl9B756j6h5E15IsEhwMJJWwoH8+LFbnExx0szBU8DjTTcNfrPzxyCSvpNJkNdqn+3ebysmBopXbTjE6TcthhZTEfuquKEc9cMJeqLusntqvnmYh/zU/rqkIpxKGFygv00/HZzQVb8szAl7bJIh3dKdMHsBhWGtmIxRafqNuHY7i+D9RIxbe3KFdlGL8ywU2Vjla1zytIUh+aIbfSHKI7bPvjBDQ6DGknFvYE6c7Y+VQKExy/RNMTVN+kJJUDO8t6E8DwSMj4dWgp8t5BuHR1NkFkmPeYDuMGGiN9LTUSrpOWly0cPj+y8TAC1eXn8Bu7nTsDDheqPgBCQBNMzAENqg7mKl6GF36hDfFFpxSd/W0A6IOhfGPWY6hk0i1B9EBoRUPrms0hN6DE+VzkOln7dtgc24Ray3R/mt1QLOcYRiC0/oQv00VnypCdKGo54C+PDb5l/I60O5eRNXghaqLmzdFcMdnLDW2FeH8LUk="
+  "sha256": "c1dfda841c6e18f47264c1306b83b6df0381e7e0e1b432961b4569c3ca8df195",
+  "size": 7797248,
+  "notes": "1.0.14: Rob Run Cheat 1.1.87 gomulu (menu acilmiyor fix - manual map thread_local depth guard + tick watchdog)",
+  "sig": "f9NhCEvp4Pv2NSiJxmssxiQnh6+aacY2HRAY53tWI4cxn9NodC/zC2Tnkd0xOKGZ/DWVXeDJ+q4HdILLzJuv0TXBlWSu4rLxYHZBHf1ekCduiadiEGDxwKaWMwLmKw0nZBhkXe9dq4NGpKX+VTIf2sCr6bbgFcmVHxM0U3xb4AQzlaTu+41FV8aohofYvAKgFBXw2XdTIkwgEHBBIoLcwlZsvaZS3t+tU+3tmSK5bNb49rItYkfSGevppLkCbSKkBfDoq0RA2vSuLFeJXJi9WJv8Zo/P2O0stMSN4YQ6ovui5QvceG9z+2RnMWX3KkR6zxoHvc9Mbvx4QaL9RtiC5ClHqd6EV43JQMEgeruMh0gM+1opSM2c4M6z6NQmKvFTjoGsC6bvb9J2wmvPjct1AhYXJPiC+6NCy9tpBNzyN1iO7xkgcWH7hl0wTf3tzKqBuaQ/0uf+5aVi/dxONBFdJy+HfeCT4TJ0o/5eUJqHdFwrdQkIEulKMJAI51JrUFkEzcAiLEIgaKD9YRQ713CdSvIU7Hhe83snhA9rTMhgnBoySS7kPNnscoY7bG3peF0J3d/hbCF/ItukG587NQ8Xn6bvbkvXkeRNpuWsgChPnQ+37IVPTcVRypduQaILjXUd69hp40ZJLiNKzYSzdnTjX9oIFG9T1MNVc1UUIkTLqYw="
 }
