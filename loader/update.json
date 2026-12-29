@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "ff935594e3e427ad0864aa28cc87c1aa6c1c9e9180af55228a247d78e216e299",
-  "size": 7793152,
-  "notes": "Serenity Loader 1.0.6: cift lisans - Spoofer ve Rob Run kartta ayri satir olarak gorunur, her kodun kendi goz ikonu var; ikinci lisans kodu bir kez girilir cihazda hatirlanir",
-  "sig": "R8uOh8LQTLs5/S+yBsTZFqfZp+SNFUfA1mP/x0gR1G9qa6ShWNzU1S2gjmNIJoH8ZP/7WGezCMLjtP+jEeo4M/3ND/u3eW6Haar73oCatbsz3sRqr+bksx2M5jqPRrGO4zX1FVd1nEmF6JN+h8wwIrQct36fZbR/0do4xpZd2qTB98Tg0/ZbEcwUJFNXKlFWM9eJKS7Z/FmuD6A2EuoMM8ydawtIqkJhkj+KpMiFVZREkHN/P4CtKTgbPDBAtomGxQ9pASmZFM7n+2856JEvylnP0Sz7NgdSzVHIA77fApOJ4PcgPZbhLXPvyCj1UuIh7nrSq9SE4y0oew9tkz7VrZ91Om/OwK77Im25ImUWIe+0TCovSWgrKs7kpCsCpD0bLXyKVhS1PSBXIO3kHJa8e6fWDPbDo6dbC+dvu+cqWikOMiH8N+pES9wcyF9zYfTk+djn2gtD4OaOqUZ0qW1jhIUYO0Y4da0gm3YhzmyORZ3bkznF4cc7PFvfAwp53DmqpJT0Rwbf3ClFucKO5279Q7WFQq24djwd2J4hvoV7UuDOknros4nM1z5CPUcGEnaDMONyXynEKW3MLwE7nD4jIzIQ53DqYzwZ+Cn7QO4VXmKDcmxfOA7UxMxsgfOU2MIs33OTRNrsl0cNNLbXDXu8NXTlJ004eiWDeO+LjeZAr/E="
+  "sha256": "0cfb154c69fd29fac63b3484ae99899e528a404f44bd7e9bfd12f59dba98abe4",
+  "size": 7795200,
+  "notes": "Serenity Loader 1.0.7: Rob Run enjeksiyon master duzeltmesi, Discord onay uyarisi, lisans kodu girisi",
+  "sig": "rEYIyh4JYAY1tKRPzHd3SSI5lMXVPSZTrqwQjO2cWmxvODzeNYChILeOu4VIfFSIGMkNKfEB5QEngE7ivRsbRKEjXRlVSlbFbbouidTHPRITMi7sR4ke6yfDx37aWkja4OyALGl5VoGaQmUp2tc8hat5DZyO8m4RMjX5jdbIPs4HkezTKG3hUcoVaS0InB0Mao/KWqHHkX9I+gMeBuCaBkHaVh+GWx0MH1uA5ZZ1zJp7UWkVnrsXzTyLII/8naMOCFySfP133wp/k7IALHDLAk8jLwTnarKETqlOrlicL+X6W6jDeDIEtO+zCFj0i59jK7uaRFbk2wfa1YLgFeLM1rg/wnROpOD85S9yM60hRrQ/J9Su1QvNtxY8xxBCAk063SaMJ8ztNDYY4S5tDkZ45Dgdp5kJs5hrM8LmcR1q302syq+XfZC3o+4GmjRe9J4XQwfCxyNQvPHT9JkJkdvFbrG2H9N1iSkazEONUUqeKKsACzFaq1Egcsfx9A0tGvE2VEqPQtzeuY0wR4ip59KoFJ4bF4AtdmhpvKraZTwxjqayqM4WQaq/jQ2Gr92Aw4j5ZIrLVdjbiFv3lSYFN0YXUPT+32Pxf1AjCSOz6HyQMyR5Sruwg+ODoTbF5rAdScA2lbECXfBtAjMlmiC9KZmqyl5sTu+W03F9CdPKEvZCF1I="
 }
