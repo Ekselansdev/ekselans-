@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.88",
+  "version": "1.1.90",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "6a40ededb2babdc7a1d61e4762e67a91aa0270e7b1743165ca56c31aee3bd9f8",
-  "size": 5559296,
-  "notes": "1.1.88: menude savas sirasinda imlec/kamera donmasi + WASD fix - il2cpp invoke sifir (wheel WM_INPUT, cursor 500ms cache, virtual pointer latch)",
-  "sig": "f4pm3WweC5fN2M572gODjJSzmw1hwa57UHkmC/qNtxE4vqTjEPpLqJ2j7rzp6UHVPjZXLpYZ7V9e+haHThodve4E1CirQaDEx3xPDrrSgLRswzfhVWyrph2YP+vN8HbbouTy0IJTV3MrFlOheQrPNSv6rQfrYqMywm0M2ykpxSs6xV0Fn9C2bu6UJCUmb/TYsds578zcaceysWmHew9SXdwnvH7W6jmAnBP/C+3+rPfrA4bA3sNvx+4SfywTK5o+VMZ8xQPa7cb35DjEt70WJ+QzB8bBwVbEegZnnjlm8+I5WGkK9Cab0qaUhwmdVR9jiAV+76u6au8peN4cYbRIELEqmS3Fy9OZvfpYu1CQbXtnibpxFcKaEEboANz3j1n2eJyzmSbdo5M8m8JzeeY1a9YNgDc5jKdQZ98E9r7jNgDdKa7daPnFZXdIbesjSiZwW+Qw8YPvhJYZp/hpg9dnEYdIw74GRfZbFqGSIrBBEtsADzYqn4Llv74KAWONl/gQIty0TLhCMU0ggVNW+PysrdgB1wGePoFUt5tGcqkfOAj+jYOFgEnTXxOkMzsS16DVB2vCL3ucszKEzY1QEORD4ZeRUctCW/VPIJQa7cguO8CGXfZB51kYy5Zm/cHtPmkeCFp+lEU1PiBj4gY8plOySeEODsXqDQfmDxZox1elDmg="
+  "sha256": "e8b58a14a721cead5eb65ab266df28d1c8f80aae9f2610dace2824971564aeac",
+  "size": 5572096,
+  "notes": "1.1.90: input focus/capture fix + tani (tiklama duzeltmesi)",
+  "sig": "ZJeCnKBctQtB9N/8c2UnsxZzGuWbDVs9xyuHEZEVcJEb9nqaaWavxQwqn5lbSN88/jJGusvDuodjj/MZGh9ehLguG4cyK8ZzIPHQzos2vemTjpBOPPh1q3YtQub/vH7jzEEX2VQsW5xEgk92/x0cUSmO2XLq72aMJsgr+1ECst9qf10V5+SbCt3zpSO3kd3CClAoUKlQaOMNDrjigTsN/RBeLzQxstNfkEO3adMUhujaF4IBWB/V2bCPNFp7wCIayZzhw0Bi9zwMcujIhmniCDl1lmhOBbMGod3cg95P2bXeYgHT5RGHo0/dPlsUYP5lDDZwcG6FvmxvDzA+rlmL7NZhptUDX/G8h45HwfzC9NM2ifbb4D5rT8/6tJFCBm02C8imikQOs2ry7ZHftmX80MPcoGZFGdNBY8I5zm/mKgSom1KZc796nwbIvUOrIFMwOBp/opTXPoIEHhbBvuXlTDEaYGxJQiH+zmraisenU8hLiXJ3ZS3GIgUSUHls+IUHhABwy2MdOj8+s3s9cE3rap0RiZ78HshZpF8rr6tEiiJNXlM+ApN55idUxhQHSGbXfGMEe377skt8EnR3nfoPe3sFu7hPRYPav8N7f14fiBy+Z3og6NbkMLwwXV6JMiNuUy1/iUXVWQQw0o4qJGZqlwJ7kXTHqA8QoxCPvQbnpoA="
 }
