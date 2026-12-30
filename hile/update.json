@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.87",
+  "version": "1.1.88",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "6133b5d140ecfdcd8da60159f4c31dddd4e90adb98a954ef269f915397daffd7",
-  "size": 5559808,
-  "notes": "1.1.87: menu acilmiyor fix - manual map altinda thread_local depth guard bozuktu (WM_TIMER tick + pv_dixf detour); atomik sayac + tick watchdog",
-  "sig": "r5dafnhg4dAAjqrnd+wHvZ3XWl1NPhyzhLKol2q2Wyuy4zXpbHt8I6LgZxomlOctJKYYBIPCFngJECNVLCZjt+NcArnTjtQ7YL58E/jfDGJlrsnKeTmw/IoYMyZlMbblv7jcIA22sNXKpQugFLqtRtC8xOVJYICUXlGTHcbwmm/c6Kkqfc8ofpEolqMmllmgD78yqLNtjcS2wPgxmiqKPh40wqwV0Nxbc+OksFMBFbhJrAZ9ON+Odmz6SY9BG+6Ad8eZCWMRt6YYfBAOKyiIkWfe8NFwraaNfV+ueuVUhOiEm818b2rnd3Kln92TKsCoRQLfO5yAu4oQM8rERiMJZjNp1Ta00es2fJNDWrpxxKK9A7A2UkovE8eNdc4nqC01o1/C/hObRyRGnJ0AMuCyrY5zBmY97/vMmTzQVjIGDeEmmhwmTX/ubQKYg6w4EkqG9i3R841KpYOybTfw3MNFfmbnnwYkV9O3iQz0lyfh2twSOuh5kVAeAmb5oLtLqxmwLc+/Axpl9Hk32kMu3bb2chJgJ20ZmcX5bHAW50IIf30cnGpYYR+JAFN098jf7y3cYM1Q0K9IqSuczhuyxfNixA51ipN10ovLo4XIvJ6Sv++4iwkaDdO+Y1lyFLLqMO/9v+AAQDmTy+YC16svMX0C6Sz27nh65oAEqHUOL6t4Nv4="
+  "sha256": "6a40ededb2babdc7a1d61e4762e67a91aa0270e7b1743165ca56c31aee3bd9f8",
+  "size": 5559296,
+  "notes": "1.1.88: menude savas sirasinda imlec/kamera donmasi + WASD fix - il2cpp invoke sifir (wheel WM_INPUT, cursor 500ms cache, virtual pointer latch)",
+  "sig": "f4pm3WweC5fN2M572gODjJSzmw1hwa57UHkmC/qNtxE4vqTjEPpLqJ2j7rzp6UHVPjZXLpYZ7V9e+haHThodve4E1CirQaDEx3xPDrrSgLRswzfhVWyrph2YP+vN8HbbouTy0IJTV3MrFlOheQrPNSv6rQfrYqMywm0M2ykpxSs6xV0Fn9C2bu6UJCUmb/TYsds578zcaceysWmHew9SXdwnvH7W6jmAnBP/C+3+rPfrA4bA3sNvx+4SfywTK5o+VMZ8xQPa7cb35DjEt70WJ+QzB8bBwVbEegZnnjlm8+I5WGkK9Cab0qaUhwmdVR9jiAV+76u6au8peN4cYbRIELEqmS3Fy9OZvfpYu1CQbXtnibpxFcKaEEboANz3j1n2eJyzmSbdo5M8m8JzeeY1a9YNgDc5jKdQZ98E9r7jNgDdKa7daPnFZXdIbesjSiZwW+Qw8YPvhJYZp/hpg9dnEYdIw74GRfZbFqGSIrBBEtsADzYqn4Llv74KAWONl/gQIty0TLhCMU0ggVNW+PysrdgB1wGePoFUt5tGcqkfOAj+jYOFgEnTXxOkMzsS16DVB2vCL3ucszKEzY1QEORD4ZeRUctCW/VPIJQa7cguO8CGXfZB51kYy5Zm/cHtPmkeCFp+lEU1PiBj4gY8plOySeEODsXqDQfmDxZox1elDmg="
 }
