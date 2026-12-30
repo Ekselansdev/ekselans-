@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.90",
+  "version": "1.1.91",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "e8b58a14a721cead5eb65ab266df28d1c8f80aae9f2610dace2824971564aeac",
-  "size": 5572096,
-  "notes": "1.1.90: input focus/capture fix + tani (tiklama duzeltmesi)",
-  "sig": "ZJeCnKBctQtB9N/8c2UnsxZzGuWbDVs9xyuHEZEVcJEb9nqaaWavxQwqn5lbSN88/jJGusvDuodjj/MZGh9ehLguG4cyK8ZzIPHQzos2vemTjpBOPPh1q3YtQub/vH7jzEEX2VQsW5xEgk92/x0cUSmO2XLq72aMJsgr+1ECst9qf10V5+SbCt3zpSO3kd3CClAoUKlQaOMNDrjigTsN/RBeLzQxstNfkEO3adMUhujaF4IBWB/V2bCPNFp7wCIayZzhw0Bi9zwMcujIhmniCDl1lmhOBbMGod3cg95P2bXeYgHT5RGHo0/dPlsUYP5lDDZwcG6FvmxvDzA+rlmL7NZhptUDX/G8h45HwfzC9NM2ifbb4D5rT8/6tJFCBm02C8imikQOs2ry7ZHftmX80MPcoGZFGdNBY8I5zm/mKgSom1KZc796nwbIvUOrIFMwOBp/opTXPoIEHhbBvuXlTDEaYGxJQiH+zmraisenU8hLiXJ3ZS3GIgUSUHls+IUHhABwy2MdOj8+s3s9cE3rap0RiZ78HshZpF8rr6tEiiJNXlM+ApN55idUxhQHSGbXfGMEe377skt8EnR3nfoPe3sFu7hPRYPav8N7f14fiBy+Z3og6NbkMLwwXV6JMiNuUy1/iUXVWQQw0o4qJGZqlwJ7kXTHqA8QoxCPvQbnpoA="
+  "sha256": "97893fc2773f078f8d87b935f064ac8e9e6e9d417c04713a7836290a2807a7bc",
+  "size": 5572608,
+  "notes": "1.1.91: aim kilit duzeltmesi (29.12 rotasyon alanlari: yaw 0x24, pitch 0x28, quat senkron)",
+  "sig": "j3/TPUwlCkYG9IwHBGrvNfH5sRMIFILdBwKN+O34GOpdtDpp0e3Blk2dSG1PMKKeRbahIxKJy6IOyUdOiTkNra6ZSEQyTF7R1MqEdlKDySg30m4VnuCI+oMBQDZFmq/ItbZS5To6txr9TbOaq+g3O/28xqi/Ari6RCao6+LwblM8KvKVPYO/MOWcF+qjATXv3l9d4MqX0IzDr4W6XSGG9e6c4cCx2Ma3MK6CfQ1nHwZiwPb2YPRkF7QAQgUoEDn6QNUcev6qUoS0cvvmsgTjPDgPNzwYdAPeDqavS0MOLNv0QKdAoPac7mGx/VPF2QydgPkUvwHyjlJicEY45h8NY/T0zR6H+4a29N+M1jTzRujRppuH6NjnnOXGTrpXJto8TivuQqgnKx0XpYLsHWaKbV8c5b6ehLtjNZxfOHFXwzmYsoUMwOGhZ7yzP+DIf+K4mxPgJyWsHJcvzd1fF3P5tDXVNKEUV5cuKLtk+ZKEnI5lAKqcuaMXvEwjYj9CgW1ge8uYyP+2chM29Nas9i1w5jNl6uEvT71KaN+ocj61n7tVEyAiL6KLbsvkWTHBOQx2LFpyr4IqhcvNJKRNwkqVFWjFEYr926el7Dq/WvCHIxh07bl9M/ZJxzinyadv+vaCqf3o8kM6mki9K7WSL7gKOJNwG0/dX9ao2Dh+FyvTnWY="
 }
