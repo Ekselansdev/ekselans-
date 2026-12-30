@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "020ac642b17a1b3bacf415c6c7eff6290b0b32c974281e9d7a20e74469e5c0ca",
-  "size": 7837192,
-  "notes": "1.0.19: Rob Run Cheat 1.1.92 gomulu (aim rotasyon alanlari 0x24/0x28 + quat senkron, menu sanal imlec duzeltmesi)",
-  "sig": "FOVpc4KFCu0bIVQXzn1ecAnyBZ6wSXxyDAxqGEVDJAJGwEbMGiS1Y4rzqidbbllPGvjpHUY+cIWo57EvLfKvI9jUXR1XlBQzCB7jCgolQm8yYY+XScBFatuxOInXEYT47I76UrNmaNJexSgKx2vBd2QfR0EnawMeNV/ftUMzCC1+D1oPNciqbdUZOa505j3cRAA9A4Hgh6E8XShPFf8kiQybBJno2q4sM02s7+HzjxnUkDx751pTfyA3wn/edIDq+oX70gV3quEt5deD6lILosERpV/3/qQcjpym+Oc+0Gar6jjVhmmF4Be3Onuk45c1gWPobERtfGvsmRRyIM790L8Ng23lbbe6YSgyXKL3iOHa97nunIK1f11idfaUFN1qd1FI5BTBLFXSBV0QFy/oyo39dC/LytBhY4jkSPKJ40lG8C1J1fK4Ga84TpOTusrepw/ocWT5q3azoTeWUKaBCmTs7Zl5PcFCUPxxpuzoio5viHr7YaCa19J3dEEu3btoix6BeNyqEzVaL7Kes/Rk3nTDJHWqQbuZ1/f0+DTnkA7ddygpwPsggSC7HdMnP4nc03uI63UYsqnQ2rMFt6fU3/9rqObCB3wkCZOuTfWoKTSA4jVV+BFH2iHAAe/466Ousk6yufwtpDOjmqGTtig8MhkWrejJFu6VMGTtWko0ZCA="
+  "sha256": "56ba1d082317417cccd05850bc3e0e7b8bcf4170b961d61a2cebbdef0bbfaa11",
+  "size": 7838728,
+  "notes": "loader: v1.0.20 - Rob Run Cheat 1.1.93 gomulu (menu imleci: WM_INPUT paket basina sanal imlec, 2.0x-3.5x hizlanma)",
+  "sig": "tQQYdHS2hO1J8OaUsj6pFHmgZlLbs5mX24RncVKMJtryk2t9rEP1OLFlssRcQMp5m6SAZhfKzEzuYo+OxRIRmjejVCE3sx4Ec4QWuyDP+5dB+AvDbqjx5llCmdpARKOtvu0B166+LFTFbVPbmG12N8I1isBpQEMPkULG7OOi3yS9IocHYhWGWgkV3I7sj4YnCkUoGo8prsrg+ojsigW7fS06eAeMr+XVOtnw3idmn+2jQXchKWvh8BBFdJ+OR8WsBSaKugE59DlwWJnCz/W2m3h49SnCQZIbW0i/nyrp5ejih6FNn20DJyMsIymTEXQG1BrTU+wR9cGCieo06UAkUCW9Sdft9s2SFWzGQJofIo+Qh76vI6mRzzOodyQfBVVHehZe0GD1RMF6wvpnD8OdeMeDU0y46vwb4hUA6Cfhm+j/Vtj21dS8yN/uYj7vMMBMGvbiKVlXXymzonqme3JT6pmiG0ilC2j4qYLg0EIFlvC+WOxPFUNfW9L5IcRfsNkYTxeCYsWlzbh6rFgpVhqZXmv2UVo7UkLbktz9Xbrg8tBCXOTXsisUPK1qYCrijnpoYdc0Jnl1fDC3mtYh3fEtAgVj4TR7tr4Hv/mTMQk8ZxQJAykaftedm883gUVxn8qRjsnKk6b7OR/m4qUSOBS+Gmh9jYxGijk6bashUirR7KE="
 }
