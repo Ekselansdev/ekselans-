@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.15",
+  "version": "1.0.18",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "7499231b191f381d612a9c6edb1bb0ecc5e414f381827cec01babe6f29bf40cf",
-  "size": 7796736,
-  "notes": "loader: v1.0.15 Rob Run Cheat 1.1.88 gomulu (menude savas sirasinda imlec/kamera donmasi + WASD fix - il2cpp invoke sifir)",
-  "sig": "kREvYHssCT/LMRIWr9U3gQxCXkaURWOqDGC0AzPRd50pwdmnM+2hA+Li7GCOx80UvJcwKQcTaXXc3CHa3+kR//hbuKFq0PzbyA+hA11Q2eCZiCbiBz5EkIiTRvXlyoapZg3AzW9+Z1Zq4o1zbBrabTRb2Wqab7Ud8OFuYOxtKb/LUu1V4vPhtYhMm6lAPpvAihYbPiIDfzC3NQOLlbgfATLXoCKpsAVt8cBnO2/uGUfcVTbrC0nnOD+8KzgYRXcsNaVBRbqF7rdOYNmH7/Go/eGtwzuPKim1/5jP3qHWTaSXG5twt43hVEbxcsxGmBA01LTDisroYv7svCUVoAhl0dGLLbI5lunAxkU7t+4yLN1uvm4ckNlYQypCot1iysOj/8L0RHFxKjC6g/w16IvdtGUhuJNZeBnNepbDltTZMegxe6lsLmR7iT89hm1Au6j+jFj6CZXUyhRhGWVY14z3LnBGulSGSgsKX2QKdd7DbSbJ1bf7dwS0GC+AXura08VAZa27GmKRxj7I6Zf1gGouKiTN7QQrMOFjnkHJs5VWuHu5/5W1BR2kYDbYre4f3v0JuHrxOtc6pwuogzhs7sNAdo9U+j4h0D6W7APAlF9bmz3GF2IUk6+BlhlTTapCZ8EniDmgyQG30W7qNTTwfMJAT40UAkWZR1b7r0PzMuZmqdc="
+  "sha256": "accacdd59f4c8bb637229d4caf75af0d8c22b4ebfdf938ff2786f6e8e7915e4e",
+  "size": 7836680,
+  "notes": "Loader 1.0.18: Spoofer sekmesine Restore Backup + Disable Boot; --factory-reset CLI",
+  "sig": "PL42fbfj6gXY4EybCJvfIgHUEDNiQ8Ot3SmxbKWnsrakfGY8z5JWiSQjNbFagbenHy1ygPJdp3ndZpRMq0v0vndL4PEj1sJDD8bFjMFVs5yw3SBZuug2QBYz7MQOK5OwevwFbJSsezF5EaLYJrjZ3w5L+UsmwIQoFx8GA11wplFK0vopftfWXKYBXwrvgeiRYpJxOhdCv8DCII5Xq67/Tlj4BSzMqA/hGdXeV7gcX7kv4v7OZWRB7RX3bSwWWsyjX/5xz/+Cti5m5j4aoAPJTr/5E7+6hHliXP7wrjwYl6uSiiLXfwZ8Pets9pRu8hNovg2ymUEeeml1LXbiRKchVdCwmTE0TbrsaIh8jIpSsfwKGT5CSjyjOg/2f+t4bS5D85N/9C2y9dvZNgo61z6mubHAr6uq9RBGXXVhqtWHZxfcwo63uv5mdkYKR0oZk8RNZPvSelRh7nuaS8YttRWqYYykvFt9DbbNE08YmYwysk6iivTnCswi9DVu4Kpv7ZK8wOJ7QdRdCm2XjKWm6XYobcBGJxpphcbtN6CGT41jvuaCCtkp6aabSe4ZGG6fD6/ssncCq4L+qEkJDw7EANDGwdUFVBGv1vt0wOdGVCgnNvcHqURHC6PaxPqpzwuCefW5/uzqQXOsApqfQUtGbT2SFJHrvobfauIyGt7nIegCr5E="
 }
