@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.14",
+  "version": "1.0.15",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "c1dfda841c6e18f47264c1306b83b6df0381e7e0e1b432961b4569c3ca8df195",
-  "size": 7797248,
-  "notes": "1.0.14: Rob Run Cheat 1.1.87 gomulu (menu acilmiyor fix - manual map thread_local depth guard + tick watchdog)",
-  "sig": "f9NhCEvp4Pv2NSiJxmssxiQnh6+aacY2HRAY53tWI4cxn9NodC/zC2Tnkd0xOKGZ/DWVXeDJ+q4HdILLzJuv0TXBlWSu4rLxYHZBHf1ekCduiadiEGDxwKaWMwLmKw0nZBhkXe9dq4NGpKX+VTIf2sCr6bbgFcmVHxM0U3xb4AQzlaTu+41FV8aohofYvAKgFBXw2XdTIkwgEHBBIoLcwlZsvaZS3t+tU+3tmSK5bNb49rItYkfSGevppLkCbSKkBfDoq0RA2vSuLFeJXJi9WJv8Zo/P2O0stMSN4YQ6ovui5QvceG9z+2RnMWX3KkR6zxoHvc9Mbvx4QaL9RtiC5ClHqd6EV43JQMEgeruMh0gM+1opSM2c4M6z6NQmKvFTjoGsC6bvb9J2wmvPjct1AhYXJPiC+6NCy9tpBNzyN1iO7xkgcWH7hl0wTf3tzKqBuaQ/0uf+5aVi/dxONBFdJy+HfeCT4TJ0o/5eUJqHdFwrdQkIEulKMJAI51JrUFkEzcAiLEIgaKD9YRQ713CdSvIU7Hhe83snhA9rTMhgnBoySS7kPNnscoY7bG3peF0J3d/hbCF/ItukG587NQ8Xn6bvbkvXkeRNpuWsgChPnQ+37IVPTcVRypduQaILjXUd69hp40ZJLiNKzYSzdnTjX9oIFG9T1MNVc1UUIkTLqYw="
+  "sha256": "7499231b191f381d612a9c6edb1bb0ecc5e414f381827cec01babe6f29bf40cf",
+  "size": 7796736,
+  "notes": "loader: v1.0.15 Rob Run Cheat 1.1.88 gomulu (menude savas sirasinda imlec/kamera donmasi + WASD fix - il2cpp invoke sifir)",
+  "sig": "kREvYHssCT/LMRIWr9U3gQxCXkaURWOqDGC0AzPRd50pwdmnM+2hA+Li7GCOx80UvJcwKQcTaXXc3CHa3+kR//hbuKFq0PzbyA+hA11Q2eCZiCbiBz5EkIiTRvXlyoapZg3AzW9+Z1Zq4o1zbBrabTRb2Wqab7Ud8OFuYOxtKb/LUu1V4vPhtYhMm6lAPpvAihYbPiIDfzC3NQOLlbgfATLXoCKpsAVt8cBnO2/uGUfcVTbrC0nnOD+8KzgYRXcsNaVBRbqF7rdOYNmH7/Go/eGtwzuPKim1/5jP3qHWTaSXG5twt43hVEbxcsxGmBA01LTDisroYv7svCUVoAhl0dGLLbI5lunAxkU7t+4yLN1uvm4ckNlYQypCot1iysOj/8L0RHFxKjC6g/w16IvdtGUhuJNZeBnNepbDltTZMegxe6lsLmR7iT89hm1Au6j+jFj6CZXUyhRhGWVY14z3LnBGulSGSgsKX2QKdd7DbSbJ1bf7dwS0GC+AXura08VAZa27GmKRxj7I6Zf1gGouKiTN7QQrMOFjnkHJs5VWuHu5/5W1BR2kYDbYre4f3v0JuHrxOtc6pwuogzhs7sNAdo9U+j4h0D6W7APAlF9bmz3GF2IUk6+BlhlTTapCZ8EniDmgyQG30W7qNTTwfMJAT40UAkWZR1b7r0PzMuZmqdc="
 }
