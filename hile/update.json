@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.91",
+  "version": "1.1.92",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "97893fc2773f078f8d87b935f064ac8e9e6e9d417c04713a7836290a2807a7bc",
+  "sha256": "4846efb69c91404d7a91a6503525aa14816c2f2c900c5a7566ef2ced54a7cd07",
   "size": 5572608,
-  "notes": "1.1.91: aim kilit duzeltmesi (29.12 rotasyon alanlari: yaw 0x24, pitch 0x28, quat senkron)",
-  "sig": "j3/TPUwlCkYG9IwHBGrvNfH5sRMIFILdBwKN+O34GOpdtDpp0e3Blk2dSG1PMKKeRbahIxKJy6IOyUdOiTkNra6ZSEQyTF7R1MqEdlKDySg30m4VnuCI+oMBQDZFmq/ItbZS5To6txr9TbOaq+g3O/28xqi/Ari6RCao6+LwblM8KvKVPYO/MOWcF+qjATXv3l9d4MqX0IzDr4W6XSGG9e6c4cCx2Ma3MK6CfQ1nHwZiwPb2YPRkF7QAQgUoEDn6QNUcev6qUoS0cvvmsgTjPDgPNzwYdAPeDqavS0MOLNv0QKdAoPac7mGx/VPF2QydgPkUvwHyjlJicEY45h8NY/T0zR6H+4a29N+M1jTzRujRppuH6NjnnOXGTrpXJto8TivuQqgnKx0XpYLsHWaKbV8c5b6ehLtjNZxfOHFXwzmYsoUMwOGhZ7yzP+DIf+K4mxPgJyWsHJcvzd1fF3P5tDXVNKEUV5cuKLtk+ZKEnI5lAKqcuaMXvEwjYj9CgW1ge8uYyP+2chM29Nas9i1w5jNl6uEvT71KaN+ocj61n7tVEyAiL6KLbsvkWTHBOQx2LFpyr4IqhcvNJKRNwkqVFWjFEYr926el7Dq/WvCHIxh07bl9M/ZJxzinyadv+vaCqf3o8kM6mki9K7WSL7gKOJNwG0/dX9ao2Dh+FyvTnWY="
+  "notes": "1.1.92: aim rotasyon alanlari (yaw 0x24, pitch 0x28, roll 0x10, quat 0x14) + quat senkron; menu sanal imlec: OS cursor warp fallback kaldirildi, odak disi pointer donuk",
+  "sig": "WT9j9pWGoGok60X3Ha7B3DDQ0sBmZ2cS7wW2VfQb2K+Lsy2fVh2Iow17iAfazpgw67ufM/daJQAKyWkSs7VdZUjlKbx0EYHqOihuzWtiRD6vjVLep3h65xe4QJv3DBuVt2wpD4bp5bYHsOSMpQ83W+NvLolq6swZYsrbiHE2eErkulFykymnJ6DcPU3K63Jt1nCjni7A5eoK2LGPxKINJdUDKHTX97mzf27zYwd0hYUkqMIfC2+nFgD06nSEWEDmcNqnMlNXy6tZLFuWStvDgOsx8vgdUmUQfT2NQi5lkgmyBc1zhEbfZvxPeiS5pMSniNZ1kz5s9QJpSrKAZfXSBx456vSU+mWeFU41P6goDl09cECVHo1vt+VTTDnsEfM5O8FVQ/2CGW1C3h+htWY+MI+r4VkcRI8wffhHgfyClKHwVc/hLjfk3CFkezUKL7UavM2GOQlWsOPcN4uLqaSQ5dLcLpXUfJhF3GRC3+yvtzn5d9C753AW7J3hKJK2Og4R4Yv4i1PZB+um+1CUxXfSsDtlOS4u4SAFPu/75CA0+nK3X5YCBQOx8XgWhg2Q3obsV+E8p2eP9ckePWGMqmo0bWxPK9ji1ZrrtyNioyjcILgkumvR1iSiu52FlDQ1In6PKwVHIJWdG+nPeD3MHlh3b82q7XdBHspeGfeZUtFtTMg="
 }
