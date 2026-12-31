@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "56ba1d082317417cccd05850bc3e0e7b8bcf4170b961d61a2cebbdef0bbfaa11",
-  "size": 7838728,
-  "notes": "loader: v1.0.20 - Rob Run Cheat 1.1.93 gomulu (menu imleci: WM_INPUT paket basina sanal imlec, 2.0x-3.5x hizlanma)",
-  "sig": "tQQYdHS2hO1J8OaUsj6pFHmgZlLbs5mX24RncVKMJtryk2t9rEP1OLFlssRcQMp5m6SAZhfKzEzuYo+OxRIRmjejVCE3sx4Ec4QWuyDP+5dB+AvDbqjx5llCmdpARKOtvu0B166+LFTFbVPbmG12N8I1isBpQEMPkULG7OOi3yS9IocHYhWGWgkV3I7sj4YnCkUoGo8prsrg+ojsigW7fS06eAeMr+XVOtnw3idmn+2jQXchKWvh8BBFdJ+OR8WsBSaKugE59DlwWJnCz/W2m3h49SnCQZIbW0i/nyrp5ejih6FNn20DJyMsIymTEXQG1BrTU+wR9cGCieo06UAkUCW9Sdft9s2SFWzGQJofIo+Qh76vI6mRzzOodyQfBVVHehZe0GD1RMF6wvpnD8OdeMeDU0y46vwb4hUA6Cfhm+j/Vtj21dS8yN/uYj7vMMBMGvbiKVlXXymzonqme3JT6pmiG0ilC2j4qYLg0EIFlvC+WOxPFUNfW9L5IcRfsNkYTxeCYsWlzbh6rFgpVhqZXmv2UVo7UkLbktz9Xbrg8tBCXOTXsisUPK1qYCrijnpoYdc0Jnl1fDC3mtYh3fEtAgVj4TR7tr4Hv/mTMQk8ZxQJAykaftedm883gUVxn8qRjsnKk6b7OR/m4qUSOBS+Gmh9jYxGijk6bashUirR7KE="
+  "sha256": "1b32f099d350078ca5a1d4d43a21f2bf77c039d93af369d595b8c54e806d9a24",
+  "size": 7841800,
+  "notes": "v1.0.21: Rob Run Cheat 1.1.94 gomulu - Loot Preview dolap acilinca tum slotlari gosterir (reveal snapshot fix)",
+  "sig": "KxWk972NZ/Ne84UtFn+AGS7fNdnjyBuabyhmlvLWokpzeNGegqHWDy0LG30QqhV41ppgwwr2HwCC7qorIg96jzNSkCTHd4DP9+ajkClzeDycVydl5VvuuPUntYWpavixR15EBa82+J/aMfEdHeDUDQ6voCgNkdFFkHpdz96CLC8MNWdhW//ALi9wDeTwZ7qjoOS/UCNRHsRu1sk6ySxkRadpRvrJJq54irMjtI2G5HZ67hgPs7O2hHpjvsItz4qS7bfl52QZHxmpcYeoeVk7LFDskY93ni1YzMxeKOCY3H6+5KcYFa/QIoPGnuNs7VJt13ZJrANXAyY+JYLi5MdcfN19TkKvM7rQHQNA8MP94KuxwPsJUGlDqI9znV+6RRZlyAxd5YnOV+d+BWDwHAMF+GbMjevLVojg1L86KrrJW7Fc/yGVz+wAPLVevUiORX7l7xSP2Ow8XDCXi1wE8fhD2KFTrYD2qlsBysbK3upKiE8KEevJItoJn7zdJymB7bESBU04f4J9hJQd3jeaj0TDbNDQ+HjsYci8a7VaNjP8OPp6gNU/2xxVZvQctKZU+XGbMvsrc/Zg98yOMz8xkRH4rKryebtlKqIZ6RIOpbjNKRo8bhibH4M3LGz9dpmtWeQ5ajReNfsXINi+lqy5pGCOIeMICILsm86usBdoMkS1Sls="
 }
