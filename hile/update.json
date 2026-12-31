@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.94",
+  "version": "1.1.95",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "340c4534e8c7c66d99a385bb4f0f4fbcd9584502a546f3a4e83c24cc497f5108",
+  "sha256": "96c8dc8ff54ffe83bfb2502f32638202890fdb62c7240cfcd335eae7f1b9d8cf",
   "size": 5577216,
-  "notes": "v1.1.94: Loot Preview - dolap acilinca tum slotlar gorunur; reveal snapshot temizleme geri acildi (GameAssembly yazma yok, sadece managed runtime_invoke)",
-  "sig": "OKoUC+bYwh2Tm9PKgAlCyLQr4j3n9CvhhAeBrnruYIBz1HvIWcX0THehAYxzukYHXJY1GU6P8Vs4oGT0AookNeHD5135QOWZKyQ7poQYDdynD/YuwbNZG961XzA6xaDRMPoH4wXG47198x2Qy8XkNBw9gpv6sR8NgEr1uxDYm6e3HhlD54LijnKG2IzkrhkfxcV9faqVYXED2lpUe1K5e+02p/f5CXUW8jCjv/2x5Ufn4gIgHp9FkAN1y2hFXyItp+dJDFn5FZMXPFZIltTS7jBto4YjePMKeKLJ/1UC5OJDcuZF05GmivC8IpWB2mUjsUlzppfEJgZaNO7YYqEqJHGSfwTpSesebIO8kHOo1uQSSh23BQ0lfNZdADsfLYR5DFaBIh4Bagl/k4VIpjlR6D4Mm9xu8kJ5nR8lUV4o2Etdh5JcX+IwCj4R/wp6FBeBOWwQBHbpoFocORU24zLWNYxzB0fIe1tKCBN8UZWwFYW6DfyV5A7cXSTsxjFIKWKTO/NW6LFz1XTawCgyGsIe/Mo/RuP9WM4XDQjQS45m8azl3zqTzzeaxuSBkH8z+gxUZU/YEuKNGu7yFSypmggFgqe5PPMjpnmnpqq+CRTn4gPeIG+JT084GihFFptu8A4ZH7rnFNPlZZqqGof4iKtpDQFwq1w9GoLhOKT7AemjC8U="
+  "notes": "1.1.95: tek imlec - menu artik OS imlecini dogrudan kullaniyor, cift/yavas yazilim imleci kaldirildi",
+  "sig": "Cbt+E2kiZBWX0PYZruKusLuKRKuATjxjTunoniAfx7Byry6/b7uoQ/tP1aTN6w3T03hcV5hsficfKz+5uMFga+OShmS5obQjZq6mKsPuI1lXgpdorYX+Xnm6geBk3A/j6LkSqYXQb5RhhRdwtQA7X+6yr+XqV4jciTJe7ZsfvZ6vq0dHwCAVytnBJ9BxYTmW/ADxXCSMGSXVcIcjJTKSR4Urrq5NGJWYJqsrJu9/ZjDDwgCL19ftBImKvJMA41P+X7rHqhu2wXaNJU52atqRxS7vAep+vedYELAneXxHVv9eCi+ngyO/L6/iOUr0c5WkmEU5NJvmmj2+EVBab6g7Y6nG4J7hkIi0JrRcSKaE57OUvfyk0IeszFq8rhKce+YsX2hIfHGJRZTYiytiV0uETfMRqTYM8l3JAv+cxUwp0quLhrA9+UqztXz10E9FNznI24JUqRB6wGY95E+jdqcP89Xs8rhXzVAm51Zg1+jBYBVc1wMvFwNT3ThGfonRv01zMn4iGqH/9C471r7WZFHG5rHTHLhVjplBKSVTGecGGGmv57oT7EkkZQbxf+TlwXhhLGNEfoKfkCRaKAS8l4z0eCocY99gxbVkk2B9t4UJxNxWpvKj83ukzueWzEYTRkyVtEDFxFZpg4Fh0+VdExYsV+bvNIrUE2FXKntKfZ+x74s="
 }
