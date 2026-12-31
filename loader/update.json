@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "1b32f099d350078ca5a1d4d43a21f2bf77c039d93af369d595b8c54e806d9a24",
-  "size": 7841800,
-  "notes": "v1.0.21: Rob Run Cheat 1.1.94 gomulu - Loot Preview dolap acilinca tum slotlari gosterir (reveal snapshot fix)",
-  "sig": "KxWk972NZ/Ne84UtFn+AGS7fNdnjyBuabyhmlvLWokpzeNGegqHWDy0LG30QqhV41ppgwwr2HwCC7qorIg96jzNSkCTHd4DP9+ajkClzeDycVydl5VvuuPUntYWpavixR15EBa82+J/aMfEdHeDUDQ6voCgNkdFFkHpdz96CLC8MNWdhW//ALi9wDeTwZ7qjoOS/UCNRHsRu1sk6ySxkRadpRvrJJq54irMjtI2G5HZ67hgPs7O2hHpjvsItz4qS7bfl52QZHxmpcYeoeVk7LFDskY93ni1YzMxeKOCY3H6+5KcYFa/QIoPGnuNs7VJt13ZJrANXAyY+JYLi5MdcfN19TkKvM7rQHQNA8MP94KuxwPsJUGlDqI9znV+6RRZlyAxd5YnOV+d+BWDwHAMF+GbMjevLVojg1L86KrrJW7Fc/yGVz+wAPLVevUiORX7l7xSP2Ow8XDCXi1wE8fhD2KFTrYD2qlsBysbK3upKiE8KEevJItoJn7zdJymB7bESBU04f4J9hJQd3jeaj0TDbNDQ+HjsYci8a7VaNjP8OPp6gNU/2xxVZvQctKZU+XGbMvsrc/Zg98yOMz8xkRH4rKryebtlKqIZ6RIOpbjNKRo8bhibH4M3LGz9dpmtWeQ5ajReNfsXINi+lqy5pGCOIeMICILsm86usBdoMkS1Sls="
+  "sha256": "bc0fd219d0d791971db6381c99ff2505564d6f2b1e263ec963925167cb5098ff",
+  "size": 7854088,
+  "notes": "v1.0.22 - spoofer 2.6.11: MAC override live perm==curr gate, disk multi-path SPLIT teshisi (storage/smart/ata/nvme)",
+  "sig": "BLg0FT87qUQQ8sLBNfi4HZCFZvM0EqhNyl9Fiu52SDhQyr73ihqk2ef3DSDX6G6vDryh9NU7441ETKJe7OGElHfWPSfP9NiQKGhwKNMrZUFv0D1bhiCZoMcUZMAiyOnWdtZYYOiS68x3DdB0/NNvTmlX9UiQy5/aWMcGbKhc9Jl8YLFa17v1DkuVwK5hMsz8bNqpJ485IvGFLh+BFVMcB6oEvXvrKHGm4bJsPno1/CU6VNUtKYoQ998wZcB8/KZ8QoKGw8t8tkI/7R/Zw70FfI8wf4lkpk5jh2SbhmnXC9NFOYkqY7WTxiX9lHpvXTj1t0Gl/x9B3+3XgHDaXJ3+w17pVVXrI4z8aER1CX8c+JPvU3qBamrIhXwwPTbEEiYCM3m2LNIRkBiKw32rDWdiiv7MpDSkQ1x2aX9rLv/Ymq5yun6rYjp3xHDOst4BK7XqkUxo/jAhyjDY07MmBth3p05CEL+bvKqyk2iPIGXBL4IweLlooXqdOo/OG0arP3rTILsu182+gVGpRsZ/s8JbzO6gcH7GS401U0fTGnQh3Oe+dEDicllVxjK65uXgyZCha8RMUVqxGOKF3WUSBp7Zlb9ij+3NmeqifFvGiHCC2CL6/co703Zo9wYNgY0TxupnVM2XRPxq64qhwQRO8mQT1EWM8pbkKKBiv6TPQnRWmAQ="
 }
