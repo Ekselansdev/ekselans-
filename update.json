@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "2.6.10",
+  "version": "2.6.11",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/SerenitySpoofer.exe",
-  "sha256": "9537136c736e36bb85e0a0ed78141d0a55c90db134d4bb759abec8c7f10cf63b",
-  "size": 2687496,
-  "notes": "Serenity Spoofer 2.6.10: isim degisikligi (Serenity -> Serenity Spoofer) - hata mesajlari, rapor ve on kontrol metinleri guncellendi; 24s ban kaldirma ayni.",
-  "sig": "IANRaU54p2v2ad4jjB4Zwf3t0mnWRO4XZouVkJ36jd19LMlgGlFDy2eialAV74dOPBFubh/p4+9LCLtqnOnjrf7Nb98D6pAe5CdQhjAHDmj6AhxW0O0Giw4fyuiw7+PUwihQT+HnHTJQlu1idqIqpABWWBQvCJwQP1YG+mHRkyq0TbLGjV7FH30f7kVUDVVDE760/7LYfuNBRFUi887ugxb64hiBfLKhuB7RdATAV+0s8NtrFYnKFh6QiFh0udG2jBuvv53on83kFKROdUcQJoUPwtaw1QULiCm542cUThW8ACStB8xBvxwHbuV5i5TTEZMDEr8ichvojOFILqhhlWyWmD7DIm9ZfOGpFBxo2oxrUPyz2KBUXbbvN+YzL+dhAXQO2FIrktTg16+xZT4ZngK4W1M1z9JFE98K+76h+i7Wu0hRhLpg/7ATc5R5H5zG67e0Zeq/IaEOQRYnWZrzfLZU6/1Ut46GbOqYstjuAiZOwt0TGVXiGIqjavyalrXJ3mvJL0stPtWjfWks5U4dABhu4Cn+o2Z24Oykmq1rjgNZPfr1Cc5edqRFut6RI6bZeHTcn+uf8lfF+jX1ziGE4LYJJZwjIZv+Hnwga4JN1tY1NusCnSam312xUJmMteZRpxc+H7klEQiQDOlrqVVkRU1mkwI7PfnH/wL+aOMG2bs="
+  "sha256": "013caf5e106f0715619a91646c303989dc453f7067c1746a28bec17cb46c77ff",
+  "size": 2702856,
+  "notes": "Serenity Spoofer 2.6.11: MAC override live perm==curr gate + ClearMacOverride fix, disk multi-path SPLIT teshisi (storage/smart/ata/nvme), NVMe identify adapter-first sorgu",
+  "sig": "EqvxV789w2VLpbcT3FBgwv5XMLl6dAe22In1XEh3XtVER/anKJVdhYbXURNJ8fLKeav/Kf/61uCDUQdtjnYyB2iB+cdREP+0L6SzPKOAir6F/a6dKEd2U6G53/plka6yV2OCkX+zIFIBlvE9vkHh6nxGHAHKaJXWw64/mzgKM6KNEYvB0CFH9ITevM+iKiwtxszuP0wzZsxuLoSAHwhNGGH0KhyRQWFjaDMWrNBwol8JnmmL4Qo+Yp9EkDjPCdi3u50IuhJ4sEI2EzDjVk8OFLneqL/S/94tyWTXEkGFFe0z4fMp4JUt3dIRoiaDWGHBrReWcgVCsw0xg9VAhlX5H5a+FI7cRLAk8+kGNDFwIeVjKrpWtJl5hdzmIvrvq6nnFAKLtCq6UEiKvRHT8Q4umPhRMYCs4WNBB22js6lai9UTJffPL63QUWCoOgyxte+6lJIMltHciPq54gyokM4HWAfSttIFf70Dcxb3uZw1dmQXvBeCjReCCZVsfa+LOhiQ8rzZLQmv4lECqWCXNTQgN7o9NnJbWINh3yzszkhIhvk1CNXcs7h/CeaxJu34M4HeArHddZLdiqLoFSJtF9Q02GpQMGhuuMjVTa+kQntPu72S9Tt9lfmqvAEB/Gz7Ik1vbBLpRyfbjVRzlmbP+yCkQ08fq67x+I8YyV/9p2a6eSY="
 }
