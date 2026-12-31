@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.93",
+  "version": "1.1.94",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "0b5d643680f7c64188d031832ac91a8c03534157d6707c2c244853ccf9bb6b67",
-  "size": 5574144,
-  "notes": "cheat: v1.1.93 menu imleci - WM_INPUT paket basina sanal imlec, 2.0x-3.5x hizlanma, gercek imlecte kare basina konum",
-  "sig": "Im5alrCLpO3ORUg1c2rsrGOkT6PEzWQl6bHgGozmIfccBUrfgWvDclGlm4V8+JsK8umRKBTvOVWVa7aRVx0Bs2RtsBRp9TD3w/LXIQGFHJeYtGt0USHnjknIjAr/wh5rc0XcJtMLwo+4BiEGsWTEZ6eF3EkQoJFm/RQe9vtaWTcqbCdjxeLsJXQdSTrFkprTfNOzAr0Uxqb0HvhEHQCANn911ikO3iJM0zgNDgtUbrPuVjSQ5T8OJBqiqxXZRAAIe8WYqu/+1ROgOIcH68me+by0njbmWcs6NR4kPF+Jbfojn1JJVnEnXosQWW/eEPZhW0nLT4VyBsYOkqz6FzvrEQdHyvz5NZRZew1Uz2Nv53ys0K8z7mBDjha9ln51Xv1L/6VhEHA9jN0Y+ycXQM2ptMIYWOlLI7L4oaDJLYmsTliOcmspzj57UQ0VZAq0436c8iy6X1wNg6bCJDS1erAo7aX1ZPvzSuu+nei+tssvwGuN+pu05WSTaJYVLHWphwq7PSMckdy64X16e6QO5zYTpV7a3NIe4BN/9ubYre0tW/jAzWR1tOpTUgKIyMe854eYctu+wm89DsvCDGPBK6o3aFAZ1AF6xQz3/bm565ZqD/1SwpOOueKBKuUT8aWO9NOIsbYHYmZT6V5IlB1CsvnHXYGKoyvF1U88AONtqpjTwAw="
+  "sha256": "340c4534e8c7c66d99a385bb4f0f4fbcd9584502a546f3a4e83c24cc497f5108",
+  "size": 5577216,
+  "notes": "v1.1.94: Loot Preview - dolap acilinca tum slotlar gorunur; reveal snapshot temizleme geri acildi (GameAssembly yazma yok, sadece managed runtime_invoke)",
+  "sig": "OKoUC+bYwh2Tm9PKgAlCyLQr4j3n9CvhhAeBrnruYIBz1HvIWcX0THehAYxzukYHXJY1GU6P8Vs4oGT0AookNeHD5135QOWZKyQ7poQYDdynD/YuwbNZG961XzA6xaDRMPoH4wXG47198x2Qy8XkNBw9gpv6sR8NgEr1uxDYm6e3HhlD54LijnKG2IzkrhkfxcV9faqVYXED2lpUe1K5e+02p/f5CXUW8jCjv/2x5Ufn4gIgHp9FkAN1y2hFXyItp+dJDFn5FZMXPFZIltTS7jBto4YjePMKeKLJ/1UC5OJDcuZF05GmivC8IpWB2mUjsUlzppfEJgZaNO7YYqEqJHGSfwTpSesebIO8kHOo1uQSSh23BQ0lfNZdADsfLYR5DFaBIh4Bagl/k4VIpjlR6D4Mm9xu8kJ5nR8lUV4o2Etdh5JcX+IwCj4R/wp6FBeBOWwQBHbpoFocORU24zLWNYxzB0fIe1tKCBN8UZWwFYW6DfyV5A7cXSTsxjFIKWKTO/NW6LFz1XTawCgyGsIe/Mo/RuP9WM4XDQjQS45m8azl3zqTzzeaxuSBkH8z+gxUZU/YEuKNGu7yFSypmggFgqe5PPMjpnmnpqq+CRTn4gPeIG+JT084GihFFptu8A4ZH7rnFNPlZZqqGof4iKtpDQFwq1w9GoLhOKT7AemjC8U="
 }
