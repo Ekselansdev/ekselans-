@@ -2,8 +2,8 @@
   "format": "EKSELANS-UPDATE-1",
   "version": "1.1.96",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "d91f093b3a521fda21c6c0be4097539d08d39d7e6b30d6c22562f2a001f117c0",
+  "sha256": "31ee1239307baa52140b5d64c74de26e69606bc04f266336e254e9214a725de5",
   "size": 5580288,
-  "notes": "1.1.96: envanter surukleme duzeltmesi (drag gate, tap 700ms) + dolap/locker loot preview hizli reveal-fill (50ms; depo/plot/arac)",
-  "sig": "oOq2ccJFmMzrzoZ/A0045qVYHjzjKLFERm+NsFlLABuitZDkmavdmi7tAKnVC4W2aOlkQo5DjiiV5JIKyEokDqa0HqjGYOtNPEvNBUEhSnaLXUav1QOh6SRO0S9yA8bFyI1PHpamJQ8sAb8mD76JbFrBXJ8z+muwLGVIjG6cbMQBX7nFPBhFGdZEOL564qrFIvtBWb91023Ev2nPpk3UMDGzRbPNcVvqaSEHcvOISLlN9i+IcoavZuHicYWuds0y7hWqU9wrKg2/yd55fB7/l+6f+6DP0HQT+rcTM8Bp/+UNQPlfAd2Dg8knMIDRIhA+ZtvQIvVq+G4LIRnaFyxI1Dr0odJCI3PGwJQwV25Z/eEro0FXjoD88SY8oEyFQIji8M/YJvWyhBZtoXKm6K2sCW14aYbALDJ9gJCTCmDjhPRpaT3XWvPyoYmCUEwRERO+EeecSj3anFs15SmX/3mKfAGZ2UwfEryg28nQCF1BmwNQz1UQjxFkhm5Sn1HaRtGkevGd9hVRRh0caoYjizjfpqrIcbQ6uln+8EBDfCvMTAmdk/GWsWdh+D8xsTW8VIA6YILxWECGNMo3AERKTgA2BQfaVjxBdS47tOTAGjpwkOrqVIMpqJ8FF84dTdWYSaJHatZMQtJj3rQax1EDRiO0azfzn9UVBE4F29kIXjoqzYk="
+  "notes": "1.1.96: envanter esya surukleme duzeltildi + dolap/kap icerigi onden gorme (reveal hizli tarama)",
+  "sig": "Ml5xrTtjeobIxqvvP/hYSFTevZWOxN8lG8Kc4TskcNLjtNPLgndJnVBCkXuJj/LI1r5OX70G2S28w8mlx7q/3hlgjgLvC09Q9HNM+ub2lr6kthrzDuhhqEpKUkpQXK/6mV4U6LVjAIJF0xessBMhCBhgyraUfZfbxs6B7J7s2weHjy4hqwJX+0FOqebiJdEapKPoWzrPwNwvZJ/wVUxZpD7W637lBJjx+XO7421N8DX9JekPnRWf2353Qywcxzjv/hvnipVlFw97PqNnsBa6RrVagj6uUaSmgxNi7uM7ht/aINzOFcJXwLwwcVNAhWTVtac0W38f8EvMygrTB1nxyGV3xIbWiwQSVSlf9HmWvr/7y+8akUFVaPSp8yNM1xVgxmite0F0tdUg1P/HLxEd3u6cVY+mym5GDcZbxBxgVSDLbdMQXThpG03Aa4mCnwdAaowXucJbT3W9lN6kVsPMFtjNfXcigRt86Hiy2aCv4eg2uSVOUpCbNDv6zAKeN6dhU6VDznh6IEqxfYUGkWHPSTAbMi5gLV0Zo0ioPAdO3du0UrGOjRj5ko2GILs3gfaymYrqW2/bY60YCMTJQ+hurAfyTia1ZcPfj5NSyRv224NbPQlzeVDjT6wk69vGnLYqA3u/+HdwLqA01hUYyvPRgYbJMcDYM+p2REZ4OC+ovpU="
 }
