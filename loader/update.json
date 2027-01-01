@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.30",
+  "version": "1.0.31",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "53f31866e066dd16b4df47ad4ddd1bb56eaf61fd048ef89978ebb441a2f91bf3",
-  "size": 7873544,
-  "notes": "1.1.103: menu acikken kilitli OS imleci - pinned tiny-clip raw pointer, jitter fix",
-  "sig": "SEBZqM8tiQpasXamuZE/tDe0q/XpTBzp0NdPQH1JAdTTve5K1KuDcE5em/VVLQkG3VkgVer1F/cE5Xdi/WtylG9ZfYiud6HzEOURcGlU+rZZSKZ3jYqtI2XIklpCISwX99RJqZWrmlg7IwcMtUssSP87zp58U1RTRX2g266i9IYWtsPtt1dChnhuofaSWATodkGpLAGNBvTVyGHNbJ3BCZ19Xchh8Gh41Zafbv3qom7QZr1cuvmMpkOJu+SmH3JhW/v0NKAAHnYuJorEkd5m856eYKNVyzAsbBlcpXkmXH78FVdWEv3DoIOsDs3e2tNW4bufoUHuwX0I4LDX7WA1e8wrqNSOCqM/Qc3Pg1p8+Gf9fU1xgFNBkB4KN9/k6Es/2PoOudI/gSeJ7DPrUHDhuC+yudxxCDD/tHg6cAneJ9aMeUe4QODJ1TJYTMTP0IxlHD5FCE1w7GipESSiYdvtM0mhws/CzKrfAUwFBE9RPFtd9gKzp73ThA/aT4iB7fMHmvXwFY6e7WmT9oNrnFuIhOwUVfTxmvbCeRR+wEsrgnMJsFcYdCbrzEE48z3Uy1w4HqujrU+VzGp0+Tdw3+7OLP2xUhO/QbeYf21hnowpvivKGppw6MusKxBAppBty46J9crYoktAFrPdpnRjeQoPUTx8CJr4OMkYXljOeeVqJiA="
+  "sha256": "91b75ed94b05922296c822d941a0567a8c0a2ed3812334f2cbda87e36c59efc5",
+  "size": 7874568,
+  "notes": "1.1.104: menu imleci Win32 pointer ballistics (OS mouse speed + EPP curve), kilitli modda OS hizinda imlec",
+  "sig": "QdAQHv9OrI6Eb4p72jttncvoCp9hrRs/HP3OvavfHkPNs3YV4zJORyZdsdgIzjENxqjMkEuO5YxBzjUpnD9za7DiS71iSJDeJlR/yh9cRxUgNHGR4asjZt6ZBn3xn9RkOYXLQnArWONIAoKbC5PEPCoMUKz+kZMrioJEqtbXGcZSg6pr9egD2TCLH5KBqew/ilJKFMdnfaIGOK70IfqDD8//un5Yx+7hqcfTZnb5fcyiKvv3B4AnBQSzB84ik2luwL3ZnJ1HEYqCJ7yCH/S3unbkFdnfGoNvOvXfpULC8RjpbvAs7tyLkI4W8yTpJqByTEpnmAETGw6jfNaD74IAlRUtvHgSNrswQn7VZAt51YiO1zpU4WJ1t1fW9UhGHUeWPoaHwSAEXPgQ5gUssfHxS/Ay2vbshLqFDZShznfWloUL9uoU1E7PoUFSPqHZFO/54TGx2Q+Ku/HJraAzB9n7ArjWiddMfP40RRO8XTo+aCq6qxMOEsBe99zNPL25xC+zK5fqe/wM05MO2NJYy+ZwU0TqwrzstAI2TwPZhjaPARq8o1AOJB/c/L5GDN5uBWLgLwMZt0yaPBUDd72pXQRFONU+QD/iM9ENYR0X80tiPU3XVAZ3Ne0NNBFk4NwBM9yo5SA24mLGmGD93bhJhLNiCXNSfPgRn3R9kQl0K4OhfNY="
 }
