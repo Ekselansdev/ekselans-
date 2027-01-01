@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.98",
+  "version": "1.1.99",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "110c2e6de52a39ecd793c4912b46f6d1d9daeb8a4fec6cc9c46079305ff2419c",
-  "size": 5580288,
-  "notes": "hile 1.1.98: arabadaki hedefe sadece kafa kilitlenir",
-  "sig": "CQpzFUuOJ/iutofUTCFMaJxOhH/xwGhw7SWV4kkKlh1rVNxxcLVJYdx7vTPu4EuNQIqnIsjaHK2KKTHQuWcMmqwXmAG2iHlUsIuuMTghFqEu6i/D/gqMPaKpV6v7yOIWzWrEX8RZCGmt7PwYl4kYBW+3ndU4SWqyNDoUrrA+pO+cZ99W9baBoH1OUtYZVFg9DvlUdYc+IygYB073W/pfRVmkLLK54czzW15awBNiWlq3aMcJxQr9ssm2xiJLt9OXDwqYcCv88YKchOCzDM4GkZZLMphZoF+hoELH8yrnlKMDb5DYTd65lNyGZYe2vvrCwk1krTuff8zfDts7SOGUGTVQjSxKzCRhw4F5tyNwkq8UzZ0lOlDavRjl/jC6X8EM8fCytCKHIXI/mH7/NgCo9m9STThuRm7eGOmCO4YXWx1v5Gm0xC8zTCBarJ3FbKxjZZqvhM3wusXUxIbIIy+Bi7d46IBHTqqJodfPtoqVMrFNiyUXx35iK9MtGdZPkmkMsV8ZxKbnvZKRLpYz2iXdibaPGoVM0/FewsCyh61LUdpdF4+aaL1+MxEDGcy8QYmjAn38ipAIqVs1D0ltwGcNqhYiFDGej182axriE9CKlMZC5Y6td8zbd7GVbqcvvlRGYlMzqDOxMiABC+12spGjOwSZia6XVB5nbK8wgB3b6Ik="
+  "sha256": "906c9784dc5386852eb3267a8f5d563e910f80d9d89f7fc048d785b16be028d6",
+  "size": 5580800,
+  "notes": "hile 1.1.99: menu imleci OS imlecini birebir takip ediyor, akici hareket",
+  "sig": "JYLYenzZuC8s/A+KRNZ7R0HsfqyhBwMZ7CPCSCHS9EcpDWP6nR0UKPoXekyoXw4v/tdSVzSN8CIZJFQiSU9HfuXbAnqGEp05utkBDaMlWidgtsp2wW3+WsN+5sIeU4mPRzkEeTg03PyuFE1354GwhKHHqZhujVtW47Rt4lCIR37S+9rfKH6KtSdAiZiFqrvzmLzOUhN04XM4jY30CpbiA4wgm1v1yjdbCJbVo7WSe2AFBZrfxAvrDvr/CTLNv337+Oz3KvCr/dOTHZswNLhWTB59g9YWhz9eSvcw64vdL4dH3jWTa5AxvgWAYyxwYWezXNfY/i8aqeGbO+w58P92uXHceAzhk8tBsxOfaY7V5/hMzc4lSywPATsTc6+CbJTgTxf4r/gbGMsuZ/Ye6PDX1J9ToMcFNbR+/ZrJ51wZXwJFwfRrm1/j+QEPxKRwhg7+10lE6ZByENEZ3FhqY8EegCgjy17SFgv/M/+mLZYfAALvTTKcA/akHYXxDsSbPPy19dN+N3J0jIPZU37rIhdFJGviYTwrjR93NNZQyVsf45ZYUvMcaMP0kciA/w5As1GI0GmIFhIRqhoHPbU+XXaRMK2xZpx8yETQ4yZwYsE1k5QtQ+z6NO7lfia5NWE+1ONOlrYEzq5FvecAop+2fU2AsIwnYmYDqjPTEBQHRFruApM="
 }
