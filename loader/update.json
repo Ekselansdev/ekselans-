@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.31",
+  "version": "1.0.32",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "91b75ed94b05922296c822d941a0567a8c0a2ed3812334f2cbda87e36c59efc5",
+  "sha256": "1afb991fbdbc4db5ab165b2e735f33857a22e7f58dec031a1a2e8aa21813c6cf",
   "size": 7874568,
-  "notes": "1.1.104: menu imleci Win32 pointer ballistics (OS mouse speed + EPP curve), kilitli modda OS hizinda imlec",
-  "sig": "QdAQHv9OrI6Eb4p72jttncvoCp9hrRs/HP3OvavfHkPNs3YV4zJORyZdsdgIzjENxqjMkEuO5YxBzjUpnD9za7DiS71iSJDeJlR/yh9cRxUgNHGR4asjZt6ZBn3xn9RkOYXLQnArWONIAoKbC5PEPCoMUKz+kZMrioJEqtbXGcZSg6pr9egD2TCLH5KBqew/ilJKFMdnfaIGOK70IfqDD8//un5Yx+7hqcfTZnb5fcyiKvv3B4AnBQSzB84ik2luwL3ZnJ1HEYqCJ7yCH/S3unbkFdnfGoNvOvXfpULC8RjpbvAs7tyLkI4W8yTpJqByTEpnmAETGw6jfNaD74IAlRUtvHgSNrswQn7VZAt51YiO1zpU4WJ1t1fW9UhGHUeWPoaHwSAEXPgQ5gUssfHxS/Ay2vbshLqFDZShznfWloUL9uoU1E7PoUFSPqHZFO/54TGx2Q+Ku/HJraAzB9n7ArjWiddMfP40RRO8XTo+aCq6qxMOEsBe99zNPL25xC+zK5fqe/wM05MO2NJYy+ZwU0TqwrzstAI2TwPZhjaPARq8o1AOJB/c/L5GDN5uBWLgLwMZt0yaPBUDd72pXQRFONU+QD/iM9ENYR0X80tiPU3XVAZ3Ne0NNBFk4NwBM9yo5SA24mLGmGD93bhJhLNiCXNSfPgRn3R9kQl0K4OhfNY="
+  "notes": "1.1.105: menu imleci kaynak mandali - follow-os kilitli, direct sadece pin/frozen; yavas/titrek imlec duzeltmesi",
+  "sig": "bSfLoiJZNcg5oRnt7/eZO+wi1AZpVLwUbnwHbFOH9mwFQYjmsDkLfMc59x8pUO7urTRrPNwzZwlyJ/tBc2ZNhyy8woEEINmOQXTiHdiho4c3pq2kxMmuyjKDZoDAbqmuQSuSRMq2aushFMyNaWjBSJTvatny6hTwpk3qKt0V7lRLGNGyYvmc4izUNsR9JjvYOkXXI3jBlm2iOvSMTMv82xKnRPCkPJz5OFeCiRmvi6mDcbKvF+/EVo5SVlmI1UYkEXfNtwGqmQGgUESdBjszBQ9uE2KVkq4rWZfUI6fuDWYT0vofd9rC4bLzGQsA2DsgjM+1eIkb1RX1ReQ8X4oc1wDWwJ+pfg6O986Wv7dRjhiTqrciawMhBTlHAaa+dKvZ5NBTonmnMmPFPR3+54EPrqyS9fi14djIndgTMfNGf130EFcHcas6ksTldOOFOWrsWJc1IGKTHTYbGWLfD+Wy2I3EhXSCQF8gZG1/FCDZPiECuCNzt/SxKT0Qfn4DS750naKpAZ28+LoGIz2hmjdsyqIS2bjqQnw+znKc/IsxoC1XWmsAILL+q94l4MwxfKrS7oqU6gz5RGjsY9/ADBbmMNdGevEWxPqZUPvitZVM94jtrSDaV5Cr7j/xEDBoBALXzMB52gvWDK6je8UUgqo2gxEOn5yXCD2V5yTuCkKc/Qk="
 }
