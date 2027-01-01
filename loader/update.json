@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.27",
+  "version": "1.0.28",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "8c0654ddd0a68345ec226cc0218e356a9c1c4662b09aac4e84c9ce470eba0f8b",
+  "sha256": "67da9bed32fc448c33d0c1099660fe89bfafef05aad69b394fc040877c08707a",
   "size": 7869960,
-  "notes": "hile 1.1.100: kosan hedefe kilit duzeltildi (hiz lead + kosarken bacak bone kapali + runner stickiness)",
-  "sig": "V8f69jW4NAtUuhezWcjDTPvor0nTQEaL4cTEhTGOiCQ6FSyPurufc5LNAWtYNXUrzpbfPahdaX4UsxwFY9hMSry6db2YWFiRNYoaEBixXQjF8os9vJYvtk9RIFUFX7YZ12q/0X/1cx0giffaow6TYI+MD8WLLPrYPTABI+5Kn7O/dk3Nn8yLSQf9J4zFUEv6HeWQEpAS5hbkHh/6jGQ+irkNXlxabQGe/ZbVqwds0y+qSGBP8EHHIkWuvxpy0PZ6+uiwlyLnsOoVO48JR8q7TIWFVTD8y2q1ck5/gT4q9A7o+4/ae9s2rljUtX2QpTBcojNqlTMtKzb+C0hmp07eBnjFmrxPMIfyQXOhg7JmG73Xi292OqGz4hESsDfWnW5uRWvdtFd2TGBdr4P+cyuq33zw/WdS3Xpaz13RsjhdP2JINChLPbn/BNSGcl4QrcfPzYPXjDT7K09dRP10LIm890wzNpacsf8dX7n/3EpBLDOJ0ShjFy315KE8Rc4AE38ueNEZ1geHnkoEVeNwxCVWhcE7r0EMWYkSWZQIX7wbQPWfiL0bELzAP64EKYz7UGJWZBZ87AUgyZS6LWmlALy4cE/QTemqUgg65TrZmtiNaPCzNeqAKJCDbzExwSRyYMoYrK+pVCJmsEu/m2QD2zq8j1The/FhcKnonf9dSOEk/+I="
+  "notes": "hile 1.1.101: menu imleci yapiskan follow-os (mod flip-flop kaldirildi)",
+  "sig": "KUYuAlLcs3wsuoMEHsYFrwavhWsKUh7FeWwzw9dbVdHm8vbzv+LkthZdGnnVpP9vlzDKW4EQtgwQBmnnzCEN2I6vTx8NRfZ+CFJeYbUbP0TBrUCCF6ThmE4hqqk6/9Insrqp1k76Zn+5PHPpw9TN9fARv9oi7rzdCXaWUUnVF1j5d85HhDLcUnekEtndBkUKefdiNemizeIA8vGo88FhJTYy+/rNXKY8sVeGN3Ae14xR4heobp+79yYQzOES/RXuCCfyZtH9ZctBEG1WNpuy2XkLIblkCfTv+FLmwfFrBnSfm4tQGUrzhQUVRyc4WjrQ7P3kYxVh5frqD1EUFORlWlxgFwex2Sp+q7kevJp+uURpJUSNQQGWck0Bix77kYmIuoKBJJvsP3+VQ6gAfqWJMoERv01PWF9QxLTtATx972oIq6vHwbZGMTRYDchne5J2Mt3Z4Vhu93n2TFPgxEbwYvTZc2fW36iDXz2KFPRi3x2KwD+ntiUBfB1t8drCwsALtrTgdCQ6KFpD6zd33dKHqbslGgj4r2JmhG+B4AGOdZ6xvCIJbolZitT4lRGg/0cd3RArB8b5BKGTu21Vzj8Mt2LApX+igr8Ew9zcDRy1nVmwhW0WH/EP6GEHZYV5YBLuDs/DCpzIt672yS0M2u1bIPC4+FoN85u/4gg2dVEBbr4="
 }
