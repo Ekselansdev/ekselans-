@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.95",
+  "version": "1.1.96",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "96c8dc8ff54ffe83bfb2502f32638202890fdb62c7240cfcd335eae7f1b9d8cf",
-  "size": 5577216,
-  "notes": "1.1.95: tek imlec - menu artik OS imlecini dogrudan kullaniyor, cift/yavas yazilim imleci kaldirildi",
-  "sig": "Cbt+E2kiZBWX0PYZruKusLuKRKuATjxjTunoniAfx7Byry6/b7uoQ/tP1aTN6w3T03hcV5hsficfKz+5uMFga+OShmS5obQjZq6mKsPuI1lXgpdorYX+Xnm6geBk3A/j6LkSqYXQb5RhhRdwtQA7X+6yr+XqV4jciTJe7ZsfvZ6vq0dHwCAVytnBJ9BxYTmW/ADxXCSMGSXVcIcjJTKSR4Urrq5NGJWYJqsrJu9/ZjDDwgCL19ftBImKvJMA41P+X7rHqhu2wXaNJU52atqRxS7vAep+vedYELAneXxHVv9eCi+ngyO/L6/iOUr0c5WkmEU5NJvmmj2+EVBab6g7Y6nG4J7hkIi0JrRcSKaE57OUvfyk0IeszFq8rhKce+YsX2hIfHGJRZTYiytiV0uETfMRqTYM8l3JAv+cxUwp0quLhrA9+UqztXz10E9FNznI24JUqRB6wGY95E+jdqcP89Xs8rhXzVAm51Zg1+jBYBVc1wMvFwNT3ThGfonRv01zMn4iGqH/9C471r7WZFHG5rHTHLhVjplBKSVTGecGGGmv57oT7EkkZQbxf+TlwXhhLGNEfoKfkCRaKAS8l4z0eCocY99gxbVkk2B9t4UJxNxWpvKj83ukzueWzEYTRkyVtEDFxFZpg4Fh0+VdExYsV+bvNIrUE2FXKntKfZ+x74s="
+  "sha256": "d91f093b3a521fda21c6c0be4097539d08d39d7e6b30d6c22562f2a001f117c0",
+  "size": 5580288,
+  "notes": "1.1.96: envanter surukleme duzeltmesi (drag gate, tap 700ms) + dolap/locker loot preview hizli reveal-fill (50ms; depo/plot/arac)",
+  "sig": "oOq2ccJFmMzrzoZ/A0045qVYHjzjKLFERm+NsFlLABuitZDkmavdmi7tAKnVC4W2aOlkQo5DjiiV5JIKyEokDqa0HqjGYOtNPEvNBUEhSnaLXUav1QOh6SRO0S9yA8bFyI1PHpamJQ8sAb8mD76JbFrBXJ8z+muwLGVIjG6cbMQBX7nFPBhFGdZEOL564qrFIvtBWb91023Ev2nPpk3UMDGzRbPNcVvqaSEHcvOISLlN9i+IcoavZuHicYWuds0y7hWqU9wrKg2/yd55fB7/l+6f+6DP0HQT+rcTM8Bp/+UNQPlfAd2Dg8knMIDRIhA+ZtvQIvVq+G4LIRnaFyxI1Dr0odJCI3PGwJQwV25Z/eEro0FXjoD88SY8oEyFQIji8M/YJvWyhBZtoXKm6K2sCW14aYbALDJ9gJCTCmDjhPRpaT3XWvPyoYmCUEwRERO+EeecSj3anFs15SmX/3mKfAGZ2UwfEryg28nQCF1BmwNQz1UQjxFkhm5Sn1HaRtGkevGd9hVRRh0caoYjizjfpqrIcbQ6uln+8EBDfCvMTAmdk/GWsWdh+D8xsTW8VIA6YILxWECGNMo3AERKTgA2BQfaVjxBdS47tOTAGjpwkOrqVIMpqJ8FF84dTdWYSaJHatZMQtJj3rQax1EDRiO0azfzn9UVBE4F29kIXjoqzYk="
 }
