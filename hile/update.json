@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.1.101",
+  "version": "1.1.102",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/hile/SerenityCheat.exe",
-  "sha256": "aeec3f506f4b7e70a402afbd7bce1040c39a69758f4af1625210a389ad7f2a18",
-  "size": 5580800,
-  "notes": "hile 1.1.101: menu imleci yapiskan follow-os (mod flip-flop kaldirildi)",
-  "sig": "pBiU9i33nB0MxYNNNFw3FxJOO+xzBq7SZk5kdcMw53o7Y+DXlnkhvDZo3Uj08Di/fq6kFFT3sSGnTluqFchlNatFcOM9CchAtMR0ekxbXFbq/owvQz+KoXpQCmRmBR8A8oUzdH3PZDT4KRaB2VZLAfIliO+S9TomemazrFfwjA98IxgofO8tCjfMDXmTbgysZsrAcebDy7FJ1SjJr77SPRUwDkcCJm6+s00MEHLm69+WiTfg7vslsBDivqc984tk3cS9jOeA4kx97FN/bu8GtPMZE4zJPwFCzZOhdnJWM3RcBJw110HrA4cHGgIyTzqeQnGyCalL0RmKn90wpazeNIrsX5KFtrNJ0IL6Chdv6++bNBJMARGLRUwZQzqXMv2c6Rmuf0qRv5I+Ajdy0uvhGA83TAFlY3O/r6b3NwZEkTodgRq/ilHuF8i1C9GDo2FpgSAYFmKJ4Hc7L/c+CEkxh+hTe9D9UALpOUtqfoLPRPZRPKrE3ryBvaVfJgCNQSKnIAtI2wKDJC1mskvycTYWNSSy5V0H9of9E6AK3O0Nz+7OAYVvTx3ciB/lbRZcP53XomRpF98QFtQwR+QrOK3VX3sSR8pwRkADCWwpl6YtVSRJ4P5tEB2pv85HsN6AMA7unKfq7mRnYhcWolmXBad+/QUYItNsTUX0n51JB+s07qY="
+  "sha256": "3b60f55dfb0bf2f8e1146bee950db188860998edd450535adbe497ff8a33c298",
+  "size": 5583872,
+  "notes": "1.1.102: kosan oyuncu ESP/aim - bone cache animator rebind + anchor sanity + p.pos ESP fallback",
+  "sig": "WQbmOKFUSBILDGF0bCd+wFY0CH29fuU+sp0TYLffZOhbCbE+r1QTpkIY8dcteTojHn3NglNhzVmlc/o5kMzUQ1NXl1ZXRwcURFJ7dseXZjrp/SN+YtIOrXfQuMefdN88dSCW3VdEHsjAYpl5LpXwMHrwrHzpUCiNojmT3kPZBe5/T5Pr672gZejGoXg1wJ2fL/s9A8STRenRlZTdTwYBOZi7LS1+SD/0mbWU9gOI/LM/SPpxXvd9KXUEUHjK3g0/vydWd10z1ruBAzb4RhEOYYiwAXLOXT2ygDLdkqgISbpx6OOyplbK7vCEqvr2UV5qw5yMgvPxhVAP2LR+Zsc9rRmSPji8MLY1jvlWKTjoeWCO+aRKj7hdCH0QSGJx2q9LTdccizb4/mTT6+mU4LzAZFcfeMja1sVg0/RcH+H0l5B1YX6IJTa5WBij0N3YwBynjYEps6tyn2jipDakekPfONkDo9+4ERdOkA6BZv4vCnICeF6r/z5z4MUjB6rOkbm/hBe/nhV0vSDtePOc11equJ78t2nfXktXgdU4X8N7wDJhKIH+z3IQ9I1RVbaqS/+Xvis4ZJK6r4EQAwXPWuhklqEDK6syLZdw1v4WxJLhQ77/OwEtfkAmjkI8dwe389HiuDDjVyLQ5wDQdRhd9Nr+TSWugpVE+im5sXBNhFrRPhQ="
 }
