@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.29",
+  "version": "1.0.30",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "3b08e3018532b1c660b189d7154d5db40b8b993e4a33481c155a36a7aa893e95",
-  "size": 7873032,
-  "notes": "1.1.102: kosan oyuncu ESP/aim - bone cache animator rebind + anchor sanity + p.pos ESP fallback",
-  "sig": "tDwMpQJc5r/ZevFERgfKFLuN6PW8K0cw0f9qkJc783ABCvbSiDVLIyQG+n94aClet4ZAnQy3pRp+8D8czhjCk/7iTZ31vBTWKK+f6SYe6Et7GwEeJeu0ZwHEYQhmlsXr86uhDEBG97MMeB1PKQxpYO/HC+4rXOw9QUh5skrZpkCofrIumCcHIcxlNhJ2sVC9Hep/e5KP54AsnyflakCZflEnUZKM7z7DPNVG0HYCEujRbK+Hca2ZtRqSq50XBGtAAs6ynZRHCDgLMOVBSRNfQz9Rz/sfkDTfc3Etc3mC7bhe7a258VPwT72v+kFtf0ccTeaDZHmA/OMB/IW25idqHMQ1iWp3n+EiAIkwVudNVJrOax9ap2UZbxRJ4Cd6fjIdG2r85LBJ590v7TpiB37SF42+G9mim+dEomGSOMG32IY0J5Su9J4+QZvhPIpBAmikAiGttlbkJUPg8tstRkhuJZsvxnZtRaSDPkS5FhMDzGe2t/ZJsQnOMDMcBM8nfFMnDAxCheLdfioosy8L+ZbXUNOtB2tId0sgFaFbKHpmVKevDeKgdLrJK1wdTYoWGba5lfvGWNJg0YKTIffkr3bHHYOdc3LJHFCzhGxU6tEoAUNDRMf74xr6tJE1PU6AB3ZWfE5fSB/al2IlMJHN9B+7sOaWFylR6ezN0lim1+ZhqRU="
+  "sha256": "53f31866e066dd16b4df47ad4ddd1bb56eaf61fd048ef89978ebb441a2f91bf3",
+  "size": 7873544,
+  "notes": "1.1.103: menu acikken kilitli OS imleci - pinned tiny-clip raw pointer, jitter fix",
+  "sig": "SEBZqM8tiQpasXamuZE/tDe0q/XpTBzp0NdPQH1JAdTTve5K1KuDcE5em/VVLQkG3VkgVer1F/cE5Xdi/WtylG9ZfYiud6HzEOURcGlU+rZZSKZ3jYqtI2XIklpCISwX99RJqZWrmlg7IwcMtUssSP87zp58U1RTRX2g266i9IYWtsPtt1dChnhuofaSWATodkGpLAGNBvTVyGHNbJ3BCZ19Xchh8Gh41Zafbv3qom7QZr1cuvmMpkOJu+SmH3JhW/v0NKAAHnYuJorEkd5m856eYKNVyzAsbBlcpXkmXH78FVdWEv3DoIOsDs3e2tNW4bufoUHuwX0I4LDX7WA1e8wrqNSOCqM/Qc3Pg1p8+Gf9fU1xgFNBkB4KN9/k6Es/2PoOudI/gSeJ7DPrUHDhuC+yudxxCDD/tHg6cAneJ9aMeUe4QODJ1TJYTMTP0IxlHD5FCE1w7GipESSiYdvtM0mhws/CzKrfAUwFBE9RPFtd9gKzp73ThA/aT4iB7fMHmvXwFY6e7WmT9oNrnFuIhOwUVfTxmvbCeRR+wEsrgnMJsFcYdCbrzEE48z3Uy1w4HqujrU+VzGp0+Tdw3+7OLP2xUhO/QbeYf21hnowpvivKGppw6MusKxBAppBty46J9crYoktAFrPdpnRjeQoPUTx8CJr4OMkYXljOeeVqJiA="
 }
