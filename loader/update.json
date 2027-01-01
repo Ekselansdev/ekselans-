@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.33",
-  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "da6e55ed264051482c50b54c4cc6cbe9e94ad80de0393aa6393be615db5bb907",
-  "size": 7878152,
-  "notes": "1.0.33: payload 1.1.106 - menu acikken OS imleci serbest (gercek donanim imleci)",
-  "sig": "NQGqXYZTqdxBCR64Kk/LvPSxiRI/8pHqPvucZBNV8gqV31Cwa3PWDDx9roVCBLi6OfmoFxpyI4AB2Xxic85inwND4C6HY5HK0+pcVLINDccmeiT7K9vNuIm4ltnqf7xcsWhXMhfrJu7h97l3YkvENF4JAyiQrkH5YQLkLxUDo6Wcm0jBW2TR4x1LKnCGdFhndR7b5WzVrPoo3f/v228tGV7VaQxaMkQKq5RUNk5vGFtTAGBSiL68peOwSPup9590Wy6mrClgla2A6N9YmmQ+cdxWutOfj93Zak9pRDEz8ckpq1whKiy+eb+etsTqXgND5kqpKN4oItJ8fXW4PQGtMroSGqFd8MmyKztC/kA5molq0MqyauoAdmRlo3BAPpyOuBNLFyXrZd+w8ksn4sUjTbLXaioEwwKSxajlQVXJqlUNChTk9m2q+xfoZ9dBCPk7ZD1UlSNEg7RsZ1wsSrr4RJ1afwYmlkdcdydYxGKtRsZ4WNUzrgypozJPquew9rqMdz0RLnZptbTksBnUk+rbEuZxg6aK5NIMRQeoFGimOenFtfFPiBNe9g+Ip/eRtPv/YPgn31bcMOtwan8ebXW57eTS+glype+pk1dPdpZggTcp3PTkDSSwcnqWzbUPuSsGdYH33qWmEvzKSCu59D8+WKZA2HqQwlLYuwMw9x1VJww="
+  "version": "1.0.34",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader_1.0.34.exe",
+  "sha256": "43962c87ffe6b37e603cb2f2739a5da5b37699fff7eb654040d8a8b703a185d7",
+  "size": 7879176,
+  "notes": "1.0.34: guncelleme cache-buster + boyut siniri duzeltmesi (payload 1.1.106)",
+  "sig": "Wz+2DhnW0zsAYQqIU3Hh4aMJqCTluDucW6j97Wq9+s5mDhaErsAQF7yNt6euLYRt8f4RyW2VRcrTMvq1S+S/tEJJ+eiVjphU9Ic1roA2d3I5f2bcLx6VsebqGu7NQTIMOWlrwy06xepII+meoNdUxUo+nEO79VKJ0eJhbtF4Za8t4kah0epCMGbKyFC6VQ77reOywpZ8FnUnrzCXjBjDDwTRijyWhzb5VxKhjioyoElJo3NAbtpy9vVsM6RGBSa2st+5faR6kT9dUdXzN7ulXgkDzMrvJolBRvC49Gda+0vT1vW3NI59fYAOD1MZuPJU0DtRxhZIBOImBAnfUrMiSmseUVygrAg/mwnygHyRlMXiXbVpRVOjF3H0YaJlurw0cr4e8+AtEbnvY5MpDsq6YzR3AYSivzjLpEoQK3UpXYWCGUGkSr3uPnDbUJ+pwWxnvwluiV+dEuRjFlorACpDHXiUjLlG3UrrdY6lE89DipBRWWvzVFWEuJsHlYaGfqYmn7kGpmGoqF9d4dfGSr5Hl8J6bMrl6dAOd5Wb26iVbq/UDWRlXGq3rZ4My8Ipgqpb74l+lDeRJVhhyR8+Az1HiAXMK3+Doewxp9lrhazqGoP+x0E07YtJpjr0sBRA9sBfVurNGq7TE3mF6ObkpPudt9Ucftl+jfBnpYMyi/sT+W8="
 }
