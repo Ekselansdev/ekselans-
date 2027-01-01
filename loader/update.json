@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader.exe",
-  "sha256": "3b90b30afffcc153b2150ec02091d588edd8e6a3df90dc17d5f7bc3a366b6ba1",
+  "sha256": "80820abf4809013fc5b41328c1d6b12d9785d00e4728abf21f461d1c6e4a210f",
   "size": 7869448,
-  "notes": "hile 1.1.97: menu acilinca imlec kaybolmasi duzeltildi",
-  "sig": "GdVXJixIix89faJmOYTfkxCZUtN7K5G6jMvXksqCQOKMrQ5GaYq0g/i5TxmggzVzQKu24jjvOt7QZiXBvQlHyUQJWaX/tmJWO8Kxm3JzrgHEHgclUhoEBZyBjTO/b6HvU6PzvEl9Fy1Xy85TYxy0/EeklzqZHGSRlGE0cnikkw/dUQSUYdqAAVqq6RzcJKGYPqkVMiniY14VEpLtcxUvqoydHuj+sWQW+QJpYpM5CWL7JNh9tSutFyMD40MPbgy6LVsXHizg7BILLmWVcleldB69xIYvYBtsMEOBjC6X3cTbIDMpMrV9HIRN+gQiPDDSrEMrwknnORhiBDHZ6c9DivCogkNeoYTQxLXR5aUc6LGLoW3K0kx4FpJg0NMPHyGrIeb6SMgfnrZH0ysge9uwvaSkCzO5dbodvZLuIHYl1mw83av0bEIdRk6GGFp/HA4CkUzIZ+pTBV4DBWxcPmNoMxewRPwI2E4Fhf98He9RxpewUJ1lAw9OOrVE0sQ6sCl7czt1phHOVPhjZOUoKM8CfMhy1SgMk4srnxWgECsppWyquLl/hnD3mZZqXHqShFPrkWQ3jTgNxkSecffUK3hG9O+vKINyZiacU9klR1lHXszX262lgD2fILle/fFyovQkNJWricjYpNaW+zMz/rVTjZCPX0Kem0sk0EZyTsNGmMc="
+  "notes": "hile 1.1.98: arabadaki hedefe sadece kafa kilitlenir",
+  "sig": "hIMu+QloqpPjdK3rfrna/CtjpRoo+CM3FtKns6c0j/SuZYUlOIu1Mb//bM8e+kPITGHXgy/E86nX5SAcKZT3jrbzIlvjTs9xZ3gU+Mabu9ES+7yC4RXEX4b8F/owBuIl7A09M1G/xXuuq/rJ0PtKgmaV10XnwLQCpzHF9MwYHdYQfqSUO/GjrMgYOJR7pCZkL0GVpHOkewWdgwbjn7E1gSanJDRiHVKUQjnyw3RdVPC6bH5TnXdqmwopdZXGD6jYIbyGAY2Jnd8eK+WCS+6LepEARLkterxJdRMPiU+WUZ61exSt5Ehoo06chaAEZF8AO6W7a35tcWlB1s87S618sjR+xP6Uj+f5fAFlmQ6GwGTfv640rBaTl73yKnGrMe6VCAyfJkClndVZ01mP340I12/RBSTHdcVT4c1jBaMLFzPjM8tkD/YL42gAx2be8ZIKAOSwlkrEHOOjs/j3ZDkKVDexkpHuKp3kNPjd2Wvq9LQ8cBVnIljrxgAnjAocHcHPM6k8iX09nUQPbxe0Er868XyQV90ti0GWYKG3TxLVhqCDQCuasUmmT70PdfuzNF6OORGU0idWgzZMg9xF2iG9JaZZllGsFunkz8ExZHfbG0vaNf+hXXGOj+kqCzV3Tp9KATpS2cfdgkPbgcxFkiPsi0kyYmKfmkC8W+JM6ZjFNJc="
 }
