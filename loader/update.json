@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.36",
-  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader_1.0.36.exe",
-  "sha256": "3dfe2f97f4c233a957672ef04bd5561d432257c1b14200d1e241db98af6b42e5",
-  "size": 15155720,
-  "notes": "1.0.36: EAC Emilator bilesenleri Loader icine gomuldu - tek exe, ek dosya gerekmez",
-  "sig": "qlC3JzvP7F2Bk7lIukSvKZDuQDaNoWx3APvEnw9Fu6Viz963Ctb+At4CjZlCS7LFTDaBeU+9LTm4MFRq+xhnbYqUGuhlexhJMnO2JS0N1/raNuU+lgEu70Obhu/CAnYklLgZwfOP25+QtcCKri80DuFkOTTbXnFDJ0wDquyXF9DeFcGYPimwMdqbOIO5iAihSSo3D5F1w+2PZMthIzgCZQL591iTb8CHGNkSJnOP6B4a9hIEK1HuMYuU+ZBT/B3kO8f2fkC8VohI1qYtqblURgPJLHpSqf15YMmyOYkxPUA1JXmcXPvzI/6Rbat7baP6pGvhnZsxUieFzh8l/jWeiRm1cGVdqEAQ8/vLYtCGM6gO58Wa+vHNlN3k/1Zxezgy4Ms/jk/xkYS3VO8eWnMhFoMPThd+Xl9Q02aa8otLDXi9n07SIpBBeTgviixpIjuxqV00a8H4LMOWXi8Kz6zxrpULN4s1QMp4dsSqG03512hxHOGxIUtZQQXXYva521lADysGujEEwTzV5cBmT6fybBlRin8x+O43ck3Wl/cGGubCczDz07c7VPU8U5xw32xkGuJDExAhY041TnNVJZhCTf1LO1eQE1AAM0GAAjgA5T/H1PK4sGUMpKNHcLEIGjVG+r65SpLQAoYYPtMf1SPfbLBuwROkE+2HXk/LrJqTLF4="
+  "version": "1.0.37",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader_1.0.37.exe",
+  "sha256": "b63e9ab496ce06592a8465e0cc78e71d9affe1f5c4880c0193bb36bedbfaa010",
+  "size": 16638984,
+  "notes": "1.0.37: EAC Emilator statik derlendi - libgcc/libstdc++/libwinpthread DLL eksikligi giderildi",
+  "sig": "I7ZEx2O+fsX/w8tQwvi8XjneDrymNwU7HyraM6j8/VMoBV3alK3G9RxD6S6EazLV3GQGCIZwUZCbSFpwoIV+UdVjD65+ibzE2gp/60F/vFt09m9aezAd+0TqG6dg8YfmIrnXClhA79+IgOMVofpjXRTiT/08T2usk46Dx1fuz/U4/bmH4NunRSAfaRe5sFxrzBJq1NI9o8C/lOwbbz62dFBwXhdpZ3wuI2Mymyz2/94haVvzPdl6YsTHWJhHON93z4JXNwtYzSwNFaI6P8PvWtL0wE/wnTcgDwHNv1bd7ZdFzg8jcccevPzfiTTye7KUhoUpWBV+unB0p1qfZieJn+QlgXTmpoC2F84cPfXOouOEnrYKVJsBvykyq/m66aufZEUfUdOo05bXWbgJ+wIPOdMy8FkHMj+yQ6YfALnUrvKuj8X93LWK00dqfbUWBvyIJOC1keAfpnTC5RkF/AIcRCevUDjkXRtRT1sTL8+0Hy5yMZ440p2aAccbbtenD5YSGkWHefLNNpb6hU4MdW09trSuydDBdGrdIO55w+z3jPE1vTS7bakHtuw68IBz9K7+IM7TI+O0diR+6jL1OyvMUnPnnujmWjll0Lt2N/pM+Xio8zNUvPpjVRsHErQ95s2vI9W9wrZ4Uvfx/iDSPeYohxk7Z5YBNnzsfCj5Wbh+a+A="
 }
