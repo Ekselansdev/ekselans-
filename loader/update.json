@@ -1,9 +1,9 @@
 {
   "format": "EKSELANS-UPDATE-1",
-  "version": "1.0.35",
-  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader_1.0.35.exe",
-  "sha256": "859c51a5b4e39abd2cfe247b2a98761fb4a2887e810a5587b3d5135e147f8114",
-  "size": 9127432,
-  "notes": "1.0.35: EAC Emilator sayfasi (Spoofer alti) + 24s ban lift",
-  "sig": "wd8ETTx2rNpWEg+j3vx19OzqV9SDypwek7Su9gOokN1CYIyJLrImlhPT7/roHOQOWx04LXlw4OrolEjiu0SgFdM+ZxSB8tOnsysH0H/qCVjrldpA1MLHLlsjg4yBuZ7HXnuH6HRA13ThQTIHi/8KdUJislpUFsxu5h7LKt53MwcTvf/yH8+383y15Tr8AhctX30NR7fFEyICVzzPPXT3l6grFxeZpNEGiOg7Bms54MHHpHsyMiMV70pXFaOJC9Qx/4DTeQGmZfAs5YpzIfN/Q0uK1ejTDOCl6u2ZAJsFsRlyo39sbgdEW6vfNVo02xDe3RoqCQh/Aw4Rta1knI7bdTNuMLElRVNuUUSdp1FbUmWfpzKd/JJWv+Z2ccvvyqh2x+g5FCH4LSOrIX+qFCJxfxbrhdVsMwRsk2F7tksdO+FlVnhII2ccMiYOj/SiPuSCeILmyR7x58L3yF60qPH7F5c36QNgk0AOoGA3D/o0LMpCh9joksaQg+oXjo8F4nQWKFc1x2mcr5UIkdeFmq11YBDgUFvI5zG0Rg3qZLZzdYV6RiFW+LOXe6D+0Uca7G1DXreC1X5LiEYCXAGB6dWWPYHT13PjoeuwMywqZM4TwUXFlJxAToEJvafIoipHkoIC/W6tFF2i5DyuQ4i6vH+F69o6IM8bfzTrcT0jn5KdHwI="
+  "version": "1.0.36",
+  "url": "https://raw.githubusercontent.com/Ekselansdev/ekselans-/main/loader/SerenityLoader_1.0.36.exe",
+  "sha256": "3dfe2f97f4c233a957672ef04bd5561d432257c1b14200d1e241db98af6b42e5",
+  "size": 15155720,
+  "notes": "1.0.36: EAC Emilator bilesenleri Loader icine gomuldu - tek exe, ek dosya gerekmez",
+  "sig": "qlC3JzvP7F2Bk7lIukSvKZDuQDaNoWx3APvEnw9Fu6Viz963Ctb+At4CjZlCS7LFTDaBeU+9LTm4MFRq+xhnbYqUGuhlexhJMnO2JS0N1/raNuU+lgEu70Obhu/CAnYklLgZwfOP25+QtcCKri80DuFkOTTbXnFDJ0wDquyXF9DeFcGYPimwMdqbOIO5iAihSSo3D5F1w+2PZMthIzgCZQL591iTb8CHGNkSJnOP6B4a9hIEK1HuMYuU+ZBT/B3kO8f2fkC8VohI1qYtqblURgPJLHpSqf15YMmyOYkxPUA1JXmcXPvzI/6Rbat7baP6pGvhnZsxUieFzh8l/jWeiRm1cGVdqEAQ8/vLYtCGM6gO58Wa+vHNlN3k/1Zxezgy4Ms/jk/xkYS3VO8eWnMhFoMPThd+Xl9Q02aa8otLDXi9n07SIpBBeTgviixpIjuxqV00a8H4LMOWXi8Kz6zxrpULN4s1QMp4dsSqG03512hxHOGxIUtZQQXXYva521lADysGujEEwTzV5cBmT6fybBlRin8x+O43ck3Wl/cGGubCczDz07c7VPU8U5xw32xkGuJDExAhY041TnNVJZhCTf1LO1eQE1AAM0GAAjgA5T/H1PK4sGUMpKNHcLEIGjVG+r65SpLQAoYYPtMf1SPfbLBuwROkE+2HXk/LrJqTLF4="
 }
